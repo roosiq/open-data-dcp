@@ -1,6 +1,6 @@
 {
   "format": "open-data-dcp-public-manifest/1",
-  "generatedAt": "2026-12-29T20:38:46.631Z",
+  "generatedAt": "2026-12-29T20:39:39.667Z",
   "fileCount": 280,
   "files": {
     ".github/workflows/ci.yml": "6d840af5632b2adea24b190a58e72dacb6ba466bdadbf454d640063d0ae3aa78",
@@ -159,7 +159,7 @@
     "public/ontology/v1/scheme.jsonld": "06c73f7565c2b32e8688590597a7defa912dbd40bf99d707c975a821535bf58e",
     "public/questions.js": "eb16343e59e8b531d96b8bb2cb145ea7ac5f4d5de6d802285fd2f3917717f889",
     "public/robots.txt": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
-    "public/spec.md": "6d6dcccdaf4adbc1c576a8f73fac0b337573d648084856b069c4f983288fec3a",
+    "public/spec.md": "b171f6177200cb3911d34baa41af9c059f9395674357e4eea01b5454faf55210",
     "public/style.css": "adf9f9658be6675eb29dee2400d6f78790829a1516b4c96a32fbd5b3d15ae06b",
     "scripts/asset-report.mjs": "ff47bc98e23c4406b6321a91e0add6d54d62fa5254930873666344b8a837c2b0",
     "scripts/audit-answers.mjs": "68bb0fa66c40dfec38ec8bd993580ff30e9bb80711c4c1b5cfd13a8a52b37589",

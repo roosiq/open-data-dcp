@@ -1,6 +1,6 @@
 # A simple shared way to ask for data — built on DCAT and open standards
 
-**Plain-English spec.** Working name: Data Context Protocol (DCP). Revision 3, 28 December 2026.
+**Plain-English spec.** Protocol: Data Context Protocol (DCP). Reference web app: **Talk to public data**. Revision 3, 28 December 2026.
 
 *Revision 3 keeps revision 2's tiny core — views of rows behind swappable connection, shape and metadata adapters — and aligns every piece with an existing open standard wherever one exists. Dataset descriptions are **DCAT 3** (JSON-LD). Schemas are Frictionless Table Schema, JSON Schema, SHACL or SDMX. Licences are SPDX. Provenance is PROV-O. Errors are RFC 9457. Only five small extra terms are ours.*
 
