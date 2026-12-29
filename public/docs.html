@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open Data DCP — documentation</title>
-  <meta name="description" content="Open Data DCP: a small open protocol for describing public datasets, querying table views and returning sourced answers with receipts.">
-  <meta name="theme-color" content="#0a100d">
+  <title>Talk to public data — documentation</title>
+  <meta name="description" content="Talk to public data: documentation for DCP 0.1, a small open protocol for describing public datasets, querying table views and returning sourced answers with receipts.">
+  <meta name="theme-color" content="#0d0d0c">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Open Data DCP — documentation">
-  <meta property="og:description" content="Specification, quickstart, API overview and verification model for the Open Data DCP reference implementation.">
+  <meta property="og:title" content="Talk to public data — documentation">
+  <meta property="og:description" content="Specification, quickstart, API overview and verification model for Talk to public data and DCP 0.1.">
   <meta property="og:url" content="https://data.ryancook.name/docs.html">
   <meta property="og:image" content="https://data.ryancook.name/brand/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css?v=brand1">
-  <link rel="stylesheet" href="/docs.css?v=brand1">
+  <link rel="stylesheet" href="/style.css?v=brand2">
+  <link rel="stylesheet" href="/docs.css?v=brand2">
 </head>
 <body class="docs-body">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar docs-top">
     <div class="wrap topbar-inner">
-      <a class="brand" href="/" aria-label="Open Data home">
+      <a class="brand" href="/" aria-label="Talk to public data home">
         <span class="brand-mark" aria-hidden="true"><img src="/brand/mark.svg" width="34" height="34" alt=""></span>
-        <span class="brand-text"><strong>Open Data</strong><span class="brand-sub">DCP 0.1 · docs</span></span>
+        <span class="brand-text"><strong>Talk to public data</strong><span class="brand-sub">DCP 0.1 · docs</span></span>
       </a>
       <nav class="topnav" aria-label="Documentation links">
         <a href="/">Open app</a>
@@ -52,11 +52,11 @@
       <article class="docs-main">
         <header>
           <p class="eyebrow">Protocol documentation</p>
-          <h1>Open Data DCP</h1>
-          <p class="muted">Version 0.1 · DCAT 3 JSON-LD · table views · receipts and replay</p>
+          <h1>Talk to public data</h1>
+          <p class="muted">DCP 0.1 · DCAT 3 JSON-LD · table views · receipts and replay</p>
           <div class="plain-words" id="plain-words">
             <strong>In plain words</strong>
-            <p>DCP is a small open protocol for describing public datasets, finding the right one by meaning, querying a table of rows, and getting a receipt that says where the data came from, what licence applies, and how the result was produced. This repository contains the specification, a reference implementation, and a verification pipeline. It does not keep a permanent copy of publisher rows.</p>
+            <p>Talk to public data is the reference web app for DCP, a small open protocol for describing public datasets, finding the right one by meaning, querying a table of rows, and getting a receipt that says where the data came from, what licence applies, and how the result was produced. This repository contains the specification, the reference implementation, and a verification pipeline. It does not keep a permanent copy of publisher rows.</p>
           </div>
         </header>
 
@@ -109,8 +109,8 @@ node server/origin.mjs
         <section class="docs-section" id="architecture">
           <h2>Architecture</h2>
           <figure class="docs-figure">
-            <img src="/brand/architecture.svg" width="1200" height="640" alt="Five stages: publishers, semantic layer, verification, runtime, and checked answer. Metadata and evidence flow between them; publisher rows are fetched on demand.">
-            <figcaption>DCP 0.1 reference flow: metadata and evidence are durable; publisher rows stay with the publisher and are fetched only for an eligible request.</figcaption>
+            <img src="/brand/architecture.svg" width="1200" height="640" alt="DCP 0.1 reference flow: publishers, semantic layer, verification, runtime and checked answer; metadata and evidence are durable, publisher rows are fetched on demand.">
+            <figcaption>Talk to public data flow: metadata and evidence are durable; publisher rows stay with the publisher and are fetched only for an eligible request.</figcaption>
           </figure>
           <p>The static index contains publisher metadata and mappings, never rows. The verification ledger records rights, origin, reachability, schema and disposition evidence. Active connectors are published as metadata-only profiles with a verification expiry; the runtime reads fresh rows from the publisher when a query or answer needs them.</p>
         </section>
@@ -167,7 +167,7 @@ node server/origin.mjs
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>Open Data DCP · DCP 0.1 · MIT code · CC BY 4.0 docs</span>
+      <span>Talk to public data · DCP 0.1 · MIT code · CC BY 4.0 docs</span>
       <nav class="footer-links" aria-label="Project links">
         <a href="/">App</a>
         <a href="/docs.html">Docs</a>

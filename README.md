@@ -1,8 +1,8 @@
-# Open Data DCP
+# Talk to public data
 
 **A semantic layer and conversational front door for public data — where publishers already host it.**
 
-DCP is a small open protocol for describing public datasets with DCAT 3 JSON-LD, finding the right source by meaning, querying a table view, and getting a receipt that says where the answer came from and how it was produced. This repository contains the specification, a working reference implementation, and a verification pipeline.
+Talk to public data is the reference web app for **DCP 0.1**, a small open protocol for describing public datasets with DCAT 3 JSON-LD, finding the right source by meaning, querying a table view, and getting a receipt that says where the answer came from and how it was produced. This repository contains the specification, the working reference implementation, and a verification pipeline.
 
 - **Live demo:** [data.ryancook.name](https://data.ryancook.name/)
 - **Documentation:** [data.ryancook.name/docs.html](https://data.ryancook.name/docs.html)
@@ -75,4 +75,4 @@ The public demo currently indexes 813 dataset records and 2,120 distributions; t
 - Security: [SECURITY.md](SECURITY.md)
 - Community: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
-The working name is **Open Data** / **DCP 0.1**. Brand and UI tokens are kept replaceable in `public/style.css`.
+The product name is **Talk to public data**; the protocol is **DCP 0.1**. The visual system follows the **Concrete / Ash — Field Ledger (Candidate C)** direction: dark `#0d0d0c` field, ash ink `#e9e7e1`, grain, hairline rules, zero radius, League Spartan display, Instrument Sans body and IBM Plex Mono metadata. Brand and UI tokens live in `public/style.css`; fonts are vendored under `public/fonts/` with their OFL licences.

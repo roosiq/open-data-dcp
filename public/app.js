@@ -1,4 +1,4 @@
-// Front end for the Open Data DCP demo. Vanilla ES module, no build step.
+// Front end for Talk to public data. Vanilla ES module, no build step.
 // It reads DCAT 3 JSON-LD from the Worker and posts DCP queries to /dcp/query.
 
 const $ = (id) => document.getElementById(id);

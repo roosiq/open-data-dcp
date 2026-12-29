@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open Data — one way to ask</title>
-  <meta name="description" content="A semantic layer and conversational front door for public data. Ask a plain-language question, search the metadata graph, or query verified open sources — with a receipt behind every answer.">
-  <meta name="theme-color" content="#0a100d">
+  <title>Talk to public data — DCP 0.1</title>
+  <meta name="description" content="Talk to public data: a semantic layer and conversational front door for public datasets. Ask a plain-language question, search the metadata graph, or query verified open sources — with a receipt behind every answer.">
+  <meta name="theme-color" content="#0d0d0c">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Open Data — one way to ask">
-  <meta property="og:description" content="Ask public data where it lives. A semantic layer and conversational analytics interface for open datasets, with sources, licences and replay links.">
+  <meta property="og:title" content="Talk to public data — DCP 0.1">
+  <meta property="og:description" content="Talk to public data. A semantic layer and conversational analytics interface for open datasets, with sources, licences and replay links.">
   <meta property="og:url" content="https://data.ryancook.name/">
   <meta property="og:image" content="https://data.ryancook.name/brand/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css?v=brand1">
+  <link rel="stylesheet" href="/style.css?v=brand2">
 </head>
 <body data-view="overview">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="/" aria-label="Open Data home">
+      <a class="brand" href="/" aria-label="Talk to public data home">
         <span class="brand-mark" aria-hidden="true">
           <img src="/brand/mark.svg" width="34" height="34" alt="">
         </span>
-        <span class="brand-text"><strong>Open Data</strong><span class="brand-sub">DCP 0.1 · one way to ask</span></span>
+        <span class="brand-text"><strong>Talk to public data</strong><span class="brand-sub">DCP 0.1</span></span>
       </a>
       <nav class="modes" aria-label="Workspace">
         <button type="button" class="navmode" data-view="overview" aria-current="page">Overview</button>
@@ -46,11 +46,11 @@
     <!-- Overview: the public front door ------------------------------------- -->
     <section class="view overview-view" id="view-overview" aria-labelledby="overview-title">
       <div class="overview-hero">
-        <img class="hero-contours" src="/brand/contours.svg" alt="" aria-hidden="true">
+        <div class="overview-rail" aria-hidden="true">Hosted overview · DCP 0.1</div>
         <div class="overview-copy">
-          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Open standard · DCP 0.1</p>
-          <h1 id="overview-title">Ask public data<br><em>where it lives.</em></h1>
-          <p class="lede overview-lede">Open Data is a semantic layer and conversational front door for public datasets. Ask a plain-language question, inspect the metadata graph, or query verified sources directly — with a source and receipt behind every answer.</p>
+          <p class="eyebrow">DCP 0.1 / Open standard</p>
+          <h1 id="overview-title">Talk to<br><span class="h1-em">public data.</span></h1>
+          <p class="lede overview-lede">Talk to public data is a semantic layer and conversational front door for public datasets. Ask a plain-language question, inspect the metadata graph, or query verified sources directly — with a source and receipt behind every answer.</p>
           <div class="hero-actions">
             <button type="button" class="btn primary" data-goto="ask">Ask a question</button>
             <a class="btn ghost" href="/docs.html">Read the protocol</a>
@@ -71,7 +71,7 @@
         <div class="stat"><strong id="stat-verified">—</strong><span>verified connectors</span></div>
       </div>
 
-      <div class="mode-grid" aria-label="Ways to use Open Data">
+      <div class="mode-grid" aria-label="Ways to use Talk to public data">
         <article class="mode-card">
           <span class="card-num">01</span>
           <h2>Ask</h2>
@@ -118,7 +118,7 @@
         <div>
           <p class="eyebrow">For builders</p>
           <h2 id="quickstart-title">One protocol.<br>Any open source.</h2>
-          <p>DCP describes datasets with DCAT 3 JSON-LD, queries table views, and returns a receipt with a reusable replay token. The specification, reference implementation and verification pipeline are open source.</p>
+          <p>DCP describes datasets with DCAT 3 JSON-LD, queries table views, and returns a receipt with a reusable replay token. This reference implementation, its specification and verification pipeline are open source.</p>
           <div class="quickstart-links">
             <a href="/docs.html">Quickstart</a>
             <a href="/spec.md" target="_blank" rel="noopener">Specification</a>
@@ -376,7 +376,7 @@ curl -s https://data.ryancook.name/dcp/questions \
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>Open Data DCP · DCP 0.1 · DCAT 3 · open standards · no paid services</span>
+      <span>Talk to public data · DCP 0.1 · DCAT 3 · open standards · no paid services</span>
       <nav class="footer-links" aria-label="Project links">
         <a href="/docs.html">Docs</a>
         <a href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">GitHub</a>
@@ -388,7 +388,7 @@ curl -s https://data.ryancook.name/dcp/questions \
     </div>
   </footer>
 
-  <script type="module" src="/app.js?v=brand1"></script>
-  <script type="module" src="/questions.js?v=brand1"></script>
+  <script type="module" src="/app.js?v=brand2"></script>
+  <script type="module" src="/questions.js?v=brand2"></script>
 </body>
 </html>

@@ -75,7 +75,8 @@ export function memoryCache(maxBytes = 48 * 1024 * 1024, now = Date.now) {
 
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',
   '.jsonld': 'application/ld+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.md': 'text/markdown', '.txt': 'text/plain' };
+  '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.woff': 'font/woff',
+  '.md': 'text/markdown', '.txt': 'text/plain' };
 function assets() {
   // Build an exact path table once. Never turn untrusted request paths into file names.
   const files = new Map();

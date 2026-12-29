@@ -1,4 +1,4 @@
-/* Docs page for Open Data DCP — shares the Signal Atlas tokens from style.css. */
+/* Docs page for Talk to public data — Concrete / Ash (Candidate C) overrides at end. */
 .docs-top .topbar-inner { justify-content: space-between; }
 .docs-top .brand { pointer-events: auto; }
 .docs-page { padding: 30px 0 72px; }
@@ -61,4 +61,58 @@
   .docs-main h2 { font-size: 25px; }
   .docs-top .topbar-inner { height: auto; min-height: 58px; flex-wrap: wrap; padding: 8px 0; }
   .docs-top .topnav { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+}
+
+/* ==========================================================================
+   Concrete / Ash — Candidate C docs treatment
+   ========================================================================== */
+.docs-top .topbar-inner { min-height: 64px; }
+.docs-page { padding: 24px 0 72px; }
+.docs-layout { grid-template-columns: 220px minmax(0, 1fr); gap: 38px; max-width: 1180px; }
+.docs-toc { top: 78px; gap: 10px; border-left: 2px solid var(--ink); }
+.docs-toc h2 { padding-left: 12px; font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; color: var(--ink); font-weight: 500; }
+.docs-toc nav { border-left: 0; gap: 0; }
+.docs-toc a {
+  border-left: 1px solid var(--line); padding: 6px 0 6px 12px; margin-left: 0;
+  font-family: var(--mono); font-size: 10px; line-height: 1.35; letter-spacing: 0.03em;
+  color: var(--muted); text-transform: uppercase;
+}
+.docs-toc a:hover { color: var(--ink); border-left-color: var(--ink); }
+.docs-main { gap: 0; }
+.docs-main > header { gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--line-strong); }
+.docs-main h1 {
+  font-family: var(--serif); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(44px, 6vw, 74px); line-height: 0.84; letter-spacing: -0.035em;
+}
+.docs-main h2 { font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 30px; line-height: 0.9; letter-spacing: -0.025em; }
+.docs-main p { color: var(--ink); }
+.docs-main p.muted, .docs-main .muted { color: var(--muted); }
+.docs-section { padding-top: 24px; border-top: 1px solid var(--line-strong); gap: 12px; }
+.docs-section:first-of-type { padding-top: 24px; border-top: 0; }
+.plain-words { border-left: 2px solid var(--ink); padding: 12px 0 12px 14px; background: transparent; }
+.plain-words strong { font-family: var(--mono); font-size: 9px; letter-spacing: 0.13em; color: var(--ink); font-weight: 500; }
+.plain-words p { font-size: 14px; line-height: 1.6; }
+.docs-table { font-size: 12.5px; }
+.docs-table th { font-family: var(--mono); font-size: 9px; color: var(--muted); border-bottom: 1px solid var(--line-strong); }
+.docs-table td { border-bottom: 1px solid var(--line); }
+.docs-code { border: 1px solid var(--line-strong); background: var(--panel); }
+.docs-code pre { background: transparent; border: 0; font-family: var(--mono); font-size: 11px; line-height: 1.65; }
+.docs-figure { border: 2px solid var(--ink); background: var(--bg); }
+.docs-figure figcaption { border-top: 1px solid var(--line-strong); font-family: var(--mono); font-size: 9px; line-height: 1.5; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.docs-callout { border: 1px solid var(--line-strong); border-left: 2px solid var(--ink); background: var(--panel); }
+.docs-callout strong { font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; }
+.docs-footer-nav { border-top: 2px solid var(--ink); font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.05em; text-transform: uppercase; }
+.docs-footer-nav a { color: var(--ink); text-decoration-color: var(--line-strong); }
+@media (max-width: 900px) {
+  .docs-layout { grid-template-columns: 1fr; gap: 18px; }
+  .docs-toc { border-left: 0; border-bottom: 1px solid var(--line-strong); padding-bottom: 12px; }
+  .docs-toc h2 { padding-left: 0; }
+  .docs-toc nav { flex-direction: row; flex-wrap: wrap; gap: 4px 8px; }
+  .docs-toc a { border-left: 0; padding: 4px 6px; background: var(--panel); border: 1px solid var(--line); }
+}
+@media (max-width: 700px) {
+  .docs-page { padding-top: 16px; }
+  .docs-main h1 { font-size: clamp(42px, 13vw, 62px); }
+  .docs-main h2 { font-size: 25px; }
+  .docs-top .topnav { display: flex; gap: 8px 12px; }
 }

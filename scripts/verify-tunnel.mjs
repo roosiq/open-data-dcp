@@ -55,6 +55,7 @@ async function ask(page,question,outcome='answered') {
 try {
   const desk=await open(1280);
   await desk.waitForFunction(()=>document.querySelector('#stat-records')?.textContent === '813');
+  assert.match((await desk.locator('#overview-title').innerText()).replace(/\s+/g, ' '), /talk to public data/i);
   assert.equal(await desk.locator('#stat-distributions').innerText(), '2,120');
   assert.equal(await desk.locator('#stat-sources').innerText(), '13');
   assert.equal(await desk.locator('#stat-verified').innerText(), '76');
@@ -92,7 +93,7 @@ try {
   await layout(desk);
   console.log('PASS explore: 13 registered sources + 76 verified connectors listed');
   await desk.goto(base+'/docs.html');
-  assert.equal(await desk.locator('h1').innerText(), 'Open Data DCP');
+  assert.match((await desk.locator('h1').innerText()).trim(), /^talk to public data$/i);
   assert.ok(await desk.locator('.docs-toc a').count() >= 8);
   assert.ok(await desk.locator('.docs-main table').count() >= 2);
   await layout(desk);
