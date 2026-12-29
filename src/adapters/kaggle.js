@@ -7,8 +7,7 @@
 // only to www.kaggle.com. Private datasets are excluded from catalog results.
 
 import { Problem } from "../lib.js";
-import { fetchWithTimeout, sortRows, collect } from "./common.js";
-import { providerHeaders, PROVIDER_AUTH } from "../auth/providers.js";
+import { fetchWithTimeout, sortRows, collect, providerHeaders } from "./common.js";
 
 function requestInit(q) {
   return { fetchImpl: q?.fetchImpl, signal: q?.signal };
@@ -28,13 +27,13 @@ function str(raw, key) {
   return typeof v === "string" ? v.trim() : (v == null ? "" : String(v));
 }
 
-async function providerJson(url, q, env, timeoutMs) {
-  const headers = { accept: "application/json", ...providerHeaders("kaggle", env, url) };
+async function providerJson(url, ds, q, env, timeoutMs) {
+  const headers = { accept: "application/json", ...providerHeaders(ds.auth, env, url) };
   const res = await fetchWithTimeout(url, { ...requestInit(q), headers, redirect: "error" }, timeoutMs);
   if (res.status === 401 || res.status === 403) {
     throw new Problem(401, "provider-auth-required", "Kaggle authentication required",
       `Kaggle rejected this request (HTTP ${res.status}). Configure KAGGLE_API_TOKEN (or KAGGLE_USERNAME + KAGGLE_KEY) on the server.`,
-      { provider: "kaggle", upstream_status: res.status, docs: PROVIDER_AUTH.kaggle.docs });
+      { provider: "kaggle", upstream_status: res.status, docs: ds.auth?.docs });
   }
   if (res.status === 429) {
     throw new Problem(429, "rate-limited", "Upstream rate limit",
@@ -75,11 +74,11 @@ function qtextOf(q) {
 }
 
 export async function run(ds, view, q, env = {}) {
-  if (view.name === "files") return files(view, q, env);
-  return datasets(view, q, env);
+  if (view.name === "files") return files(ds, view, q, env);
+  return datasets(ds, view, q, env);
 }
 
-async function datasets(view, q, env) {
+async function datasets(ds, view, q, env) {
   const timeoutMs = requestTimeout(q, 30000);
   const pageSize = 20;
   const offset = q.offset || 0;
@@ -97,7 +96,7 @@ async function datasets(view, q, env) {
     url.searchParams.set("page", String(page));
     url.searchParams.set("group", "public");
     url.searchParams.set("sortBy", "hottest");
-    const data = await providerJson(url.toString(), q, env, timeoutMs);
+    const data = await providerJson(url.toString(), ds, q, env, timeoutMs);
     if (!Array.isArray(data)) {
       throw new Problem(502, "upstream-unavailable", "Upstream source error", "Kaggle returned an invalid dataset list.", { provider: "kaggle" });
     }
@@ -123,7 +122,7 @@ export function mapFile(dataset, raw) {
   };
 }
 
-async function files(view, q, env) {
+async function files(ds, view, q, env) {
   const timeoutMs = requestTimeout(q, 30000);
   const ids = collect(q.filters?.dataset, "eq", "in").map((v) => String(v).trim()).filter(Boolean);
   if (!ids.length) {
@@ -138,7 +137,7 @@ async function files(view, q, env) {
         "Use the owner/dataset ref from kaggle:catalog#datasets.");
     }
     const url = `https://www.kaggle.com/api/v1/datasets/list/${id.split("/").map(encodeURIComponent).join("/")}`;
-    const data = await providerJson(url, q, env, timeoutMs);
+    const data = await providerJson(url, ds, q, env, timeoutMs);
     const files = Array.isArray(data?.datasetFiles) ? data.datasetFiles : [];
     sources.push(url);
     for (const f of files) rows.push(mapFile(id, f));

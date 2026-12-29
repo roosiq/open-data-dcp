@@ -23,6 +23,49 @@ const OGL_CANADA = {
   shareAlike: false,
 };
 
+// Provider auth descriptors live with the source they belong to. Adapters
+// receive the dataset object and the shared adapter layer resolves headers
+// from these descriptors; no browser-supplied tokens are accepted.
+const HF_AUTH = Object.freeze({
+  provider: "huggingface",
+  label: "Hugging Face",
+  origins: ["https://huggingface.co"],
+  bearerEnv: ["HF_TOKEN", "HUGGING_FACE_TOKEN", "HUGGINGFACE_API_TOKEN"],
+  basic: false,
+  tokenEnv: ["HF_TOKEN", "HUGGING_FACE_TOKEN", "HUGGINGFACE_API_TOKEN"],
+  docs: "https://huggingface.co/docs/hub/oauth",
+  apiDocs: "https://huggingface.co/docs/hub/api",
+  oauth: {
+    authorizationUrl: "https://huggingface.co/oauth/authorize",
+    tokenUrl: "https://huggingface.co/oauth/token",
+    scopes: ["openid", "profile"],
+    pkce: "S256",
+    note: "Authorization Code + PKCE (public clients) or Device Code. Put the resulting token in HF_TOKEN for server-side use.",
+  },
+  note: "Public catalog metadata works without a token. A server-side token lifts rate limits and can cover public gated metadata; credential values are never returned or sent to the browser.",
+});
+
+const KAGGLE_AUTH = Object.freeze({
+  provider: "kaggle",
+  label: "Kaggle",
+  origins: ["https://www.kaggle.com"],
+  bearerEnv: ["KAGGLE_API_TOKEN", "KAGGLE_OAUTH_ACCESS_TOKEN", "KAGGLE_TOKEN"],
+  usernameEnv: ["KAGGLE_USERNAME"],
+  keyEnv: ["KAGGLE_KEY"],
+  basic: true,
+  tokenEnv: ["KAGGLE_API_TOKEN", "KAGGLE_OAUTH_ACCESS_TOKEN", "KAGGLE_TOKEN", "KAGGLE_USERNAME + KAGGLE_KEY"],
+  docs: "https://www.kaggle.com/docs/api",
+  apiDocs: "https://www.kaggle.com/docs/api",
+  oauth: {
+    authorizationUrl: "https://www.kaggle.com/api/v1/oauth2/authorize",
+    tokenUrl: "https://www.kaggle.com/api/v1/oauth2/token",
+    scopes: ["datasets.get:*"],
+    pkce: "S256",
+    note: "Authorization Code + PKCE for public clients. OAuth access tokens use Bearer (KGAT_…); legacy API keys use Basic username:key.",
+  },
+  note: "Public dataset listings work without credentials. Configure KAGGLE_API_TOKEN (Bearer, including OAuth-issued KGAT_ tokens) or KAGGLE_USERNAME + KAGGLE_KEY for authenticated access and rate limits; values are never returned or sent to the browser.",
+});
+
 const WB_COLS_BASE = [
   { name: "country", type: "string", role: "entity", description: "ISO 3166-1 alpha-3 country code", filters: ["eq", "in"] },
   { name: "country_name", type: "string", description: "Country name" },
@@ -362,6 +405,7 @@ export const DATASETS = [
     description:
       "Public dataset repositories on the Hugging Face Hub: repo id, title, author, licence from dataset card/tags, gated flag, downloads, likes, last modified date and landing page. `title contains` runs Hub search. Credentials, when configured server-side, lift rate limits and cover public gated metadata; private repositories are excluded. A `files` view lists files in a public repository.",
     publisher: "Hugging Face",
+    auth: HF_AUTH,
     licence: {
       id: "LicenseRef-Per-Dataset",
       url: "https://huggingface.co/datasets",
@@ -414,6 +458,7 @@ export const DATASETS = [
     description:
       "Public datasets on Kaggle: dataset ref, title, owner, licence name, last updated date, download count, votes, size and landing page. `title contains` runs Kaggle search. Public listings work keyless; optional server-side credentials cover authenticated access and rate limits. Private datasets are excluded. A `files` view lists files in a public dataset.",
     publisher: "Kaggle",
+    auth: KAGGLE_AUTH,
     licence: {
       id: "LicenseRef-Per-Dataset",
       url: "https://www.kaggle.com/datasets",

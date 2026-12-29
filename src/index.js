@@ -7,7 +7,7 @@ import { parseQueryInput, execute, canonicalToken, searchDatasets } from "./quer
 import { parseSql } from "./sql.js";
 import { checkUrl, openTable, openUrlFromId, buildOpenDataset } from "./open.js";
 import { createAssetRuntime, isVerifiedDatasetId, assetKeyFromVerifiedDatasetId } from "./assets/runtime.js";
-import { authStatus, providerAuthStatus } from "./auth/providers.js";
+import { authCatalog, providerAuthStatus } from "./adapters/common.js";
 
 import { cachedTable } from "./resource-cache.js";
 import { createNodeTools, handleNodeRequest } from "./nodes/tools.js";
@@ -118,11 +118,13 @@ export default {
         if (request.method !== "GET") {
           throw new Problem(405, "invalid-query", "Use GET", "GET the provider authentication status.");
         }
+        const authSpecs = DATASETS.map((ds) => ds.auth).filter(Boolean);
         if (path === "/dcp/auth") {
-          return withSecurity(jsonResponse(authStatus(env), { origin }));
+          return withSecurity(jsonResponse(authCatalog(authSpecs, env), { origin }));
         }
         const provider = path.slice("/dcp/auth/".length);
-        const status = providerAuthStatus(provider, env);
+        const spec = authSpecs.find((auth) => auth.provider === provider);
+        const status = spec ? providerAuthStatus(spec, env) : null;
         if (!status) {
           throw new Problem(404, "provider-not-found", "Unknown auth provider",
             `No authentication provider named "${provider}".`, { available: ["huggingface", "kaggle"] });

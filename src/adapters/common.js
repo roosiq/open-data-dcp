@@ -183,3 +183,78 @@ export function filterRows(rows, filters, columns) {
   }
   return out;
 }
+
+// ---------------------------------------------------------------------------
+// Provider authentication helpers (shared by catalog adapters)
+// Auth descriptors live on registry datasets; this layer only resolves
+// server-side env values and scopes headers to exact provider origins.
+// ---------------------------------------------------------------------------
+
+function firstProviderSecret(env, names) {
+  for (const name of names || []) {
+    const value = env && env[name];
+    if (typeof value === "string" && value.trim()) return value.trim();
+  }
+  return "";
+}
+
+function providerOriginAllowed(auth, url) {
+  if (!auth || !Array.isArray(auth.origins) || !auth.origins.length) return false;
+  let parsed;
+  try { parsed = new URL(String(url)); } catch { return false; }
+  if (parsed.protocol !== "https:") return false;
+  if (parsed.username || parsed.password) return false;
+  return auth.origins.includes(parsed.origin);
+}
+
+/** Headers for one provider request; exact provider origins only. */
+export function providerHeaders(auth, env, url) {
+  if (!providerOriginAllowed(auth, url)) return {};
+  const bearer = firstProviderSecret(env, auth.bearerEnv);
+  if (bearer) return { authorization: `Bearer ${bearer}` };
+  if (auth.basic) {
+    const username = firstProviderSecret(env, auth.usernameEnv);
+    const key = firstProviderSecret(env, auth.keyEnv);
+    if (username && key) return { authorization: `Basic ${btoa(`${username}:${key}`)}` };
+  }
+  return {};
+}
+
+/** Public, value-free status for one provider auth descriptor. */
+export function providerAuthStatus(auth, env = {}) {
+  if (!auth || !auth.provider) return null;
+  const bearer = firstProviderSecret(env, auth.bearerEnv);
+  const username = firstProviderSecret(env, auth.usernameEnv);
+  const key = firstProviderSecret(env, auth.keyEnv);
+  const basic = Boolean(auth.basic && username && key);
+  const mechanism = bearer ? "bearer" : basic ? "basic" : "none";
+  return {
+    provider: auth.provider,
+    label: auth.label,
+    configured: mechanism !== "none",
+    mechanism,
+    tokenEnv: auth.tokenEnv || [],
+    apiOrigins: auth.origins || [],
+    oauth: auth.oauth || null,
+    docs: auth.docs || null,
+    apiDocs: auth.apiDocs || null,
+    note: auth.note || "",
+  };
+}
+
+/** Aggregate status for all registry sources that declare provider auth. */
+export function authCatalog(authDescriptors, env = {}) {
+  const providers = (Array.isArray(authDescriptors) ? authDescriptors : [])
+    .map((auth) => providerAuthStatus(auth, env))
+    .filter(Boolean);
+  return {
+    schema: "open-data-dcp-provider-auth/1",
+    policy: {
+      credentials: "server-side only",
+      browserTokenInput: false,
+      privateDatasets: "excluded from catalog views by default",
+      cache: "shared query cache; do not configure a credential that grants private rows to a multi-tenant deployment",
+    },
+    providers,
+  };
+}

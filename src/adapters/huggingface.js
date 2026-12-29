@@ -6,8 +6,7 @@
 // repositories work keyless; gated metadata and rate limits can use a token.
 
 import { Problem } from "../lib.js";
-import { fetchWithTimeout, sortRows, collect } from "./common.js";
-import { providerHeaders, PROVIDER_AUTH } from "../auth/providers.js";
+import { fetchWithTimeout, sortRows, collect, providerHeaders } from "./common.js";
 
 function requestInit(q) {
   return { fetchImpl: q?.fetchImpl, signal: q?.signal };
@@ -42,13 +41,13 @@ function parseNextLink(header) {
   try { return new URL(match[1]).toString(); } catch { return null; }
 }
 
-async function providerJson(url, q, env, timeoutMs) {
-  const headers = { accept: "application/json", ...providerHeaders("huggingface", env, url) };
+async function providerJson(url, ds, q, env, timeoutMs) {
+  const headers = { accept: "application/json", ...providerHeaders(ds.auth, env, url) };
   const res = await fetchWithTimeout(url, { ...requestInit(q), headers, redirect: "error" }, timeoutMs);
   if (res.status === 401 || res.status === 403) {
     throw new Problem(401, "provider-auth-required", "Hugging Face authentication required",
       `Hugging Face rejected this request (HTTP ${res.status}). Configure HF_TOKEN on the server for gated metadata or rate limits.`,
-      { provider: "huggingface", upstream_status: res.status, docs: PROVIDER_AUTH.huggingface.docs });
+      { provider: "huggingface", upstream_status: res.status, docs: ds.auth?.docs });
   }
   if (res.status === 429) {
     throw new Problem(429, "rate-limited", "Upstream rate limit",
@@ -91,11 +90,11 @@ function qtextOf(q) {
 }
 
 export async function run(ds, view, q, env = {}) {
-  if (view.name === "files") return files(view, q, env);
-  return datasets(view, q, env);
+  if (view.name === "files") return files(ds, view, q, env);
+  return datasets(ds, view, q, env);
 }
 
-async function datasets(view, q, env) {
+async function datasets(ds, view, q, env) {
   const timeoutMs = requestTimeout(q, 25000);
   const offset = q.offset || 0;
   const limit = Math.min(Math.max(1, q.limit), 100);
@@ -105,7 +104,7 @@ async function datasets(view, q, env) {
   let collected = [];
   const sources = [];
   for (let page = 0; page < 5 && nextUrl && collected.length < want; page++) {
-    const { data, next } = await providerJson(nextUrl, q, env, timeoutMs);
+    const { data, next } = await providerJson(nextUrl, ds, q, env, timeoutMs);
     if (!Array.isArray(data)) {
       throw new Problem(502, "upstream-unavailable", "Upstream source error", "Hugging Face returned an invalid dataset list.", { provider: "huggingface" });
     }
@@ -131,7 +130,7 @@ export function mapFile(id, entry) {
   };
 }
 
-async function files(view, q, env) {
+async function files(ds, view, q, env) {
   const timeoutMs = requestTimeout(q, 25000);
   const ids = collect(q.filters?.dataset, "eq", "in").map((v) => String(v).trim()).filter(Boolean);
   if (!ids.length) {
@@ -146,7 +145,7 @@ async function files(view, q, env) {
         "Use the owner/name identifier from huggingface:catalog#datasets.");
     }
     const url = `https://huggingface.co/api/datasets/${id.split("/").map(encodeURIComponent).join("/")}/tree/main`;
-    const { data } = await providerJson(url, q, env, timeoutMs);
+    const { data } = await providerJson(url, ds, q, env, timeoutMs);
     if (!Array.isArray(data)) {
       throw new Problem(502, "upstream-unavailable", "Upstream source error", "Hugging Face returned an invalid file list.", { provider: "huggingface" });
     }

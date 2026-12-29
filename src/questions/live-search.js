@@ -7,8 +7,8 @@ import { LIMITS } from "./limits.js";
 import { ontology as defaultOntology, getConceptIndex, resolveConcepts } from "./ontology.js";
 import { normalizeRecord, canonicalSource } from "./catalogs.js";
 import { dedupeRecords } from "./identity.js";
-import { fetchJson } from "../adapters/common.js";
-import { providerHeaders } from "../auth/providers.js";
+import { fetchJson, providerHeaders } from "../adapters/common.js";
+import { findDataset } from "../registry.js";
 
 const LIVE_PORTALS = Object.freeze([
   {
@@ -262,7 +262,8 @@ async function fetchLiveJson(url, ctx) {
   if (remaining <= 0) throw liveError("timeout", "Upstream metadata request timed out.");
   const timeoutMs = Math.max(1, Math.min(remaining, ctx.sourceMs));
   const provider = liveProviderFor(url);
-  const auth = provider ? providerHeaders(provider, ctx.env || {}, url) : {};
+  const authDescriptor = provider ? findDataset(`${provider}:catalog`)?.auth : null;
+  const auth = authDescriptor ? providerHeaders(authDescriptor, ctx.env || {}, url) : {};
   return fetchJson(
     url,
     {
