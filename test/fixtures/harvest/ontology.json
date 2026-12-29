@@ -1,0 +1,1444 @@
+{
+  "id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+  "version": "1.0.0",
+  "concepts": [
+    {
+      "id": "measure:name-count",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "name count",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "baby names",
+          "language": "en"
+        },
+        {
+          "value": "popular baby names",
+          "language": "en"
+        },
+        {
+          "value": "top baby names",
+          "language": "en"
+        },
+        {
+          "value": "top twenty baby names",
+          "language": "en"
+        },
+        {
+          "value": "name counts",
+          "language": "en"
+        },
+        {
+          "value": "given name count",
+          "language": "en"
+        },
+        {
+          "value": "first name count",
+          "language": "en"
+        },
+        {
+          "value": "counts for the top 25 baby names",
+          "language": "en"
+        },
+        {
+          "value": "names",
+          "language": "en"
+        },
+        {
+          "value": "prénoms",
+          "language": "en"
+        },
+        {
+          "value": "prénoms de bébés",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:birth-count"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Counts/ranks of given names (baby-name tables)."
+    },
+    {
+      "id": "measure:birth-count",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "birth count",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "live births",
+          "language": "en"
+        },
+        {
+          "value": "number of births",
+          "language": "en"
+        },
+        {
+          "value": "births",
+          "language": "en"
+        },
+        {
+          "value": "birth certificates",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:name-count"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "measure:population",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "population",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "total population",
+          "language": "en"
+        },
+        {
+          "value": "population total",
+          "language": "en"
+        },
+        {
+          "value": "inhabitants",
+          "language": "en"
+        },
+        {
+          "value": "residents",
+          "language": "en"
+        },
+        {
+          "value": "usual residents",
+          "language": "en"
+        },
+        {
+          "value": "population on 1 january",
+          "language": "en"
+        },
+        {
+          "value": "population count",
+          "language": "en"
+        },
+        {
+          "value": "residential population",
+          "language": "en"
+        },
+        {
+          "value": "school population",
+          "language": "en"
+        },
+        {
+          "value": "population",
+          "language": "fr"
+        },
+        {
+          "value": "population",
+          "language": "de"
+        },
+        {
+          "value": "Bevölkerung",
+          "language": "de"
+        },
+        {
+          "value": "popolazione",
+          "language": "it"
+        },
+        {
+          "value": "población",
+          "language": "es"
+        },
+        {
+          "value": "população",
+          "language": "pt"
+        },
+        {
+          "value": "bevolking",
+          "language": "nl"
+        },
+        {
+          "value": "populacja",
+          "language": "pl"
+        },
+        {
+          "value": "befolkning",
+          "language": "sv"
+        },
+        {
+          "value": "befolkning",
+          "language": "da"
+        },
+        {
+          "value": "väestö",
+          "language": "fi"
+        },
+        {
+          "value": "populace",
+          "language": "cs"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:population-change",
+        "measure:birth-count"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Total/resident population counts."
+    },
+    {
+      "id": "measure:population-change",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "population change",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "population growth",
+          "language": "en"
+        },
+        {
+          "value": "natural population movement",
+          "language": "en"
+        },
+        {
+          "value": "population movement",
+          "language": "en"
+        },
+        {
+          "value": "change in population",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "measure:unemployment-rate",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "unemployment rate",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "jobless rate",
+          "language": "en"
+        },
+        {
+          "value": "rate of unemployment",
+          "language": "en"
+        },
+        {
+          "value": "unemployment percentage",
+          "language": "en"
+        },
+        {
+          "value": "unemployment",
+          "language": "en"
+        },
+        {
+          "value": "taux de chômage",
+          "language": "fr"
+        },
+        {
+          "value": "Arbeitslosenquote",
+          "language": "de"
+        },
+        {
+          "value": "tasso di disoccupazione",
+          "language": "it"
+        },
+        {
+          "value": "tasa de desempleo",
+          "language": "es"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:quasi-jobless-households",
+        "measure:unemployment-count"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Unemployment/jobless rate; related-but-distinct from quasi-jobless households."
+    },
+    {
+      "id": "measure:quasi-jobless-households",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "quasi-jobless households",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "quasi-jobless household",
+          "language": "en"
+        },
+        {
+          "value": "jobless households",
+          "language": "en"
+        },
+        {
+          "value": "jobless household rate",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:unemployment-rate"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Distinct from unemployment rate; never an altLabel of unemployment-rate."
+    },
+    {
+      "id": "measure:unemployment-count",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "unemployment count",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "unemployment insurance initial claims",
+          "language": "en"
+        },
+        {
+          "value": "initial claims",
+          "language": "en"
+        },
+        {
+          "value": "unemployment claims",
+          "language": "en"
+        },
+        {
+          "value": "unemployed persons",
+          "language": "en"
+        },
+        {
+          "value": "unemployment level",
+          "language": "en"
+        },
+        {
+          "value": "unemployment insurance recipients",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:unemployment-rate"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "measure:air-quality-index",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "air quality index",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "air quality",
+          "language": "en"
+        },
+        {
+          "value": "AQI",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:air-pollutant-concentration"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Air-quality summary measurement."
+    },
+    {
+      "id": "measure:air-pollutant-concentration",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "air pollutant concentration",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "air pollution",
+          "language": "en"
+        },
+        {
+          "value": "ozone",
+          "language": "en"
+        },
+        {
+          "value": "carbon monoxide",
+          "language": "en"
+        },
+        {
+          "value": "particulate matter",
+          "language": "en"
+        },
+        {
+          "value": "particulate pollution",
+          "language": "en"
+        },
+        {
+          "value": "pollutant concentration",
+          "language": "en"
+        },
+        {
+          "value": "air quality maintenance area",
+          "language": "en"
+        },
+        {
+          "value": "sulphur dioxide",
+          "language": "en"
+        },
+        {
+          "value": "nitrogen dioxide",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [
+        "measure:air-quality-index"
+      ],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "measure:gdp-per-capita",
+      "type": "measure",
+      "prefLabels": [
+        {
+          "value": "GDP per capita",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "gdp per capita",
+          "language": "en"
+        },
+        {
+          "value": "gross domestic product per capita",
+          "language": "en"
+        },
+        {
+          "value": "gdp per capita (current us$)",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:sex-girls",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "girls",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "female",
+          "language": "en"
+        },
+        {
+          "value": "females",
+          "language": "en"
+        },
+        {
+          "value": "girl",
+          "language": "en"
+        },
+        {
+          "value": "girls' names",
+          "language": "en"
+        },
+        {
+          "value": "girl names",
+          "language": "en"
+        },
+        {
+          "value": "filles",
+          "language": "en"
+        },
+        {
+          "value": "féminin",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:sex-boys",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "boys",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "male",
+          "language": "en"
+        },
+        {
+          "value": "males",
+          "language": "en"
+        },
+        {
+          "value": "boy",
+          "language": "en"
+        },
+        {
+          "value": "boy names",
+          "language": "en"
+        },
+        {
+          "value": "garçons",
+          "language": "en"
+        },
+        {
+          "value": "masculin",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:sex",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "sex",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "gender",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:age",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "age",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "age group",
+          "language": "en"
+        },
+        {
+          "value": "age groups",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:country",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "country",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "countries",
+          "language": "en"
+        },
+        {
+          "value": "nation",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "dimension:year",
+      "type": "dimension",
+      "prefLabels": [
+        {
+          "value": "year",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "calendar year",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "unit:count",
+      "type": "unit",
+      "prefLabels": [
+        {
+          "value": "count",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "counts",
+          "language": "en"
+        },
+        {
+          "value": "number",
+          "language": "en"
+        },
+        {
+          "value": "number of",
+          "language": "en"
+        },
+        {
+          "value": "persons",
+          "language": "en"
+        },
+        {
+          "value": "people",
+          "language": "en"
+        },
+        {
+          "value": "inhabitants",
+          "language": "en"
+        },
+        {
+          "value": "residents",
+          "language": "en"
+        },
+        {
+          "value": "births",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "unit:persons",
+      "type": "unit",
+      "prefLabels": [
+        {
+          "value": "persons",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "people",
+          "language": "en"
+        },
+        {
+          "value": "inhabitants",
+          "language": "en"
+        },
+        {
+          "value": "residents",
+          "language": "en"
+        },
+        {
+          "value": "population",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "unit:percentage",
+      "type": "unit",
+      "prefLabels": [
+        {
+          "value": "percentage",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "percent",
+          "language": "en"
+        },
+        {
+          "value": "rate",
+          "language": "en"
+        },
+        {
+          "value": "%",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "unit:currency",
+      "type": "unit",
+      "prefLabels": [
+        {
+          "value": "currency",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "usd",
+          "language": "en"
+        },
+        {
+          "value": "dollars",
+          "language": "en"
+        },
+        {
+          "value": "current us$",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:ca-ns",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Nova Scotia",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Nouvelle-Écosse",
+          "language": "en"
+        },
+        {
+          "value": "NS",
+          "language": "en"
+        },
+        {
+          "value": "N.S.",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:us-ca",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "California",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Calif.",
+          "language": "en"
+        },
+        {
+          "value": "CA",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:us",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "United States",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "USA",
+          "language": "en"
+        },
+        {
+          "value": "U.S.",
+          "language": "en"
+        },
+        {
+          "value": "US",
+          "language": "en"
+        },
+        {
+          "value": "United States of America",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:ca",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Canada",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Canadian",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:de",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Germany",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Deutschland",
+          "language": "en"
+        },
+        {
+          "value": "Allemagne",
+          "language": "en"
+        },
+        {
+          "value": "German",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:fr",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "France",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "French",
+          "language": "en"
+        },
+        {
+          "value": "Frankreich",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:europe",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Europe",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "European",
+          "language": "en"
+        },
+        {
+          "value": "EUROPE",
+          "language": "en"
+        },
+        {
+          "value": "European Union",
+          "language": "en"
+        },
+        {
+          "value": "EU",
+          "language": "en"
+        },
+        {
+          "value": "EU27",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:uk",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "United Kingdom",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Great Britain",
+          "language": "en"
+        },
+        {
+          "value": "UK",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:it",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Italy",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Italia",
+          "language": "en"
+        },
+        {
+          "value": "Italian",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:es",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Spain",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "España",
+          "language": "en"
+        },
+        {
+          "value": "Spanish",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "geography:mt",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Malta",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "Maltese",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "period:year",
+      "type": "period",
+      "prefLabels": [
+        {
+          "value": "year",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "annual",
+          "language": "en"
+        },
+        {
+          "value": "yearly",
+          "language": "en"
+        },
+        {
+          "value": "by year",
+          "language": "en"
+        },
+        {
+          "value": "per year",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "period:point-in-time",
+      "type": "period",
+      "prefLabels": [
+        {
+          "value": "point in time",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "as at",
+          "language": "en"
+        },
+        {
+          "value": "on 1 january",
+          "language": "en"
+        },
+        {
+          "value": "1 january",
+          "language": "en"
+        },
+        {
+          "value": "as of",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "period:quarter",
+      "type": "period",
+      "prefLabels": [
+        {
+          "value": "quarter",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "quarterly",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "period:month",
+      "type": "period",
+      "prefLabels": [
+        {
+          "value": "month",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "monthly",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "population:live-births",
+      "type": "population",
+      "prefLabels": [
+        {
+          "value": "live births",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "births",
+          "language": "en"
+        },
+        {
+          "value": "birth certificates",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "population:residents",
+      "type": "population",
+      "prefLabels": [
+        {
+          "value": "residents",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "population",
+          "language": "en"
+        },
+        {
+          "value": "inhabitants",
+          "language": "en"
+        },
+        {
+          "value": "usual residents",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "population:households",
+      "type": "population",
+      "prefLabels": [
+        {
+          "value": "households",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "household",
+          "language": "en"
+        },
+        {
+          "value": "families",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "population:labor-force",
+      "type": "population",
+      "prefLabels": [
+        {
+          "value": "labor force",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "labour force",
+          "language": "en"
+        },
+        {
+          "value": "workforce",
+          "language": "en"
+        },
+        {
+          "value": "employment",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "population:babies",
+      "type": "population",
+      "prefLabels": [
+        {
+          "value": "babies",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "infants",
+          "language": "en"
+        },
+        {
+          "value": "children",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "rowMeaning:ranked-name-count",
+      "type": "rowMeaning",
+      "prefLabels": [
+        {
+          "value": "ranked baby name count",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "rank",
+          "language": "en"
+        },
+        {
+          "value": "ranks and counts",
+          "language": "en"
+        },
+        {
+          "value": "top 25 baby names",
+          "language": "en"
+        },
+        {
+          "value": "most popular baby names",
+          "language": "en"
+        },
+        {
+          "value": "top twenty baby names",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "rowMeaning:population-estimate",
+      "type": "rowMeaning",
+      "prefLabels": [
+        {
+          "value": "population estimate",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "population on 1 january",
+          "language": "en"
+        },
+        {
+          "value": "population estimate",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "rowMeaning:unemployment-rate-observation",
+      "type": "rowMeaning",
+      "prefLabels": [
+        {
+          "value": "unemployment rate observation",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "unemployment rate",
+          "language": "en"
+        },
+        {
+          "value": "jobless rate",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    },
+    {
+      "id": "rowMeaning:air-quality-measurement",
+      "type": "rowMeaning",
+      "prefLabels": [
+        {
+          "value": "air quality measurement",
+          "language": "en"
+        }
+      ],
+      "altLabels": [
+        {
+          "value": "air quality",
+          "language": "en"
+        },
+        {
+          "value": "air pollutant concentration",
+          "language": "en"
+        }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Curated vocabulary concept for deterministic metadata mapping."
+    }
+  ]
+}

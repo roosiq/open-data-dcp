@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "most-popular-baby-names",
+    "title": "Most Popular Baby Names",
+    "identifier": "ecf5bb45-f5bb-409d-a2c7-c58b294f9426",
+    "publisher": "California Department of Public Health",
+    "organization": { "name": "State of California" },
+    "keyword": ["baby names", "girl names", "boy names", "female", "male", "sex", "vital statistics"],
+    "theme": ["Health & Human Services"],
+    "last_harvested_date": "2026-09-18T15:29:15.367406",
+    "description": "This dataset contains ranks and counts for the top 25 baby names by sex for live births that occurred in California (by occurrence).",
+    "dcat": {
+      "title": "Most Popular Baby Names",
+      "description": "This dataset contains ranks and counts for the top 25 baby names by sex for live births that occurred in California (by occurrence).",
+      "identifier": "ecf5bb45-f5bb-409d-a2c7-c58b294f9426",
+      "keyword": ["baby names", "girl names", "boy names", "female", "male", "sex"],
+      "theme": ["Health & Human Services"],
+      "license": "http://www.opendefinition.org/licenses/cc-by",
+      "modified": "2026-09-18T15:29:15.367406",
+      "publisher": { "@type": "org:Organization", "name": "California Department of Public Health" },
+      "distribution": [
+        {
+          "title": "1960-2024 Top 25 Baby Names by Sex by Year",
+          "description": "This data table reports ranks and counts for the top 25 baby names by sex for live births that occurred in California.",
+          "downloadURL": "https://data.chhs.ca.gov/dataset/4a8cb74f-c4fa-458a-8ab1-5f2c0b2e22e3/resource/f3fe42ed-4441-4fd8-bf53-92fb80a246da/download/20251112_babyname.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        },
+        {
+          "title": "All resource data",
+          "downloadURL": "https://data.chhs.ca.gov/dataset/4a8cb74f-c4fa-458a-8ab1-5f2c0b2e22e3/resource/10a32c9a-bf33-4545-9176-a8eac80b7ed9/download/most-popular-baby-names-2005-current-xv2rwpc1.zip",
+          "mediaType": "application/zip",
+          "format": "ZIP"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "baby-names-from-social-security-card-applications-national-data",
+    "title": "Baby Names from Social Security Card Applications - National Data",
+    "identifier": "US-GOV-SSA-338",
+    "publisher": "Social Security Administration",
+    "organization": { "name": "Social Security Administration" },
+    "keyword": ["Baby Names", "Social Security Administration (SSA)", "2024"],
+    "description": "The data (name, year of birth, sex, and number) are from a 100 percent sample of Social Security card applications.",
+    "dcat": {
+      "title": "Baby Names from Social Security Card Applications - National Data",
+      "description": "The data (name, year of birth, sex, and number) are from a 100 percent sample of Social Security card applications.",
+      "identifier": "US-GOV-SSA-338",
+      "keyword": ["Baby Names", "Social Security Administration (SSA)"],
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "2026-05-08",
+      "language": ["en"],
+      "landingPage": { "accessURL": "https://www.ssa.gov/oact/babynames/index.html" },
+      "publisher": { "@type": "Organization", "name": "Social Security Administration" },
+      "distribution": [
+        {
+          "title": "National baby names archive",
+          "downloadURL": "https://www.ssa.gov/oact/babynames/names.zip",
+          "mediaType": "application/zip",
+          "format": "ZIP"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "unemployment-rate-county",
+    "title": "Unemployment rate by county",
+    "identifier": "unemployment-rate-county",
+    "publisher": "Example Labor Statistics Office",
+    "keyword": ["unemployment rate", "jobless rate", "county", "annual"],
+    "theme": ["Labor"],
+    "description": "Annual unemployment rate and jobless rate by county.",
+    "dcat": {
+      "title": "Unemployment rate by county",
+      "description": "Annual unemployment rate and jobless rate by county.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "2026-04-01",
+      "publisher": { "name": "Example Labor Statistics Office" },
+      "distribution": [
+        {
+          "title": "Unemployment rate CSV",
+          "downloadURL": "https://data.example.gov/unemployment-rate.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "air-quality-index-county",
+    "title": "Air Quality Index by county",
+    "identifier": "air-quality-index-county",
+    "publisher": "Example Environmental Agency",
+    "keyword": ["air quality", "air quality index", "AQI", "ozone"],
+    "theme": ["Environment"],
+    "description": "Annual air quality index and ozone measurements by county.",
+    "dcat": {
+      "title": "Air Quality Index by county",
+      "description": "Annual air quality index and ozone measurements by county.",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "2026-03-15",
+      "publisher": { "name": "Example Environmental Agency" },
+      "distribution": [
+        {
+          "title": "Air quality CSV",
+          "downloadURL": "https://data.example.gov/air-quality.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "quasi-jobless-households-rate",
+    "title": "Quasi-jobless households rate",
+    "identifier": "quasi-jobless-households-rate",
+    "publisher": "Example Social Statistics Office",
+    "keyword": ["quasi-jobless households", "households", "low work intensity"],
+    "theme": ["Society"],
+    "description": "Share of households with low work intensity; related to but distinct from unemployment rate.",
+    "dcat": {
+      "title": "Quasi-jobless households rate",
+      "description": "Quasi-jobless households rate for regions.",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "2026-02-01",
+      "publisher": { "name": "Example Social Statistics Office" },
+      "distribution": [
+        {
+          "title": "Quasi-jobless households CSV",
+          "downloadURL": "https://data.example.gov/quasi-jobless-households.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "legacy-insecure-url",
+    "title": "Legacy insecure URL dataset",
+    "identifier": "legacy-insecure-url",
+    "publisher": "Example Agency",
+    "keyword": ["legacy"],
+    "description": "A metadata record whose declared download URL is HTTP only.",
+    "dcat": {
+      "title": "Legacy insecure URL dataset",
+      "description": "A metadata record whose declared download URL is HTTP only.",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "2025-01-01",
+      "publisher": { "name": "Example Agency" },
+      "distribution": [
+        {
+          "title": "Legacy CSV",
+          "downloadURL": "http://data.example.gov/legacy.csv",
+          "mediaType": "text/csv",
+          "format": "CSV"
+        }
+      ]
+    }
+  }
+]

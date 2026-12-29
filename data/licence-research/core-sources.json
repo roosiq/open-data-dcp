@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-29",
+  "scope": "Authoritative licence evidence candidates for the core registered data sources named in the asset-verification plan. Research only: this file does not confirm any individual dataset or distribution as open.",
+  "disclaimer": "Every entry is an evidence candidate requiring review and asset-level scope matching. A portal-wide policy or CC0 metadata licence never automatically confirms an individual distribution, and third-party or separately licensed records must be checked per dataset. Claims that could not be established from the cited page are marked as such.",
+  "sources": [
+    {
+      "id": "data.gov",
+      "publisher": "U.S. General Services Administration (GSA) — Data.gov",
+      "source": "Data.gov catalog (catalog.data.gov; federal, state, local, tribal, university and multiple-source records)",
+      "termsUrl": "https://data.gov/privacy-policy/#licensing",
+      "relatedUrls": [
+        "https://resources.data.gov/open-licenses/",
+        "https://www.usa.gov/government-copyright",
+        "https://resources.data.gov/catalog-api/"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Varies by dataset; U.S. federal government works default to U.S. public domain, while non-federal records may carry different licences. The DCAT-US metadata standard includes a per-dataset `license` URL field.",
+      "licenceId": "per-dataset (no single portal-wide SPDX ID); federal-works default: U.S. Public Domain / us-gov-work",
+      "commercialUse": {
+        "status": "varies-by-dataset",
+        "summary": "For most U.S. federal data, Data.gov states the data is offered free and without restriction (federal government works default to public domain), except where individual dataset pages say otherwise. Non-federal data may have different licensing. A portal-wide commercial permission for every catalog distribution is not established.",
+        "quotes": [
+          {
+            "url": "https://data.gov/privacy-policy/#licensing",
+            "quote": "In most cases, U.S. Federal data available through Data.gov is offered free and without restriction. Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection under 17 U.S.C. § 105. In case of exceptions to the general rule that federal datasets are available without restrictions, users should check the “Access & Use Information” section for each dataset."
+          },
+          {
+            "url": "https://data.gov/privacy-policy/#licensing",
+            "quote": "Non-federal data available through Data.gov may have different licensing."
+          },
+          {
+            "url": "https://www.usa.gov/government-copyright",
+            "quote": "Not everything that appears on a federal government website is a government work. Government work is something created by a U.S. government officer or employee as part of their official duties. Content on federal websites may include protected intellectual property used with the right holder's permission. Check with the federal agency or program that manages the website to make sure the materials are not restricted before using them."
+          },
+          {
+            "url": "https://www.usa.gov/government-copyright",
+            "quote": "The U.S. government work designation does not apply to works of state and local governments. Those works may be protected by copyright."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "varies-by-dataset",
+        "summary": "Federal government works are stated to default to U.S. public domain and federal datasets are generally offered without restriction, but the catalog page explicitly directs users to each dataset's Access & Use Information for exceptions. Non-federal data may have different terms. There is no single license statement covering all distributions in the catalog.",
+        "quotes": [
+          {
+            "url": "https://data.gov/privacy-policy/#licensing",
+            "quote": "Check the “Access and Use Information” section on each dataset page to find the terms applicable to that particular dataset."
+          },
+          {
+            "url": "https://resources.data.gov/open-licenses/",
+            "quote": "Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection under 17 U.S.C. § 105. Government works are by default in the U.S. Public Domain."
+          },
+          {
+            "url": "https://resources.data.gov/open-licenses/",
+            "quote": "The OPEN Government Data Act (Title II of the Foundations for Evidence-Based Policymaking Act of 2018, P.L. 115-435) requires agencies to make their data publicly available in open, machine-readable formats and to apply open licenses so that if data are made public there are no restrictions on copying, publishing, distributing, transmitting, adapting, or otherwise using the information for any purpose, commercial or non-commercial."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "varies-by-dataset",
+        "summary": "Some agency materials require attribution or specific license conditions (for example CC BY); public-domain federal works may not require attribution. Check the dataset metadata and agency page.",
+        "quotes": [
+          {
+            "url": "https://www.usa.gov/government-copyright",
+            "quote": "In some cases, agencies will have specific language that they request you include with the materials they allow you to use. In other cases, agencies may release copyright-protected materials under a Creative Commons “CC-BY” or similar license, which requires attribution for use."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The catalog explicitly aggregates federal, state, local, tribal, university and multiple-source records; non-federal records may carry different licences.",
+        "The federal public-domain default applies to works created by U.S. government employees within the scope of employment; it does not cover third-party intellectual property used with permission or state/local government works.",
+        "Each dataset page has an Access & Use Information / license field that must be resolved per dataset and per distribution; a missing or null license field cannot be treated as open.",
+        "The catalog records can point to external agency or publisher hosts, whose own terms and access rules apply.",
+        "The existing repo metadata licence `us-gov-work` pointing to usa.gov/government-copyright describes a federal-works default, not a portal-wide licence for all Data.gov catalog metadata or records. No explicit portal-wide metadata-waiver statement was found on the cited pages."
+      ],
+      "portalWidePolicy": {
+        "supported": false,
+        "assessment": "must-assess-per-dataset",
+        "rationale": "Data.gov itself says federal data is generally free without restriction but directs users to each dataset's Access & Use Information for exceptions, and says non-federal data may have different licensing. A federal-works default is usable as a candidate heuristic only after confirming the publishing agency and the dataset-level license field."
+      },
+      "usableFor": [
+        "Identifying the dataset-level license field and Access & Use Information as the controlling evidence.",
+        "Treating U.S. federal employee-created works as public-domain candidates, subject to agency-specific exceptions.",
+        "Flagging non-federal (state, local, tribal, university, multiple-source) records for separate review."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic",
+      "staleOrInsufficientEvidenceUrls": [
+        {
+          "url": "https://www.usa.gov/government-copyright",
+          "issue": "Page is live, but it is a general federal-works guidance page and does not establish a portal-wide Data.gov catalog licence; it explicitly cautions that not everything on federal websites is a government work and that state/local works may be copyrighted."
+        }
+      ]
+    },
+    {
+      "id": "data.europa.eu",
+      "publisher": "European Commission — Publications Office of the European Union (data.europa.eu)",
+      "source": "data.europa.eu (EU open data portal and metadata catalog)",
+      "termsUrl": "https://data.europa.eu/en/copyright-notice",
+      "relatedUrls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Portal metadata: CC0 1.0 Universal Public Domain Dedication. Editorial website content: CC BY 4.0. Published resources/datasets: licence chosen by the owner and displayed with the resource.",
+      "licenceId": "CC0-1.0 (portal metadata); CC-BY-4.0 (editorial content); per-resource licences for published datasets",
+      "commercialUse": {
+        "status": "allowed-for-portal-metadata-varies-for-resources",
+        "summary": "Portal metadata is dedicated to the public domain under CC0 1.0. Editorial content owned by the EU is CC BY 4.0, allowing reuse with credit and indication of changes. Individual published resources are governed by their own licence, and resources without licence information require consulting the original portal; therefore commercial use of resource contents is not established at portal level.",
+        "quotes": [
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "To the extent possible under law, the European Union has waived all copyright and related or neighbouring rights to metadata of the open data portal via Creative Commons CC0 1.0 Universal Public Domain Dedication deed."
+          },
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "Unless otherwise noted (e.g. in individual copyright notices), the reuse of the editorial content on this website owned by the EU is authorized under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence. This means that reuse is allowed, provided appropriate credit is given and any changes are indicated."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-for-portal-metadata-varies-for-resources",
+        "summary": "Metadata may be reused under CC0 1.0. For published resources, the resource's displayed licence controls; if no licence is shown, users must consult the original portal. Third-party works and identifiable-person content may require separate permission.",
+        "quotes": [
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "Most of the resources published display a specific reference to the licence under which the owner has chosen to release them."
+          },
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "For the resources without licence information, users must consult the licence conditions in the original portal where the resources were initially published."
+          },
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "You may be required to clear additional rights if a specific content depicts identifiable private individuals or includes third-party works. To use or reproduce content that is not owned by the EU, you may need to seek permission directly from the respective rightholders."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "required-for-editorial-content; metadata-CC0-no-attribution-required",
+        "summary": "CC0 metadata requires no attribution as a legal condition; CC BY 4.0 editorial content requires appropriate credit and indication of changes. Resource-level licences may add attribution conditions.",
+        "quotes": [
+          {
+            "url": "https://data.europa.eu/en/copyright-notice",
+            "quote": "This means that reuse is allowed, provided appropriate credit is given and any changes are indicated."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The CC0 dedication is expressly for metadata of the open data portal, not for the published data resources themselves.",
+        "Each published resource carries its own licence; resources without licence information must be checked on the original portal.",
+        "Third-party works, identifiable private individuals, patents, trademarks, registered designs, logos and names may require separate permission or be excluded.",
+        "The portal aggregates datasets from EU institutions and national/regional/local portals, so the original publisher's terms and scope can differ.",
+        "Words such as 'resource' and 'metadata' must be mapped carefully to the platform's dataset vs distribution distinction; only catalog metadata is covered by the portal CC0 statement."
+      ],
+      "portalWidePolicy": {
+        "supported": "metadata-only",
+        "assessment": "portal-wide-for-metadata; must-assess-resource-contents-per-dataset",
+        "rationale": "The copyright notice supports a portal-wide CC0 dedication for portal metadata. It explicitly withholds that conclusion for published resources and directs users to each resource's licence or original portal."
+      },
+      "usableFor": [
+        "Portal metadata records; catalog metadata citations and attribution fields.",
+        "Requiring resource-level licence resolution for distributions hosted or catalogued by data.europa.eu.",
+        "Identifying the copyright notice as the current authoritative terms page."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic",
+      "staleOrInsufficientEvidenceUrls": [
+        {
+          "url": "https://data.europa.eu/en/terms-and-conditions",
+          "issue": "Returned HTTP 404 on 2026-12-29. This URL is currently referenced in data/harvest-sources.json as the metadata licence URL; it should not be relied on as live evidence."
+        },
+        {
+          "url": "https://data.europa.eu/en/terms",
+          "issue": "Returned HTTP 404 on 2026-12-29. This URL is currently referenced in data/licences.json publisherEvidence for data.europa.eu; the current live page is https://data.europa.eu/en/copyright-notice."
+        }
+      ]
+    },
+    {
+      "id": "open.canada.ca",
+      "publisher": "Government of Canada — Open Government Portal (open.canada.ca)",
+      "source": "open.canada.ca (CKAN-based Government of Canada open data catalog)",
+      "termsUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "relatedUrls": [
+        "https://open.canada.ca/en/frequently-asked-questions"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Open Government Licence – Canada, version 2.0 (OGL-Canada-2.0)",
+      "licenceId": "OGL-Canada-2.0",
+      "commercialUse": {
+        "status": "allowed",
+        "summary": "The licence grants a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to attribution and the stated conditions.",
+        "quotes": [
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below."
+          },
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-with-conditions",
+        "summary": "Copying, modification, publication, translation, adaptation, distribution and other lawful use are expressly permitted. Attribution to the Information Provider is required, and the licence does not cover excluded third-party rights, personal information or official symbols.",
+        "quotes": [
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+          },
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "Contains information licensed under the Open Government Licence – Canada."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "required",
+        "summary": "Attribution statement and, where possible, a link to the licence are required. If no specific provider statement is supplied and multiple providers make individual attribution impractical, the prescribed statement is: 'Contains information licensed under the Open Government Licence – Canada.'",
+        "quotes": [
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "Acknowledge the source of the Information by including any attribution statement specified by the Information Provider(s) and, where possible, provide a link to this licence."
+          },
+          {
+            "url": "https://open.canada.ca/en/open-government-licence-canada",
+            "quote": "Contains information licensed under the Open Government Licence – Canada."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The licence expressly excludes personal information, third-party rights the Information Provider is not authorized to license, official symbols and other intellectual-property rights.",
+        "Individual CKAN records may carry a different license id; the record-level licence metadata must be checked before applying OGL-Canada-2.0.",
+        "Third-party or separately licensed datasets in the catalog are not automatically covered just because they are listed on open.canada.ca.",
+        "The licence does not imply endorsement and terminates automatically for breach.",
+        "The version is expressly identified as version 2.0; use the version in force on the date the information was accessed."
+      ],
+      "portalWidePolicy": {
+        "supported": "portal-default-with-exceptions",
+        "assessment": "portal-wide-default-for-OGL-records; must-check-record-licence-and-third-party-exclusions",
+        "rationale": "The Open Government Licence – Canada 2.0 is a Government of Canada-wide open licence with broad commercial-use and redistribution permissions. However, its own exemptions and the catalog's per-record licence fields mean it should be applied only where the record and underlying content are actually offered under OGL-Canada-2.0 and no third-party exclusion applies."
+      },
+      "usableFor": [
+        "Records whose CKAN licence id is ca-ogl-lgo / OGL-Canada-2.0 and whose content is Government of Canada information not subject to an exemption.",
+        "Establishing attribution text and commercial/redistribution permissions for those records."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "statcan",
+      "publisher": "Statistics Canada (Government of Canada)",
+      "source": "Statistics Canada Web Data Service (WDS) and WDS catalogue",
+      "termsUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "relatedUrls": [
+        "https://www.statcan.gc.ca/en/reference/licence",
+        "https://www.statcan.gc.ca/en/developers/wds"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Statistics Canada Open Licence",
+      "licenceId": "statcan-open-licence (repo metadata id); not the same instrument as OGL-Canada-2.0",
+      "commercialUse": {
+        "status": "allowed-with-conditions",
+        "summary": "The licence grants a worldwide, royalty-free, non-exclusive licence to use, reproduce, publish, freely distribute or sell the Information and Value-added Products, and to sublicence those rights under terms consistent with the licence. Conditions include accurate reproduction, no endorsement or misrepresentation, lawful use, no re-identification/linking, and source acknowledgment.",
+        "quotes": [
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "Subject to this licence, Statistics Canada grants you a worldwide, royalty-free, non-exclusive licence to:"
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "use, reproduce, publish, freely distribute, or sell the Information;"
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "use, reproduce, publish, freely distribute, or sell Value-added Products;"
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "sublicence any or all such rights, under terms consistent with this licence."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-with-conditions",
+        "summary": "Free distribution and sale of the Information and Value-added Products are permitted, as is sublicensing under consistent terms. Redistribution requires the prescribed Statistics Canada source notice and compliance with accuracy, non-endorsement, non-reidentification and no-reverse-engineering conditions.",
+        "quotes": [
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "use, reproduce, publish, freely distribute, or sell the Information;"
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "sublicence any or all such rights, under terms consistent with this licence."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "required-with-prescribed-notices",
+        "summary": "The licence requires a prescribed source notice for licensed rights and a prescribed adaptation notice for Value-added Products.",
+        "quotes": [
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "Source: Statistics Canada, name of product, reference date. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada."
+          },
+          {
+            "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+            "quote": "Adapted from Statistics Canada, name of product, reference date. This does not constitute an endorsement by Statistics Canada of this product."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The licence defines 'Information' as Statistics Canada non-confidential results 'for which Statistics Canada is the owner or a licensee of all intellectual property rights'; third-party rights are expressly preserved.",
+        "Use must not attempt to identify an individual/business/organization by merging or linking with other databases, and must not suggest Statistics Canada endorsement.",
+        "The WDS page describes API access but does not publish a separate WDS licence; the site's Open Licence is the licence page cited by the harvest configuration. No separate WDS-specific terms were located.",
+        "Some tables or series could include third-party content or data with separate terms; verify per cube/table where third-party provenance is indicated.",
+        "The repo's registry currently labels statcan:cubes with OGL-Canada-2.0 wording, while the harvest source uses the distinct Statistics Canada Open Licence id `statcan-open-licence`; this is a consistency issue to review separately."
+      ],
+      "portalWidePolicy": {
+        "supported": "portal-default-with-caveats",
+        "assessment": "portal-wide-default-for-Statistics-Canada-owned-information; verify-third-party-and-per-dataset",
+        "rationale": "The Statistics Canada Open Licence is a broad site-level licence for Statistics Canada Information and permits commercial use, distribution, sale and sublicensing. Its definition is limited to Information for which Statistics Canada owns or licenses all intellectual-property rights, and it preserves third-party rights, so WDS cubes should still be checked for third-party provenance."
+      },
+      "usableFor": [
+        "Statistics Canada WDS tables/cubes owned by Statistics Canada and not subject to third-party rights.",
+        "Establishing commercial-use, redistribution, sublicensing and attribution obligations for those tables."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic",
+      "staleOrInsufficientEvidenceUrls": [
+        {
+          "url": "https://www.statcan.gc.ca/en/reference/licence",
+          "issue": "This harvest-config URL currently resolves to the same Statistics Canada Open Licence page at /en/terms-conditions/open-licence, so it is usable, but the canonical current URL is https://www.statcan.gc.ca/en/terms-conditions/open-licence."
+        }
+      ]
+    },
+    {
+      "id": "worldbank",
+      "publisher": "The World Bank (World Bank Group)",
+      "source": "World Bank Data Catalog / World Bank APIs and indicator datasets",
+      "termsUrl": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "relatedUrls": [
+        "https://data.worldbank.org/summary-terms-of-use",
+        "https://www.worldbank.org/ext/en/legal/terms-conditions"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Creative Commons Attribution 4.0 International (CC BY 4.0) with additional mandatory terms, unless specifically labeled otherwise",
+      "licenceId": "CC-BY-4.0",
+      "commercialUse": {
+        "status": "allowed-with-conditions-subject-to-exceptions",
+        "summary": "Unless specifically labeled otherwise, World Bank Datasets are provided under CC BY 4.0 with additional mandatory terms. The summary page explicitly permits copying, distributing, adapting, displaying or including the data in products for commercial or noncommercial purposes at no cost, subject to attribution and the additional terms, and subject to third-party dataset exceptions.",
+        "quotes": [
+          {
+            "url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+            "quote": "Unless specifically labeled otherwise, these Datasets are provided to you under a Creative Commons Attribution 4.0 International License (CC BY 4.0), with the additional terms below."
+          },
+          {
+            "url": "https://data.worldbank.org/summary-terms-of-use",
+            "quote": "Unless indicated otherwise in the data or indicator metadata, you are free to copy, distribute, adapt, display or include the data in other products for commercial or noncommercial purposes at no cost under a Creative Commons Attribution 4.0 International License, with the additional terms below."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-with-conditions-subject-to-exceptions",
+        "summary": "Copying, downloading, sharing data with third parties and use of APIs are permitted under the Dataset Terms, with mandatory attribution and dispute-resolution/arbitration additions. Third-party datasets and indicators may not be redistributed or reused without the original provider's consent or may have different terms.",
+        "quotes": [
+          {
+            "url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+            "quote": "You may extract, download, and make copies of the data contained in the Datasets, and you may share that data with third parties according to these terms of use."
+          },
+          {
+            "url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+            "quote": "Some datasets and indicators are provided by third parties, and may not be redistributed or reused without the consent of the original data provider, or may be subject to terms and conditions that are different from those described above. Where applicable, these conditions are included in the dataset or indicator metadata."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "required-with-attribution-format",
+        "summary": "Attribution to The World Bank and its data providers is required, generally as 'The World Bank: Dataset name: Data source (if known).' When sharing or sublicensing, the same acknowledgment requirement must be passed on.",
+        "quotes": [
+          {
+            "url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+            "quote": "You agree to provide attribution to The World Bank and its data providers in the following format: The World Bank: Dataset name: Data source (if known). When sharing or facilitating access to the Datasets, you agree to include the same acknowledgment requirement in any sub-licenses of the data that you grant, and a requirement that any sub-licensees do the same."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "Third-party datasets and indicators can carry different or more restrictive terms and must be checked in the dataset or indicator metadata.",
+        "The general World Bank website Terms & Conditions state content is for informational and non-commercial purposes unless otherwise stated, but the Dataset Terms explicitly prevail over the general Terms where they conflict.",
+        "The Dataset Terms include additional mandatory dispute-resolution/arbitration wording beyond standard CC BY 4.0; those additions should be carried in attribution/use notes.",
+        "The summary page is only a summary and points to the Terms of Use for Datasets as the controlling agreement.",
+        "Some distributions may be hosted on external provider sites; their terms apply in addition."
+      ],
+      "portalWidePolicy": {
+        "supported": "portal-default-with-exceptions",
+        "assessment": "portal-wide-default-for-World-Bank-datasets; must-check-per-dataset-and-third-party-exceptions",
+        "rationale": "The Dataset Terms set CC BY 4.0 as the default for World Bank Datasets but expressly preserve 'unless specifically labeled otherwise' and third-party dataset/indicator exceptions. A portal-wide default is usable only with per-indicator metadata checks."
+      },
+      "usableFor": [
+        "World Bank-owned datasets/indicators such as the World Bank API indicators, subject to checking per-indicator metadata for third-party or special terms.",
+        "Establishing attribution format and redistribution permissions for World Bank-owned datasets."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic",
+      "staleOrInsufficientEvidenceUrls": [
+        {
+          "url": "https://data.worldbank.org/terms-of-use",
+          "issue": "Returned HTTP 404 on 2026-12-29 and is currently referenced in data/licences.json publisherEvidence for World Bank. Use the current summary page or the /ext/ Terms of Use for Datasets page instead."
+        },
+        {
+          "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+          "issue": "On 2026-12-29 this legacy URL resolved to the general World Bank Group Terms & Conditions page rather than the dataset-specific terms. The current dataset-specific page is https://www.worldbank.org/ext/en/legal/terms-conditions/datasets."
+        }
+      ]
+    },
+    {
+      "id": "eurostat",
+      "publisher": "European Commission — Eurostat",
+      "source": "Eurostat data browser / statistical datasets and metadata",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "relatedUrls": [
+        "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+        "https://eur-lex.europa.eu/eli/dec/2011/833/oj"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Eurostat copyright notice and European Commission reuse policy (Commission Decision 2011/833/EU); editorial website content is CC BY 4.0, while reuse of statistical data, metadata, publications and other dissemination tools for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+      "licenceId": "eurostat-reuse-policy; CC-BY-4.0 explicitly stated for editorial content (statistical datasets are governed by the reuse statement with attribution, not an explicit CC BY 4.0 label on this page)",
+      "commercialUse": {
+        "status": "allowed-with-exceptions-and-attribution",
+        "summary": "The page authorises reuse of statistical data, metadata, publications and other dissemination tools for commercial or non-commercial purposes provided the source is acknowledged, subject to individual copyright notices and listed exceptions. It does not explicitly say 'CC BY 4.0' for statistical datasets; it says editorial content is CC BY 4.0 and separately authorises statistical-data reuse under Commission Decision 2011/833/EU.",
+        "quotes": [
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "The copyright for the editorial content of this website, which is owned by the EU, is licensed under the Creative Commons Attribution 4.0 International licence."
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged. The reuse policy of the European Commission is implemented by the Decision of 12 December 2011."
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "There is no special procedure or requirement for a written licence. Just download the material and use it, unless the material is listed in the exceptions above."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-with-attribution-and-exceptions",
+        "summary": "Reuse is authorised for commercial or non-commercial purposes with source acknowledgment and conditions for modifications/translations. Third-party material, logos/trademarks, non-EU/EFTA/candidate country data and specific trade-data exceptions may not be commercially reused or require permission.",
+        "quotes": [
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged."
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "These general principles can be subject to conditions which may be specified in individual copyright notices. Therefore, users are advised to refer to the copyright information on the individual documents."
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "The permission granted above does not extend to any material whose copyright is identified as belonging to a third-party, such as photos or illustrations from copyright holders other than the European Union. In these circumstances, authorisation must be obtained from the relevant copyright holder(s)."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "required",
+        "summary": "Source acknowledgment is required; modifications/translations must be stated clearly and include a non-responsibility disclaimer; prescribed citation formats are provided.",
+        "quotes": [
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged."
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+            "quote": "When reuse involves translations of publications or modifications to the data or text, this must be stated clearly to the end user of the information. A disclaimer regarding the non-responsibility of Eurostat shall be included."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The page lists exceptions: third-party material; data from non-EU, non-EFTA and non-candidate countries; trade data from Liechtenstein and Switzerland for specified classifications from 1995; and Austrian trade data at 8-digit Combined Nomenclature detail.",
+        "Data identified as belonging to sources other than Eurostat may not be reused for commercial purposes.",
+        "Individual copyright notices can impose additional conditions.",
+        "The exact text explicitly calls editorial content CC BY 4.0; applying CC-BY-4.0 as the licence ID to statistical datasets is a mapping inference from the reuse policy and attribution condition and should be recorded as such.",
+        "Logos and trademarks are excluded except when redistributed as an integral unchanged part of a Eurostat publication."
+      ],
+      "portalWidePolicy": {
+        "supported": "portal-default-with-exceptions",
+        "assessment": "portal-wide-default-for-Eurostat-owned-data-with-dataset-exceptions",
+        "rationale": "Eurostat provides a broad portal-wide reuse authorisation for statistical data with attribution, but it explicitly makes that authorisation subject to individual copyright notices and lists exceptions, including non-Eurostat data. Dataset-level and country/source checks remain necessary."
+      },
+      "usableFor": [
+        "Eurostat-owned statistical data for EU/EFTA/candidate countries, subject to attribution and the listed exceptions.",
+        "Identifying datasets and views that require commercial-use exclusion or rights-holder permission."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "openalex",
+      "publisher": "OurResearch — OpenAlex",
+      "source": "OpenAlex scholarly metadata dataset and API",
+      "termsUrl": "https://help.openalex.org/data/how-its-built/",
+      "relatedUrls": [
+        "https://help.openalex.org/api/authentication/",
+        "https://help.openalex.org/access/pricing/",
+        "https://ourresearch.gitbook.io/help.openalex.org/faq"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "CC0 1.0 Universal public-domain dedication (OpenAlex data)",
+      "licenceId": "CC0-1.0",
+      "commercialUse": {
+        "status": "allowed",
+        "summary": "OpenAlex data is released under CC0 with no non-commercial carve-out; charging users for applications built on the data is expressly stated as fine. Paid OpenAlex services are for API capacity/support, not for the data licence.",
+        "quotes": [
+          {
+            "url": "https://help.openalex.org/api/authentication/",
+            "quote": "Charging your own users is fine: the data is CC0, with no non-commercial carve-out and no license to buy."
+          },
+          {
+            "url": "https://help.openalex.org/data/how-its-built/",
+            "quote": "However you access it, the data is free: everything is released under a CC0 public-domain license, with no “personal use only” carve-out and no permission to ask."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed",
+        "summary": "All OpenAlex data is released under CC0 1.0, which permits reuse and distribution without restriction; no attribution is legally required under CC0. API access and rate limits are separate operational terms.",
+        "quotes": [
+          {
+            "url": "https://help.openalex.org/data/how-its-built/",
+            "quote": "However you access it, the data is free: everything is released under a CC0 public-domain license, with no “personal use only” carve-out and no permission to ask."
+          },
+          {
+            "url": "https://ourresearch.gitbook.io/help.openalex.org/faq",
+            "quote": "OpenAlex data is licensed as CC0 so it is free to use and distribute."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "not-required-by-CC0; citation-courtesy",
+        "summary": "CC0 1.0 does not impose an attribution condition. OpenAlex separately asks users to cite OpenAlex as a courtesy; that is not a licence condition.",
+        "quotes": [
+          {
+            "url": "https://help.openalex.org/data/how-its-built/",
+            "quote": "everything is released under a CC0 public-domain license"
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The CC0 statement covers the OpenAlex dataset (entities/metadata) regardless of access method (website, API, snapshot).",
+        "OpenAlex aggregates records from Crossref, DataCite, PubMed, repositories and other sources, but it releases its compiled dataset under CC0; external full texts, publisher PDFs and linked landing pages are not part of that dataset and are not licensed by this statement.",
+        "OpenAlex's per-work open-access licence fields describe licences of individual works; they are not the licence of the OpenAlex dataset.",
+        "API keys, rate limits and paid service tiers are separate from the data licence."
+      ],
+      "portalWidePolicy": {
+        "supported": true,
+        "assessment": "portal-wide-dataset-policy",
+        "rationale": "OpenAlex states without dataset-level carve-outs that all data, however accessed, is released under CC0. Subject to confirming the asset is OpenAlex-generated dataset/metadata and not external full-text content, the licence is portal-wide for the OpenAlex dataset."
+      },
+      "usableFor": [
+        "OpenAlex API responses and OpenAlex dataset metadata as a CC0 evidence candidate.",
+        "Any commercial or redistribution use of OpenAlex data, subject to operational API terms."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "datacite",
+      "publisher": "DataCite e.V.",
+      "source": "DataCite Data File / DataCite REST API metadata",
+      "termsUrl": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+      "relatedUrls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://support.datacite.org/docs/datacite-public-data-file"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "DataCite Data File Use Policy — CC0 1.0 Universal public-domain waiver for DataCite Data File (DOIs and deposited metadata)",
+      "licenceId": "CC0-1.0 (DataCite Data File only; not linked resources)",
+      "commercialUse": {
+        "status": "allowed-for-metadata-not-linked-resources",
+        "summary": "DataCite waives rights in the DataCite Data File under CC0, which permits reuse for any purpose without restriction under copyright or database law. The waiver covers only rights DataCite owns and does not apply to linked resources such as datasets; underlying personal-data rights are also excluded.",
+        "quotes": [
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "To the extent possible under law, DataCite e.V. has waived all copyright and related or neighboring rights to DataCite Data File. The DataCite Data File includes all DOIs and deposited metadata in our database."
+          },
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "CC0 enables scientists, educators, artists and other creators and owners of copyright- or database-protected content- to waive those interests in their works and thereby place them as completely as possible in the public domain, so that others may freely build upon, enhance and reuse the works for any purposes without restriction under copyright or database law."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-for-metadata-subject-to-scope-exclusions",
+        "summary": "DataCite imposes no conditions on access to and use of the DataCite Data File, but the waiver does not apply to linked third-party resources (e.g., datasets) or to rights of featured individuals; community norms request attribution and non-misrepresentation.",
+        "quotes": [
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "Consistent with this broad waiver, DataCite does not impose any conditions on access to and use of the DataCite Data File."
+          },
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "However, we remind you that DataCite can only waive rights that it owns; therefore, (i) the waiver does not apply to resources that are listed by links in the DataCite Data File, for example, datasets, and (ii) the underlying data elements remain subject to any rights of the individuals featured, including rights of privacy and publicity."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "community-norm-not-license-condition",
+        "summary": "The policy requests attribution to DataCite as the source and asks users not to modify data to make it false, incomplete, defamatory or misleading; these are community norms, not CC0 conditions.",
+        "quotes": [
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "Please give attribution to DataCite as the source of the DataCite Data File."
+          },
+          {
+            "url": "https://support.datacite.org/docs/datacite-data-file-use-policy",
+            "quote": "Do not modify any data so as to make it false, incomplete, defamatory, or misleading."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The CC0 waiver applies to the DataCite Data File (all DOIs and deposited metadata in DataCite's database), not to the datasets or other resources that those DOIs identify or link to.",
+        "DataCite can only waive rights it owns; rights of featured individuals (privacy/publicity) remain.",
+        "The DataCite name, marks and logos are not covered by the CC0 waiver.",
+        "API metadata records inherit the Data File policy, but the actual dataset files hosted by publishers require their own licence checks."
+      ],
+      "portalWidePolicy": {
+        "supported": "metadata-only",
+        "assessment": "portal-wide-for-DataCite-metadata; linked-resources-per-dataset",
+        "rationale": "The policy is a portal-wide CC0 waiver for DataCite's own metadata database. It explicitly excludes linked resources such as datasets, so the platform may rely on it for DOI metadata but must not transfer it to distribution files or underlying datasets."
+      },
+      "usableFor": [
+        "DataCite DOI metadata records from the API as CC0 evidence candidates.",
+        "Not usable as evidence for the rights in the underlying datasets identified by those DOIs."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "wikidata",
+      "publisher": "Wikimedia Foundation / Wikidata community",
+      "source": "Wikidata structured data, SPARQL endpoint and entity namespaces",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "relatedUrls": [
+        "https://www.wikidata.org/wiki/Wikidata:Copyright",
+        "https://www.wikidata.org/wiki/Wikidata:Data_access/en"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Structured data (main, Property, Lexeme and EntitySchema namespaces): CC0 1.0 Universal public-domain dedication. Text in other namespaces: CC BY-SA 4.0.",
+      "licenceId": "CC0-1.0 (structured data); CC-BY-SA-4.0 (other namespace text)",
+      "commercialUse": {
+        "status": "allowed-for-structured-data; text-CC-BY-SA",
+        "summary": "All structured data in the main, Property, Lexeme and EntitySchema namespaces is released into the public domain under CC0; CC0 permits commercial use. Text in other namespaces is CC BY-SA 4.0, which also permits commercial use with attribution/share-alike conditions.",
+        "quotes": [
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "quote": "All structured data (i.e. the main, Property, Lexeme, and EntitySchema namespaces) is released into the public domain under Creative Commons Zero."
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "quote": "Text in other namespaces is copyrighted and available under the Creative Commons Attribution-ShareAlike 4.0 License."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed-structured-data-CC0; text-CC-BY-SA",
+        "summary": "Structured data is CC0 and may be redistributed without restriction. Text from other namespaces is CC BY-SA 4.0 and must comply with attribution and share-alike terms. The licensing page says Wikidata requires CC0 for data and avoids hosting data that lacks a CC0 licence.",
+        "quotes": [
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "quote": "Wikidata requires a CC0 license, which is equivalent to public domain; anyone may freely designate any public-domain data to be CC0."
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "quote": "All data in Wikidata has a CC0 license. Wikidata avoids hosting data that lacks a CC0 license."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "not-required-for-CC0-structured-data; required-for-text-namespaces",
+        "summary": "CC0 imposes no attribution condition on structured data. CC BY-SA 4.0 text requires attribution and share-alike compliance.",
+        "quotes": [
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "quote": "All structured data (i.e. the main, Property, Lexeme, and EntitySchema namespaces) is released into the public domain under Creative Commons Zero."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The CC0 dedication applies to structured data in the main, Property, Lexeme and EntitySchema namespaces only; other namespace text is CC BY-SA 4.0.",
+        "The licensing page notes that copyright claims over datasets are contested and that Wikidata community decisions not to host data do not validate a copyright claim; it nevertheless says all data in Wikidata has a CC0 licence.",
+        "SPARQL query results and entity JSON for structured statements should be treated as structured data; page prose and help/wiki text are not CC0.",
+        "Wikidata is a secondary compilation from many sources; the licensing statement covers Wikidata's structured data release, not external source works."
+      ],
+      "portalWidePolicy": {
+        "supported": "portal-wide-for-structured-data; namespace-specific-for-text",
+        "assessment": "portal-wide-for-structured-data-namespaces; per-namespace-for-text",
+        "rationale": "Wikidata's official licensing policy expressly dedicates all structured data in the named namespaces to CC0 while separately licensing other-namespace text under CC BY-SA 4.0. The licence scope can be decided by namespace rather than per statement."
+      },
+      "usableFor": [
+        "Wikidata entity/statement data and SPARQL structured results as CC0 evidence candidates.",
+        "Checking namespace for any wiki text before relying on CC0."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "naturalearth",
+      "publisher": "Natural Earth (Tom Patterson, Nathaniel Vaughn Kelso and contributors)",
+      "source": "Natural Earth raster and vector map data (110m/50m/10m downloads)",
+      "termsUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "relatedUrls": [
+        "https://www.naturalearthdata.com/about/data-creation/"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "Public domain (Natural Earth Terms of Use)",
+      "licenceId": "Public-Domain (no SPDX identifier stated on the page; repo registry uses 'PD')",
+      "commercialUse": {
+        "status": "allowed",
+        "summary": "All Natural Earth raster and vector map data on the website is stated to be in the public domain, may be used in any manner including modification and electronic dissemination, and is expressly invited for personal, educational and commercial purposes. No permission is needed.",
+        "quotes": [
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "All versions of Natural Earth raster + vector map data found on this website are in the public domain. You may use the maps in any manner, including modifying the content and design, electronic dissemination, and offset printing. The primary authors, Tom Patterson and Nathaniel Vaughn Kelso, and all other contributors renounce all financial claim to the maps and invites you to use them for personal, educational, and commercial purposes."
+          },
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "No permission is needed to use Natural Earth. Crediting the authors is unnecessary."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "allowed",
+        "summary": "Public-domain dedication permits use, modification, electronic dissemination and offset printing without permission; credit is optional.",
+        "quotes": [
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "You may use the maps in any manner, including modifying the content and design, electronic dissemination, and offset printing."
+          },
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "No permission is needed to use Natural Earth. Crediting the authors is unnecessary."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "not-required; optional-citation",
+        "summary": "Crediting the authors is unnecessary; a short or long citation is offered if desired: 'Made with Natural Earth.'",
+        "quotes": [
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "No permission is needed to use Natural Earth. Crediting the authors is unnecessary."
+          },
+          {
+            "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "quote": "Made with Natural Earth."
+          }
+        ]
+      },
+      "scopeCaveats": [
+        "The statement covers 'All versions of Natural Earth raster + vector map data found on this website'.",
+        "The page lists third-party source material and release statements (for example The Washington Post, European Commission JRC, International Mapping Associates and Wikidata CC0); those source-specific notes should be read when a particular layer derives from a third party.",
+        "The public-domain statement is for Natural Earth map data, not for unrelated website content or marks.",
+        "The page disclaims accuracy/content responsibility and is a public-service release, not a corporate licence."
+      ],
+      "portalWidePolicy": {
+        "supported": true,
+        "assessment": "portal-wide-dataset-policy",
+        "rationale": "The Terms of Use make a portal-wide public-domain statement covering all Natural Earth raster and vector map data found on the website, with no dataset-level licence distinctions."
+      },
+      "usableFor": [
+        "Natural Earth vector/raster map data downloads as public-domain evidence candidates.",
+        "Commercial use, modification and redistribution of Natural Earth map data, subject to layer/source notes."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-automatic"
+    },
+    {
+      "id": "gadm",
+      "publisher": "GADM — Global Administrative Areas",
+      "source": "GADM administrative boundary datasets (country and world downloads)",
+      "termsUrl": "https://gadm.org/license.html",
+      "relatedUrls": [
+        "https://gadm.org/data.html"
+      ],
+      "checkedDate": "2026-12-29",
+      "licenceName": "GADM license (non-commercial; redistribution and commercial use require prior permission) with country-specific licence exceptions",
+      "licenceId": "gadm-non-commercial / LicenseRef-NonCommercial",
+      "commercialUse": {
+        "status": "prohibited-without-permission",
+        "summary": "GADM data is freely available for academic and other non-commercial use, but commercial use is not allowed without prior permission. Country-specific exceptions exist.",
+        "quotes": [
+          {
+            "url": "https://gadm.org/license.html",
+            "quote": "The data are freely available for academic use and other non-commercial use. Redistribution or commercial use is not allowed without prior permission."
+          },
+          {
+            "url": "https://gadm.org/license.html",
+            "quote": "Using the data to create maps for publishing of academic research articles is allowed."
+          }
+        ]
+      },
+      "redistribution": {
+        "status": "prohibited-without-permission",
+        "summary": "Redistribution is not allowed without prior permission. The licence permits academic article map use and publication of those articles under open licences, but that does not grant general redistribution or commercial-use rights for the GADM data itself.",
+        "quotes": [
+          {
+            "url": "https://gadm.org/license.html",
+            "quote": "Redistribution or commercial use is not allowed without prior permission."
+          },
+          {
+            "url": "https://gadm.org/license.html",
+            "quote": "You are allowed (but not required) to publish these articles (and the maps they contain) under an open license such as CC-BY as is the case with PLoS journals and may be the case with other open access articles."
+          }
+        ]
+      },
+      "attribution": {
+        "status": "not-established-on-license-page",
+        "summary": "The GADM licence page states permission/use restrictions but does not provide a general attribution requirement; country-specific exceptions refer to their own licences.",
+        "quotes": []
+      },
+      "scopeCaveats": [
+        "Country-specific licences override the default: the page states 'Data for the following countries is covered by a different license' and lists Austria under CC BY-SA 2.0 (source: Government of Austria).",
+        "Other countries may have separate licence conditions on the GADM page or download pages; each country's terms must be checked.",
+        "The academic-article map permission is narrow and does not authorise commercial platform use or general data redistribution.",
+        "GADM data should therefore be denied for this platform's commercial-use test unless prior permission is obtained or a specific country exception clearly permits the intended use."
+      ],
+      "portalWidePolicy": {
+        "supported": "non-commercial-default-with-country-exceptions",
+        "assessment": "portal-wide-non-commercial-default; country-exceptions-must-be-checked; denied-for-commercial-use-absent-permission",
+        "rationale": "The GADM license page establishes a portal-wide non-commercial/redistribution prohibition without prior permission, with explicit country-specific different licences. For a commercial-use platform this is a denial evidence candidate, not an open licence; any country exception still requires separate review."
+      },
+      "usableFor": [
+        "Denying commercial use/redistribution unless prior permission is documented.",
+        "Identifying Austria as a country-specific CC BY-SA 2.0 exception and prompting per-country review."
+      ],
+      "requiresReview": true,
+      "assetConfirmation": "not-open-confirmed"
+    }
+  ]
+}

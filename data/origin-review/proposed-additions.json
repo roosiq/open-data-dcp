@@ -1,0 +1,4025 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T18:53:00Z",
+  "reviewedAt": "2026-12-29T18:53:00Z",
+  "status": "proposal-only — data/publisher-origins.json was not modified; human approval is required before any allowlist change",
+  "method": {
+    "scope": "Exact HTTPS origins used by the 175 asset-scoped confirmed-open records in data/licence-evidence/candidates/v1.candidates.json.",
+    "networkChecks": "Public DNS resolution (all addresses checked for public range), strict TLS handshake with hostname verification (system trust store), homepage GET, robots.txt GET, and one HEAD (or bounded GET) on a sample asset path. Probes used User-Agent \"open-data-dcp-origin-review/1.0 (+https://data.ryancook.name/)\" with at least 1.1 s spacing per host and at most 6 concurrent requests globally.",
+    "recommendationRule": {
+      "propose-approve": "Public DNS, valid host-matching TLS certificate, clear publisher/record-domain correspondence, and at least one substantive 2xx HTTPS service response (or a live API response) from the origin.",
+      "needs-review": "Identity or TLS partially supported but verification incomplete or blocked: TLS chain/certificate failure, connection timeout or reset, all-request 403 WAF block, or an explicit robots/policy restriction for AI agents.",
+      "reject": "Shared user-content, raw asset, or URL-shortener hosts where exact-origin approval cannot establish publisher ownership and would grant broad third-party content access (docs.google.com, github.com, raw.githubusercontent.com, goo.gl)."
+    },
+    "limitations": [
+      "Automated verification by a Hermes subagent; recommendations are proposals, not human approvals, and do not modify data/publisher-origins.json.",
+      "HTTP checks were performed from a single network vantage point; geo-blocked or WAF-blocked hosts may appear unreachable here.",
+      "Asset-level content classification and licence scope are out of scope for this origin review."
+    ]
+  },
+  "summary": {
+    "confirmedOpenAssets": 175,
+    "assetsWithHttpsUrl": 174,
+    "assetsWithoutUrl": 1,
+    "assetsWithoutUrlNote": "data.europa.eu:es-gopeg-wfs-bu:d61bf3f9-5b59-480a-9f1f-465953fe525b has no url or accessUrl in the index and therefore no origin.",
+    "totalOrigins": 38,
+    "alreadyAllowlistedOrigins": 4,
+    "alreadyAllowlisted": {
+      "origins": 4,
+      "assets": 11,
+      "sumOfPerOriginDatasetCounts": 4
+    },
+    "remainingOrigins": 34,
+    "remainingAssets": 163,
+    "uniqueDatasetsAcross175": 92,
+    "datasetCountNote": "Records carry per-origin dataset counts. Summary sumOfPerOriginDatasetCounts adds those per-origin counts and may double-count a dataset whose assets sit on origins in different recommendation groups.",
+    "proposedApproveOrigins": 22,
+    "needsReviewOrigins": 8,
+    "rejectOrigins": 4,
+    "proposedApprove": {
+      "origins": 22,
+      "assets": 141,
+      "sumOfPerOriginDatasetCounts": 77
+    },
+    "needsReview": {
+      "origins": 8,
+      "assets": 12,
+      "sumOfPerOriginDatasetCounts": 11
+    },
+    "reject": {
+      "origins": 4,
+      "assets": 10,
+      "sumOfPerOriginDatasetCounts": 7
+    },
+    "alreadyAllowlistedOriginsList": [
+      {
+        "origin": "https://data.novascotia.ca",
+        "assetCount": 7,
+        "datasetCount": 1
+      },
+      {
+        "origin": "https://open.canada.ca",
+        "assetCount": 2,
+        "datasetCount": 1
+      },
+      {
+        "origin": "https://ec.europa.eu",
+        "assetCount": 1,
+        "datasetCount": 1
+      },
+      {
+        "origin": "https://www.statcan.gc.ca",
+        "assetCount": 1,
+        "datasetCount": 1
+      }
+    ]
+  },
+  "records": [
+    {
+      "origin": "https://www.opendata.maggioli.cloud",
+      "host": "www.opendata.maggioli.cloud",
+      "recommendation": "propose-approve",
+      "assetCount": 34,
+      "datasetCount": 34,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di Albenga",
+        "Comune di Albiate",
+        "Comune di Altamura",
+        "Comune di Arzignano",
+        "Comune di Baronissi",
+        "Comune di Bernareggio",
+        "Comune di Besnate",
+        "Comune di Bussero",
+        "Comune di Bussoleno",
+        "Comune di Cologno Monzese",
+        "Comune di Corbetta",
+        "Comune di Cormano",
+        "Comune di Fiorano Modenese",
+        "Comune di Flero",
+        "Comune di Frattamaggiore",
+        "Comune di Grezzana",
+        "Comune di Ivrea",
+        "Comune di Laveno Mombello",
+        "Comune di Longare",
+        "Comune di Luino",
+        "Comune di Montefiorino",
+        "Comune di Monterotondo",
+        "Comune di Morbegno",
+        "Comune di Orbassano",
+        "Comune di Pagani",
+        "Comune di Peschiera Borromeo",
+        "Comune di Santeramo in Colle",
+        "Comune di Seriate",
+        "Comune di Tarquinia",
+        "Comune di Triuggio"
+      ],
+      "sampleTitles": [
+        "Comune Orbassano - Tassi Popolazione Residente",
+        "Comune di Albenga - Tassi Popolazione Residente",
+        "Comune di Albiate - Popolazione Residente",
+        "Comune di Albiate - Tassi Popolazione Residente",
+        "Comune di Altamura - Conteggio Popolazione"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "34.111.63.120"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.opendata.maggioli.cloud",
+          "subjectO": null,
+          "issuerCN": "WR3",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 25 16:29:24 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "34.111.63.120",
+          "sanMatchesHost": true,
+          "matchedSan": "*.opendata.maggioli.cloud"
+        },
+        "pageTitle": "Benvenuti - Portale Dati Aperti Maggioli",
+        "evidence": "TLS CN=*.opendata.maggioli.cloud (Google Trust Services) matches host; homepage title \"Benvenuti - Portale Dati Aperti Maggioli\"; dataset page resolves to /dataset/comune-di-albenga---tassi-popolazione-residente with title \"Comune di Albenga - Tassi Popolazione Residente - Dataset - Portale Dati Aperti Maggioli\"."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.opendata.maggioli.cloud/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://www.opendata.maggioli.cloud/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "Benvenuti - Portale Dati Aperti Maggioli"
+        },
+        "robots": {
+          "url": "https://www.opendata.maggioli.cloud/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://www.opendata.maggioli.cloud/dataset/7e45bcdc-9745-4ba8-b79d-bfe1ee0f307d/resource/d296c050-dab9-4f8b-938a-f61dcde323fe/download/comune-di-albenga-tassi-popolazione-residente.csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv",
+          "contentLength": "172"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Dataset pages and CSV filenames identify the municipal publishers in the inventory (Comune di Albenga, Albiate, Altamura, ...); all 34 titles name Italian municipalities on this open-data portal.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate, live HTTPS portal and sample CSV response (200, text/csv); dataset pages match inventory publishers. Approve the exact portal origin with the multi-tenant vendor caveat noted.",
+      "risks": [
+        "Vendor-operated multi-tenant portal (Maggioli S.p.A.), not a municipal apex domain; exact-origin approval covers every path on www.opendata.maggioli.cloud.",
+        "robots.txt sets Crawl-Delay: 10 and disallows /dataset/rate/, /revision/, /dataset/*/history, and /api/. Honor the 10-second crawl delay.",
+        "No terms/privacy page was discoverable from the fetched homepage or dataset page."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 34.111.63.120"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.opendata.maggioli.cloud; issuer WR3; expires Feb 25 16:29:24 2027 GMT; SAN matches host",
+          "url": "https://www.opendata.maggioli.cloud"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.opendata.maggioli.cloud/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title \"Benvenuti - Portale Dati Aperti Maggioli\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.opendata.maggioli.cloud/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.opendata.maggioli.cloud/dataset/7e45bcdc-9745-4ba8-b79d-bfe1ee0f307d/resource/d296c050-dab9-4f8b-938a-f61dcde323fe/download/comune-di-albenga-tassi-popolazione-residente.csv",
+          "result": "HTTP 200; content-type text/csv"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Dataset pages and CSV filenames identify the municipal publishers in the inventory (Comune di Albenga, Albiate, Altamura, ...); all 34 titles name Italian municipalities on this open-data portal."
+        },
+        {
+          "type": "dataset-page",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.opendata.maggioli.cloud/dataset/7e45bcdc-9745-4ba8-b79d-bfe1ee0f307d",
+          "result": "HTTP 200 (after redirect) title \"Comune di Albenga - Tassi Popolazione Residente - Dataset - Portale Dati Aperti Maggioli\""
+        }
+      ]
+    },
+    {
+      "origin": "https://dati.toscana.it",
+      "host": "dati.toscana.it",
+      "recommendation": "propose-approve",
+      "assetCount": 30,
+      "datasetCount": 8,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di Bientina",
+        "Comune di Buti",
+        "Comune di Calcinaia",
+        "Comune di Capannoli",
+        "Comune di Chianni",
+        "Comune di Pontedera"
+      ],
+      "sampleTitles": [
+        "Comune Calcinaia - Popolazione Residente",
+        "Comune di Bientina - Popolazione Residente",
+        "Comune di Buti- Popolazione Residente Fasce Età",
+        "Comune di Capannoli - Popolazione Residente",
+        "Comune di Chianni - Popolazione Residente"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "159.213.168.97"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "dati.toscana.it",
+          "subjectO": "Regione Toscana",
+          "issuerCN": "Telecom Italia Trust Technologies RSA OV SSL CA 2",
+          "issuerO": "Telecom Italia Trust Technologies S.R.L.",
+          "validTo": "Mar 17 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "159.213.168.97",
+          "sanMatchesHost": true,
+          "matchedSan": "dati.toscana.it"
+        },
+        "pageTitle": "Benvenuti - OpenData - Regione Toscana",
+        "evidence": "TLS subject O=Regione Toscana, CN=dati.toscana.it; page title \"Benvenuti - OpenData - Regione Toscana\" (og:site_name \"OpenData - Regione Toscana\")."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://dati.toscana.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://dati.toscana.it/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "Benvenuti - OpenData - Regione Toscana"
+        },
+        "robots": {
+          "url": "https://dati.toscana.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://dati.toscana.it/dataset/c05c6b85-c68e-4003-8486-39634cb17ad8/resource/44a6f0e2-d85e-4160-aee6-f58cb49732bf/download/2022.csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv",
+          "contentLength": "105"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": "https://www.regione.toscana.it/privacy",
+      "correspondence": "Regional publisher and titles (Comune Calcinaia, Bientina, Buti, ... population tables) match Regione Toscana open data; sample CSV 200 text/csv.",
+      "recommendationRationale": "Public DNS, valid OV TLS certificate for Regione Toscana, HTTPS homepage 200 with matching title, sample CSV 200. Approve the exact origin.",
+      "risks": [
+        "robots.txt sets Crawl-Delay: 10 and disallows /dataset/rate/, /revision/, /dataset/*/history, and /api/. Honor the 10-second crawl delay.",
+        "Privacy link points to the parent regione.toscana.it site; no asset-level terms page on this origin."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 159.213.168.97"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=dati.toscana.it, O=Regione Toscana; issuer Telecom Italia Trust Technologies RSA OV SSL CA 2; expires Mar 17 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://dati.toscana.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://dati.toscana.it/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title \"Benvenuti - OpenData - Regione Toscana\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://dati.toscana.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://dati.toscana.it/dataset/c05c6b85-c68e-4003-8486-39634cb17ad8/resource/44a6f0e2-d85e-4160-aee6-f58cb49732bf/download/2022.csv",
+          "result": "HTTP 200; content-type text/csv"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Regional publisher and titles (Comune Calcinaia, Bientina, Buti, ... population tables) match Regione Toscana open data; sample CSV 200 text/csv."
+        }
+      ]
+    },
+    {
+      "origin": "https://ws.cso.ie",
+      "host": "ws.cso.ie",
+      "recommendation": "propose-approve",
+      "assetCount": 16,
+      "datasetCount": 4,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Central Statistics Office"
+      ],
+      "sampleTitles": [
+        "FY104 - Components of Population Change 2016 to 2022",
+        "SIA88 - Population Decile Distribution",
+        "SIA89 - Population Decile Distribution",
+        "SIA94 - Population Decile Distribution"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "3.255.61.34",
+            "54.194.193.52",
+            "52.19.189.56"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.cso.ie",
+          "subjectO": "Central Statistics Office",
+          "issuerCN": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Feb 11 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "52.19.189.56",
+          "sanMatchesHost": true,
+          "matchedSan": "*.cso.ie"
+        },
+        "pageTitle": "403 - Forbidden: Access is denied.",
+        "evidence": "TLS subject O=Central Statistics Office, CN=*.cso.ie (DigiCert); DNS public; sample API asset returns 200 text/csv with content length 0 on HEAD."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://ws.cso.ie/",
+          "status": 403,
+          "error": null,
+          "finalUrl": "https://ws.cso.ie/",
+          "contentType": "text/html",
+          "title": "403 - Forbidden: Access is denied."
+        },
+        "robots": {
+          "url": "https://ws.cso.ie/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SIA94/CSV/1.0/en",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv",
+          "contentLength": "0"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Host and certificate identify the Central Statistics Office (CSO Ireland); sample titles SIA94/SIA88/SIA89 population decile cubes and FY104 population change match the CSO PxStat API paths.",
+      "recommendationRationale": "Public DNS, valid EV/OV organisation certificate, sample CSV endpoint returns 200. Root homepage 403 is a directory/permission restriction on the API host, not a TLS or ownership problem. Approve the exact origin.",
+      "risks": [
+        "Root \"/\" and robots.txt return 403/404; only the public API paths are expected to respond.",
+        "No terms or privacy link is discoverable from the API host root."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 3 public address(es): 3.255.61.34, 54.194.193.52, 52.19.189.56"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.cso.ie, O=Central Statistics Office; issuer DigiCert Global G2 TLS RSA SHA256 2020 CA1; expires Feb 11 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://ws.cso.ie"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ws.cso.ie/",
+          "result": "HTTP 403; content-type text/html; title \"403 - Forbidden: Access is denied.\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ws.cso.ie/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SIA94/CSV/1.0/en",
+          "result": "HTTP 200; content-type text/csv"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Host and certificate identify the Central Statistics Office (CSO Ireland); sample titles SIA94/SIA88/SIA89 population decile cubes and FY104 population change match the CSO PxStat API paths."
+        }
+      ]
+    },
+    {
+      "origin": "https://www.dati.lombardia.it",
+      "host": "www.dati.lombardia.it",
+      "recommendation": "propose-approve",
+      "assetCount": 15,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Regione Lombardia"
+      ],
+      "sampleTitles": [
+        "CITTA METROPOLITANA MILANO - 2019 Popolazione residente popolazione e superficie legale al 31.12",
+        "CITTA METROPOLITANA MILANO - Popolazione residente al 31-12-2017 popolazione legale e superficie",
+        "CITTA METROPOLITANA MILANO - Popolazione residente al 31-12-2018 popolazione legale e superficie"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "52.16.222.96",
+            "52.51.221.164",
+            "52.16.175.47"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "www.dati.lombardia.it",
+          "subjectO": null,
+          "issuerCN": "GlobalSign GCC R46 AlphaSSL CA 2025",
+          "issuerO": "GlobalSign nv-sa",
+          "validTo": "Jun 14 17:27:18 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "52.16.222.96",
+          "sanMatchesHost": true,
+          "matchedSan": "www.dati.lombardia.it"
+        },
+        "pageTitle": "Regione Lombardia (og:site_name)",
+        "evidence": "TLS CN=www.dati.lombardia.it (GlobalSign, OV); homepage HTML og:site_name \"Regione Lombardia\" and Socrata portal config for domain www.dati.lombardia.it."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.dati.lombardia.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://www.dati.lombardia.it/",
+          "contentType": "text/html; charset=utf-8",
+          "title": null
+        },
+        "robots": {
+          "url": "https://www.dati.lombardia.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://www.dati.lombardia.it/api/views/3nm6-h9ee/rows.csv?accessType=DOWNLOAD",
+          "status": 410,
+          "error": null,
+          "contentType": "text/csv; charset=utf-8",
+          "contentLength": "0"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": "https://www.dati.lombardia.it/privacy",
+      "correspondence": "Portal metadata names Regione Lombardia and dataset titles are Milan/Lombardy population tables, matching publisher \"Regione Lombardia\". Homepage 200; alternate Socrata resource CSV returns 200.",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live Socrata portal identifying Regione Lombardia, and an alternate CSV resource URL returns 200. Approve the exact origin; note that the sampled legacy /api/views/.../rows.csv URL is 410 Gone.",
+      "risks": [
+        "Sampled legacy Socrata URL /api/views/3nm6-h9ee/rows.csv?accessType=DOWNLOAD returns 410 Gone; /resource/3nm6-h9ee.csv returns 200. Reachability/classification must record the 410 for the legacy URL.",
+        "Homepage is a JavaScript Socrata app with no <title>; identity evidence comes from og:site_name and page config."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 3 public address(es): 52.16.222.96, 52.51.221.164, 52.16.175.47"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=www.dati.lombardia.it; issuer GlobalSign GCC R46 AlphaSSL CA 2025; expires Jun 14 17:27:18 2027 GMT; SAN matches host",
+          "url": "https://www.dati.lombardia.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.lombardia.it/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.lombardia.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.lombardia.it/api/views/3nm6-h9ee/rows.csv?accessType=DOWNLOAD",
+          "result": "HTTP 410; content-type text/csv; charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Portal metadata names Regione Lombardia and dataset titles are Milan/Lombardy population tables, matching publisher \"Regione Lombardia\". Homepage 200; alternate Socrata resource CSV returns 200."
+        },
+        {
+          "type": "alternate-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.lombardia.it/resource/3nm6-h9ee.csv",
+          "result": "HTTP 200 (legacy /api/views/3nm6-h9ee/rows.csv?accessType=DOWNLOAD returned HTTP 410 Gone)"
+        }
+      ]
+    },
+    {
+      "origin": "https://opendata.comune.palermo.it",
+      "host": "opendata.comune.palermo.it",
+      "recommendation": "propose-approve",
+      "assetCount": 7,
+      "datasetCount": 6,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di Palermo"
+      ],
+      "sampleTitles": [
+        "MOVIMENTO E CALCOLO DELLA POPOLAZIONE RESIDENTE 2009 - 2010",
+        "POPOLAZIONE RESIDENTE AI CENSIMENTI 1861 - 2011",
+        "POPOLAZIONE RESIDENTE AI CENSIMENTI 1981 - 2011",
+        "XIV CENSIMENTO GENERALE DELLA POPOLAZIONE-ISTRUZIONE",
+        "XIV CENSIMENTO GENERALE DELLA POPOLAZIONE-POPOLAZIONE RESIDENTE ATTIVA"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "93.63.41.200"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.comune.palermo.it",
+          "subjectO": "SISPI SISTEMA PALERMO INNOVAZIONE S.P.A.",
+          "issuerCN": "GeoTrust G5 TLS RSA4096 SHA384 2022 CA1",
+          "issuerO": "DigiCert, Inc.",
+          "validTo": "Jun 30 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "93.63.41.200",
+          "sanMatchesHost": true,
+          "matchedSan": "*.comune.palermo.it"
+        },
+        "pageTitle": "Portale Open Data - Comune di Palermo",
+        "evidence": "TLS subject O=SISPI SISTEMA PALERMO INNOVAZIONE S.P.A., CN=*.comune.palermo.it (DigiCert); homepage title \"Portale Open Data - Comune di Palermo\"."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://opendata.comune.palermo.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://opendata.comune.palermo.it/",
+          "contentType": "text/html; charset=UTF-8",
+          "title": "Portale Open Data - Comune di Palermo"
+        },
+        "robots": {
+          "url": "https://opendata.comune.palermo.it/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://opendata.comune.palermo.it/js/server/uploads/dataset/csv/_22022013121147.csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv",
+          "contentLength": "1196"
+        }
+      },
+      "termsUrl": "https://opendata.comune.palermo.it/opendata-note-legali.php",
+      "privacyUrl": "https://opendata.comune.palermo.it/opendata-cookie-policy.php",
+      "correspondence": "Certificate covers comune.palermo.it and page title names Comune di Palermo; sample titles are Palermo resident-population and census tables; sample CSV 200 text/csv.",
+      "recommendationRationale": "Public DNS, valid TLS certificate for the municipal domain, HTTPS homepage 200 with matching title, sample CSV 200, and discoverable legal/cookie notices. Approve the exact origin.",
+      "risks": [
+        "robots.txt returns 404; no crawl directives published.",
+        "Municipal IT company (SISPI) operates the site certificate for the comune domain; standard municipal hosting arrangement."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 93.63.41.200"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.comune.palermo.it, O=SISPI SISTEMA PALERMO INNOVAZIONE S.P.A.; issuer GeoTrust G5 TLS RSA4096 SHA384 2022 CA1; expires Jun 30 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://opendata.comune.palermo.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.comune.palermo.it/",
+          "result": "HTTP 200; content-type text/html; charset=UTF-8; title \"Portale Open Data - Comune di Palermo\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.comune.palermo.it/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.comune.palermo.it/js/server/uploads/dataset/csv/_22022013121147.csv",
+          "result": "HTTP 200; content-type text/csv"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate covers comune.palermo.it and page title names Comune di Palermo; sample titles are Palermo resident-population and census tables; sample CSV 200 text/csv."
+        }
+      ]
+    },
+    {
+      "origin": "https://naxos.getmap.gr",
+      "host": "naxos.getmap.gr",
+      "recommendation": "propose-approve",
+      "assetCount": 6,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Δήμος Νάξου και Μικρών Κυκλάδων"
+      ],
+      "sampleTitles": [
+        "Δείκτης ανεργίας (Οικονομικά Ενεργοί/ Πληθυσμό)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "116.202.198.15"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "naxos.getmap.gr",
+          "subjectO": null,
+          "issuerCN": "YE1",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 19 18:12:10 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "116.202.198.15",
+          "sanMatchesHost": true,
+          "matchedSan": "naxos.getmap.gr"
+        },
+        "pageTitle": null,
+        "evidence": "TLS CN=naxos.getmap.gr (Let's Encrypt); WFS GetCapabilities identifies ows:ProviderName \"Municipality of Naxos\" with contact naxos@naxos.gov.gr and Greek title \"Υπηρεσίες Τηλεφόρτωσης Διανυσματικών Δεδομένων (WFS) Δ. Νάξου και Μ. Κυκλάδων\"."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://naxos.getmap.gr/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://naxos.getmap.gr/",
+          "contentType": "text/html; charset=UTF-8",
+          "title": null
+        },
+        "robots": {
+          "url": "https://naxos.getmap.gr/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://naxos.getmap.gr/geoserver/wfs?service=WFS&request=GetCapabilities&version=2.0.0",
+          "status": 200,
+          "error": null,
+          "contentType": "application/xml",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "WFS provider and contact match the inventory publisher Δήμος Νάξου και Μικρών Κυκλάδων and the unemployment-index dataset title; WMS/WFS GetCapabilities return 200 XML.",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live GeoServer WFS/WMS endpoints returning 200 XML, and provider metadata naming the Municipality of Naxos with a gov.gr contact email. Approve the exact origin.",
+      "risks": [
+        "Hosted on getmap.gr GIS infrastructure; the origin is the municipality-specific subdomain.",
+        "Homepage is a JavaScript map application with no HTML title; identity comes from service capabilities."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 116.202.198.15"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=naxos.getmap.gr; issuer YE1; expires Feb 19 18:12:10 2027 GMT; SAN matches host",
+          "url": "https://naxos.getmap.gr"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://naxos.getmap.gr/",
+          "result": "HTTP 200; content-type text/html; charset=UTF-8; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://naxos.getmap.gr/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://naxos.getmap.gr/geoserver/wfs?service=WFS&request=GetCapabilities&version=2.0.0",
+          "result": "HTTP 200; content-type application/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "WFS provider and contact match the inventory publisher Δήμος Νάξου και Μικρών Κυκλάδων and the unemployment-index dataset title; WMS/WFS GetCapabilities return 200 XML."
+        }
+      ]
+    },
+    {
+      "origin": "https://docs.google.com",
+      "host": "docs.google.com",
+      "recommendation": "reject",
+      "assetCount": 5,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Area Valutazione e Ricerca ",
+        "Comune Lecce",
+        "Redazione OD"
+      ],
+      "sampleTitles": [
+        "PICC Popolazione Studio Coorte Prospettica",
+        "POPOLAZIONE SCOLASTICA a.s. 2018/2019",
+        "POPOLAZIONE SCOLASTICA a.s. 2021 - 2022"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "142.251.157.19",
+            "142.251.151.19",
+            "142.251.155.19",
+            "142.251.150.19",
+            "142.251.154.19",
+            "142.251.153.19",
+            "142.251.156.19",
+            "142.251.152.19",
+            "2001:4860:4829:1300::",
+            "2001:4860:482a:1300::",
+            "2001:4860:4827:1300::",
+            "2001:4860:482b:1300::",
+            "2001:4860:482d:1300::",
+            "2001:4860:4826:1300::",
+            "2001:4860:482c:1300::",
+            "2001:4860:4828:1300::"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.google.com",
+          "subjectO": null,
+          "issuerCN": "WR2",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 22 08:34:08 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "142.251.155.19",
+          "sanMatchesHost": true,
+          "matchedSan": "*.google.com"
+        },
+        "pageTitle": null,
+        "evidence": "TLS SAN *.google.com (Google Trust Services); homepage GET redirects 200 to accounts.google.com sign-in; sample published-sheet CSV returns 307/302 to doc-*-sheets.googleusercontent.com and then 200 text/csv."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://docs.google.com/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-889095231:1798569547357471",
+          "contentType": "text/html; charset=utf-8",
+          "title": null
+        },
+        "robots": {
+          "url": "https://docs.google.com/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQt65zLxwfGVYoHD-SIqZ9c99PCNlpCPGc12i4jDTPAWPyWk-yJyM_qkYo8csq9C7JWmOoPLPZtlxUc/pub?output=csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv; charset=utf-8",
+          "contentLength": null
+        }
+      },
+      "termsUrl": "https://policies.google.com/terms",
+      "privacyUrl": "https://policies.google.com/privacy",
+      "correspondence": "No publisher-domain correspondence: TLS identifies Google only. Inventory publisher names (Comune Lecce, Redazione OD, Area Valutazione e Ricerca) are catalogue metadata; the sheet owners cannot be authenticated from docs.google.com.",
+      "recommendationRationale": "Shared multi-tenant Google document host serving arbitrary user spreadsheets; exact-origin allowlisting would permit reading any Google Docs/Sheets URL in the index and redirects leave the origin to googleusercontent.com. Publisher ownership cannot be verified from the origin. Reject; keep these assets metadata-only.",
+      "risks": [
+        "Shared document host for arbitrary Google accounts; no publisher ownership signal in TLS or DNS.",
+        "Asset fetches redirect off-origin to doc-*-sheets.googleusercontent.com (not covered by an exact-origin allowlist).",
+        "Published Google Sheets can be edited or unpublished by the owner at any time; provenance is only catalogue metadata."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 16 public address(es): 142.251.157.19, 142.251.151.19, 142.251.155.19, 142.251.150.19, 142.251.154.19, 142.251.153.19, 142.251.156.19, 142.251.152.19, 2001:4860:4829:1300::, 2001:4860:482a:1300::, 2001:4860:4827:1300::, 2001:4860:482b:1300::, 2001:4860:482d:1300::, 2001:4860:4826:1300::, 2001:4860:482c:1300::, 2001:4860:4828:1300::"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.google.com; issuer WR2; expires Feb 22 08:34:08 2027 GMT; SAN matches host",
+          "url": "https://docs.google.com"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://docs.google.com/",
+          "result": "HTTP 200 -> https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/&emr=1&followup=https://docs.google.com/&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-889095231:1798569547357471; content-type text/html; charset=utf-8; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://docs.google.com/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQt65zLxwfGVYoHD-SIqZ9c99PCNlpCPGc12i4jDTPAWPyWk-yJyM_qkYo8csq9C7JWmOoPLPZtlxUc/pub?output=csv",
+          "result": "HTTP 200; content-type text/csv; charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "No publisher-domain correspondence: TLS identifies Google only. Inventory publisher names (Comune Lecce, Redazione OD, Area Valutazione e Ricerca) are catalogue metadata; the sheet owners cannot be authenticated from docs.google.com."
+        }
+      ]
+    },
+    {
+      "origin": "https://www.provincia.bz.it",
+      "host": "www.provincia.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 4,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)",
+        "Popolazione ufficiale"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "150.171.109.71",
+            "2603:1061:14:42::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "www.provincia.bz.it",
+          "subjectO": null,
+          "issuerCN": "GeoTrust TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Jun 14 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "150.171.109.71",
+          "sanMatchesHost": true,
+          "matchedSan": "www.provincia.bz.it"
+        },
+        "pageTitle": null,
+        "evidence": "TLS CN=www.provincia.bz.it (DigiCert); homepage 200 redirects to home.provincia.bz.it; sample asset redirects 301 to natura-territorio.provincia.bz.it (200 text/html). robots.txt states this host only answers with redirects to new addresses."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.provincia.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://home.provincia.bz.it/it",
+          "contentType": "text/html",
+          "title": null
+        },
+        "robots": {
+          "url": "https://www.provincia.bz.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://www.provincia.bz.it/natura-ambiente/natura-territorio/cartografia-provinciale-coordinamento-geodati.asp",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html",
+          "contentLength": "2540"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Both redirect targets are provincia.bz.it provincial hosts (Provincia Autonoma di Bolzano), matching the publisher and the population/INSPIRE population titles.",
+      "recommendationRationale": "Public DNS, valid TLS certificate for the provincial domain, and same-registry redirect targets identifying the Autonomous Province of Bolzano. Approve the exact origin; redirect targets are separate exact origins needing their own review if followed.",
+      "risks": [
+        "Homepage and asset redirects leave the exact origin (home.provincia.bz.it, natura-territorio.provincia.bz.it); an exact-origin allowlist will block the redirect target until separately reviewed.",
+        "robots.txt explicitly allows crawlers on this legacy host so redirects are visible."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 150.171.109.71, 2603:1061:14:42::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=www.provincia.bz.it; issuer GeoTrust TLS RSA CA G1; expires Jun 14 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://www.provincia.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.provincia.bz.it/",
+          "result": "HTTP 200 -> https://home.provincia.bz.it/it; content-type text/html; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.provincia.bz.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.provincia.bz.it/natura-ambiente/natura-territorio/cartografia-provinciale-coordinamento-geodati.asp",
+          "result": "HTTP 200; content-type text/html"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Both redirect targets are provincia.bz.it provincial hosts (Provincia Autonoma di Bolzano), matching the publisher and the population/INSPIRE population titles."
+        }
+      ]
+    },
+    {
+      "origin": "https://appc.provincia.bz.it",
+      "host": "appc.provincia.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Agenzia per la Protezione civile"
+      ],
+      "sampleTitles": [
+        "Servizi OGC PC Popolazione"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "150.171.109.117",
+            "2603:1061:14:42::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "appc.provincia.bz.it",
+          "subjectO": null,
+          "issuerCN": "GeoTrust TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Apr  2 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "150.171.109.117",
+          "sanMatchesHost": true,
+          "matchedSan": "appc.provincia.bz.it"
+        },
+        "pageTitle": "Bevölkerungsschutz | Autonome Provinz Bozen - Südtirol",
+        "evidence": "TLS CN=appc.provincia.bz.it (DigiCert); homepage/asset 308 redirects to protezione-civile.provincia.bz.it, page title \"Bevölkerungsschutz | Autonome Provinz Bozen - Südtirol\" (200 text/html)."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://appc.provincia.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://protezione-civile.provincia.bz.it/",
+          "contentType": "text/html",
+          "title": "Bevölkerungsschutz | Autonome Provinz Bozen - Südtirol"
+        },
+        "robots": {
+          "url": "https://appc.provincia.bz.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://appc.provincia.bz.it/default.asp",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html",
+          "contentLength": "3045"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Redirect target is the provincial civil-protection site under provincia.bz.it; matches publisher Agenzia per la Protezione civile and dataset \"Servizi OGC PC Popolazione\".",
+      "recommendationRationale": "Public DNS, valid TLS certificate for the provincial host, same-domain redirect target identifying the Autonomous Province of Bolzano civil protection. Approve the exact origin with the off-origin redirect note.",
+      "risks": [
+        "All paths redirect 308 to protezione-civile.provincia.bz.it; exact-origin fetch requires separate review of that redirect target.",
+        "No terms/privacy link was discoverable from the fetched homepage."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 150.171.109.117, 2603:1061:14:42::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=appc.provincia.bz.it; issuer GeoTrust TLS RSA CA G1; expires Apr  2 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://appc.provincia.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://appc.provincia.bz.it/",
+          "result": "HTTP 200 -> https://protezione-civile.provincia.bz.it/; content-type text/html; title \"Bevölkerungsschutz | Autonome Provinz Bozen - Südtirol\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://appc.provincia.bz.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://appc.provincia.bz.it/default.asp",
+          "result": "HTTP 200; content-type text/html"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Redirect target is the provincial civil-protection site under provincia.bz.it; matches publisher Agenzia per la Protezione civile and dataset \"Servizi OGC PC Popolazione\"."
+        }
+      ]
+    },
+    {
+      "origin": "https://doc.statbel.fgov.be",
+      "host": "doc.statbel.fgov.be",
+      "recommendation": "propose-approve",
+      "assetCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "North Gate II & III - INS (STATBEL - Statistics Belgium)"
+      ],
+      "sampleTitles": [
+        "Bevölkerungsaussichten 1976 - 2000 (Das Königreich)",
+        "Bevölkerungsaussichten 1976 - 2000 (Region Brüssel-Hauptstadt)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "150.171.109.117",
+            "2603:1061:14:42::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "doc.statbel.fgov.be",
+          "subjectO": null,
+          "issuerCN": "GeoTrust TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Feb 24 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "150.171.109.117",
+          "sanMatchesHost": true,
+          "matchedSan": "doc.statbel.fgov.be"
+        },
+        "pageTitle": null,
+        "evidence": "TLS CN=doc.statbel.fgov.be (DigiCert Inc.); DNS public (Azure addresses); container root returns 400 Azure XML OutOfRangeInput; sample PDF returns 200 application/pdf, content-length 12,080,548."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://doc.statbel.fgov.be/",
+          "status": 400,
+          "error": null,
+          "finalUrl": "https://doc.statbel.fgov.be/",
+          "contentType": "application/xml",
+          "title": null
+        },
+        "robots": {
+          "url": "https://doc.statbel.fgov.be/robots.txt",
+          "status": 400,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://doc.statbel.fgov.be/publications/S230.A1/S230.A1N_Bevolkingvooruitzicht_Brussel_1976-2000.pdf",
+          "status": 200,
+          "error": null,
+          "contentType": "application/pdf",
+          "contentLength": "12080548"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Hostname is the Statistics Belgium document host (statbel.fgov.be); sample PDFs are Statbel population projections for Belgium/Brussels (S230.A1 series), matching publisher \"North Gate II & III - INS (STATBEL - Statistics Belgium)\".",
+      "recommendationRationale": "Public DNS, valid TLS certificate, and direct PDF downloads return 200 application/pdf. The 400 on the blob container root is expected for an Azure Blob file host. Approve the exact origin.",
+      "risks": [
+        "Direct Azure Blob container host; root and robots.txt return 400 OutOfRangeInput by design.",
+        "Large PDF assets (12 MB in the sample); bounded download limits apply."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 150.171.109.117, 2603:1061:14:42::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=doc.statbel.fgov.be; issuer GeoTrust TLS RSA CA G1; expires Feb 24 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://doc.statbel.fgov.be"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://doc.statbel.fgov.be/",
+          "result": "HTTP 400; content-type application/xml; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://doc.statbel.fgov.be/robots.txt",
+          "result": "HTTP 400"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://doc.statbel.fgov.be/publications/S230.A1/S230.A1N_Bevolkingvooruitzicht_Brussel_1976-2000.pdf",
+          "result": "HTTP 200; content-type application/pdf"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Hostname is the Statistics Belgium document host (statbel.fgov.be); sample PDFs are Statbel population projections for Belgium/Brussels (S230.A1 series), matching publisher \"North Gate II & III - INS (STATBEL - Statistics Belgium)\"."
+        }
+      ]
+    },
+    {
+      "origin": "https://geoservices2.civis.bz.it",
+      "host": "geoservices2.civis.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Agenzia per la Protezione civile"
+      ],
+      "sampleTitles": [
+        "Servizi OGC PC Popolazione"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "62.101.0.189"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.civis.bz.it",
+          "subjectO": "INFORMATICA ALTO ADIGE SPA",
+          "issuerCN": "Sectigo Public Server Authentication CA OV R36",
+          "issuerO": "Sectigo Limited",
+          "validTo": "Mar  6 23:59:59 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "62.101.0.189",
+          "sanMatchesHost": true,
+          "matchedSan": "*.civis.bz.it"
+        },
+        "pageTitle": "GeoServer: Redirecting",
+        "evidence": "TLS subject O=INFORMATICA ALTO ADIGE SPA, CN=*.civis.bz.it (Sectigo); root redirects to /geoserver/index.html (\"GeoServer: Redirecting\"); WFS GetCapabilities returns 200 application/xml."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://geoservices2.civis.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://geoservices2.civis.bz.it/geoserver/index.html",
+          "contentType": "text/html;charset=UTF-8",
+          "title": "GeoServer: Redirecting"
+        },
+        "robots": {
+          "url": "https://geoservices2.civis.bz.it/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://geoservices2.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+          "status": 200,
+          "error": null,
+          "contentType": "application/xml",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "GeoServer OGC service host in the Alto Adige/Bolzano provincial IT domain; dataset \"Servizi OGC PC Popolazione\" and publisher Agenzia per la Protezione civile match civil-protection GIS services.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate for the provincial IT company domain, and live GeoServer OGC endpoints returning 200 XML. Approve the exact origin.",
+      "risks": [
+        "OGC API/WFS/WMS service host, not a tabular file endpoint; classify as geospatial service non-tabular until a spatial adapter exists.",
+        "robots.txt returns 404; no published crawl directives."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 62.101.0.189"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.civis.bz.it, O=INFORMATICA ALTO ADIGE SPA; issuer Sectigo Public Server Authentication CA OV R36; expires Mar  6 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://geoservices2.civis.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices2.civis.bz.it/",
+          "result": "HTTP 200 -> https://geoservices2.civis.bz.it/geoserver/index.html; content-type text/html;charset=UTF-8; title \"GeoServer: Redirecting\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices2.civis.bz.it/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices2.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+          "result": "HTTP 200; content-type application/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "GeoServer OGC service host in the Alto Adige/Bolzano provincial IT domain; dataset \"Servizi OGC PC Popolazione\" and publisher Agenzia per la Protezione civile match civil-protection GIS services."
+        }
+      ]
+    },
+    {
+      "origin": "https://opendata.cityofathens.gr",
+      "host": "opendata.cityofathens.gr",
+      "recommendation": "needs-review",
+      "assetCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Δήμος Αθηναίων"
+      ],
+      "sampleTitles": [
+        "WiFi Πληθυσμιακή Συγκέντρωση — Θέατρο Κολωνού",
+        "WiFi Πληθυσμιακή Συγκέντρωση — Πλατεία Κυπρίων Εθνομαρτύρων",
+        "WiFi Πληθυσμιακή Συγκέντρωση — Πλατεία Ρώμης"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "4.210.161.7"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.cityofathens.gr",
+          "subjectO": null,
+          "issuerCN": "Sectigo Public Server Authentication CA DV R36",
+          "issuerO": "Sectigo Limited",
+          "validTo": "Mar 28 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "4.210.161.7",
+          "sanMatchesHost": true,
+          "matchedSan": "*.cityofathens.gr"
+        },
+        "pageTitle": "OpenData - CityOfAthens",
+        "evidence": "TLS CN=*.cityofathens.gr (Sectigo); homepage title \"OpenData - CityOfAthens\"; DNS public; sample asset returns 200 application/octet-stream."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://opendata.cityofathens.gr/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://opendata.cityofathens.gr/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "OpenData - CityOfAthens"
+        },
+        "robots": {
+          "url": "https://opendata.cityofathens.gr/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://opendata.cityofathens.gr/datastore/dump/d5b3dc32-c5bc-466d-87d6-2bd2d160b21e",
+          "status": 200,
+          "error": null,
+          "contentType": "application/octet-stream",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Certificate covers cityofathens.gr and page title names the City of Athens; sample titles are Greek municipal WiFi population-density datasets matching publisher Δήμος Αθηναίων.",
+      "recommendationRationale": "Technically reachable with valid TLS and matching municipal identity, but robots.txt explicitly disallows AI/LLM agents (GPTBot, ClaudeBot, CCBot, PerplexityBot, and others) and sets Crawl-delay: 10. Refer to the operator for a policy decision before allowlisting this origin for an AI question service.",
+      "risks": [
+        "robots.txt disallows major AI/LLM crawler and agent user agents (Disallow: /) and sets Crawl-delay: 10.",
+        "No terms/privacy link was discoverable from the fetched homepage."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 4.210.161.7"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.cityofathens.gr; issuer Sectigo Public Server Authentication CA DV R36; expires Mar 28 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://opendata.cityofathens.gr"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.cityofathens.gr/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title \"OpenData - CityOfAthens\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.cityofathens.gr/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.cityofathens.gr/datastore/dump/d5b3dc32-c5bc-466d-87d6-2bd2d160b21e",
+          "result": "HTTP 200; content-type application/octet-stream"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate covers cityofathens.gr and page title names the City of Athens; sample titles are Greek municipal WiFi population-density datasets matching publisher Δήμος Αθηναίων."
+        },
+        {
+          "type": "robots-policy",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://opendata.cityofathens.gr/robots.txt",
+          "result": "robots.txt disallows GPTBot/OAI-SearchBot/ChatGPT-User, ClaudeBot/Claude-User/Claude-SearchBot/Claude-Web/anthropic-ai, CCBot, PerplexityBot, Google-Extended and other AI agents (Disallow: /); Crawl-delay: 10"
+        }
+      ]
+    },
+    {
+      "origin": "https://share.scb.se",
+      "host": "share.scb.se",
+      "recommendation": "propose-approve",
+      "assetCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [],
+      "sampleTitles": [
+        "PD.Befolkningsfördelning.5årsklasser.Atom",
+        "PD.Befolkningsfördelning.Kön.Atom",
+        "PD.Befolkningsfördelning.Totalbefolkning.Atom"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "193.180.124.109"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.scb.se",
+          "subjectO": null,
+          "issuerCN": "YR2",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar 16 14:13:25 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "193.180.124.109",
+          "sanMatchesHost": true,
+          "matchedSan": "*.scb.se"
+        },
+        "pageTitle": null,
+        "evidence": "TLS CN=*.scb.se (Let's Encrypt) covers share.scb.se; DNS public; homepage 200; sample XML asset returns 200 text/xml (4,122 bytes)."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://share.scb.se/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://share.scb.se/",
+          "contentType": "text/html; charset=utf-8",
+          "title": null
+        },
+        "robots": {
+          "url": "https://share.scb.se/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://share.scb.se/OV0105/Xml/PD/pd_befolkningsfordelning_totalbefolkning_atom_nt.xml",
+          "status": 200,
+          "error": null,
+          "contentType": "text/xml",
+          "contentLength": "4122"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Hostname parent scb.se is Statistics Sweden; titles PD.Befolkningsfördelning.* are SCB population-distribution XML tables matching the Swedish population series.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate for scb.se, and live XML distribution files returning 200. Approve the exact origin.",
+      "risks": [
+        "File-distribution host with no homepage title or robots.txt; terms are not published on the host root.",
+        "Publisher string is empty in the harvested metadata; correspondence relies on the scb.se domain and Swedish population titles."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 193.180.124.109"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.scb.se; issuer YR2; expires Mar 16 14:13:25 2027 GMT; SAN matches host",
+          "url": "https://share.scb.se"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://share.scb.se/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://share.scb.se/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://share.scb.se/OV0105/Xml/PD/pd_befolkningsfordelning_totalbefolkning_atom_nt.xml",
+          "result": "HTTP 200; content-type text/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Hostname parent scb.se is Statistics Sweden; titles PD.Befolkningsfördelning.* are SCB population-distribution XML tables matching the Swedish population series."
+        }
+      ]
+    },
+    {
+      "origin": "https://astat.provincia.bz.it",
+      "host": "astat.provincia.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "Popolazione ufficiale"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "150.171.109.67",
+            "2603:1061:14:42::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "astat.provincia.bz.it",
+          "subjectO": null,
+          "issuerCN": "GeoTrust TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "May 22 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "150.171.109.67",
+          "sanMatchesHost": true,
+          "matchedSan": "astat.provincia.bz.it"
+        },
+        "pageTitle": "Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol",
+        "evidence": "TLS CN=astat.provincia.bz.it (DigiCert); homepage 200 title \"Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol\"."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://astat.provincia.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://astat.provincia.bz.it/",
+          "contentType": "text/html",
+          "title": "Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol"
+        },
+        "robots": {
+          "url": "https://astat.provincia.bz.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://astat.provincia.bz.it/it/default.asp",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html",
+          "contentLength": "2536"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "ASTAT is the provincial statistics institute of the Autonomous Province of Bolzano; dataset \"Popolazione ufficiale\" and publisher Provincia Autonoma di Bolzano match.",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live HTTPS homepage naming ASTAT and the Autonomous Province of Bolzano. Approve the exact origin.",
+      "risks": [
+        "Homepage and asset are HTML landing pages (301 to /it/home); not a direct tabular endpoint.",
+        "robots.txt allows all with Crawl-delay: 10 for bingbot/Yandex; general crawler delay not stated."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 150.171.109.67, 2603:1061:14:42::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=astat.provincia.bz.it; issuer GeoTrust TLS RSA CA G1; expires May 22 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://astat.provincia.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provincia.bz.it/",
+          "result": "HTTP 200; content-type text/html; title \"Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provincia.bz.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provincia.bz.it/it/default.asp",
+          "result": "HTTP 200; content-type text/html"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "ASTAT is the provincial statistics institute of the Autonomous Province of Bolzano; dataset \"Popolazione ufficiale\" and publisher Provincia Autonoma di Bolzano match."
+        }
+      ]
+    },
+    {
+      "origin": "https://astat.provinz.bz.it",
+      "host": "astat.provinz.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "Popolazione ufficiale"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "150.171.109.71",
+            "2603:1061:14:46::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "astat.provinz.bz.it",
+          "subjectO": null,
+          "issuerCN": "GeoTrust TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "May 23 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "150.171.109.71",
+          "sanMatchesHost": true,
+          "matchedSan": "astat.provinz.bz.it"
+        },
+        "pageTitle": "Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol",
+        "evidence": "TLS CN=astat.provinz.bz.it (DigiCert); homepage 200 title \"Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol\"; sample asset 301 redirects to astat.provincia.bz.it/it/atlante-statistico."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://astat.provinz.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://astat.provinz.bz.it/",
+          "contentType": "text/html",
+          "title": "Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol"
+        },
+        "robots": {
+          "url": "https://astat.provinz.bz.it/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://astat.provinz.bz.it/barometro/upload/statistikatlas/it/atlas.html#%21bev/bwz_bwz/bw_wohnbevi",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html",
+          "contentLength": "2536"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "ASTAT provincial statistics domain alias; identical title and publisher (Provincia Autonoma di Bolzano) as astat.provincia.bz.it; matches \"Popolazione ufficiale\".",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live HTTPS homepage with ASTAT identity. Approve the exact origin; note the 301 to the sibling astat.provincia.bz.it origin (also proposed for approval).",
+      "risks": [
+        "Homepage and asset redirect off-origin to astat.provincia.bz.it; exact-origin fetch requires that sibling origin to be approved too.",
+        "robots.txt allows all; no terms/privacy discoverable on the root."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 150.171.109.71, 2603:1061:14:46::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=astat.provinz.bz.it; issuer GeoTrust TLS RSA CA G1; expires May 23 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://astat.provinz.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provinz.bz.it/",
+          "result": "HTTP 200; content-type text/html; title \"Landesinstitut für Statistik ASTAT | Autonome Provinz Bozen - Südtirol\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provinz.bz.it/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://astat.provinz.bz.it/barometro/upload/statistikatlas/it/atlas.html#%21bev/bwz_bwz/bw_wohnbevi",
+          "result": "HTTP 200; content-type text/html"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "ASTAT provincial statistics domain alias; identical title and publisher (Provincia Autonoma di Bolzano) as astat.provincia.bz.it; matches \"Popolazione ufficiale\"."
+        }
+      ]
+    },
+    {
+      "origin": "https://ckan.datenplattform.heidelberg.de",
+      "host": "ckan.datenplattform.heidelberg.de",
+      "recommendation": "needs-review",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Amt für Stadtentwicklung und Stadtplanung"
+      ],
+      "sampleTitles": [
+        "Statistisches Jahrbuch Heidelberg_Kapitel Bevölkerung"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "62.176.224.140",
+            "2a01:581:11:64::3eb0:e08c"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": false,
+          "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+          "subjectCN": null,
+          "subjectO": null,
+          "issuerCN": null,
+          "issuerO": null,
+          "validTo": null,
+          "protocol": null,
+          "remoteAddress": null,
+          "sanMatchesHost": false,
+          "matchedSan": null
+        },
+        "pageTitle": null,
+        "evidence": "DNS resolves to public addresses (62.176.224.140, 2a01:581:11:64::3eb0:e08c). TLS handshake presents a self-signed certificate \"O=Acme Co, CN=Kubernetes Ingress Controller Fake Certificate\" that does not match the hostname; OpenSSL verify code 18 (self-signed). No HTTP content could be fetched with certificate validation enabled."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://ckan.datenplattform.heidelberg.de/",
+          "status": null,
+          "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+          "finalUrl": null,
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://ckan.datenplattform.heidelberg.de/robots.txt",
+          "status": null,
+          "error": "DEPTH_ZERO_SELF_SIGNED_CERT"
+        },
+        "sampleAsset": {
+          "url": "https://ckan.datenplattform.heidelberg.de/dataset/03712020-6100-45b5-ac61-9239de6b6dd3/resource/88e47833-5928-4c19-ad08-2fe011d17339/download/statistisches-jahrbuch_bevolkerung.xlsx",
+          "status": null,
+          "error": "DEPTH_ZERO_SELF_SIGNED_CERT",
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Hostname is a Heidelberg city data-platform subdomain and the single dataset title \"Statistisches Jahrbuch Heidelberg_Kapitel Bevölkerung\" matches publisher Amt für Stadtentwicklung und Stadtplanung, but neither TLS nor HTTP content could be verified.",
+      "recommendationRationale": "Fails the valid-TLS requirement: the endpoint serves a default Kubernetes ingress self-signed fake certificate with a hostname mismatch, and curl/Node/OpenSSL all reject it. Do not allowlist until the operator presents a valid certificate for the exact hostname.",
+      "risks": [
+        "TLS certificate is self-signed and does not match the host (Kubernetes Ingress Controller Fake Certificate).",
+        "Cannot verify publisher content or redirects while TLS validation fails; do not bypass certificate checks."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 62.176.224.140, 2a01:581:11:64::3eb0:e08c"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "TLS validation failed: DEPTH_ZERO_SELF_SIGNED_CERT",
+          "url": "https://ckan.datenplattform.heidelberg.de"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ckan.datenplattform.heidelberg.de/",
+          "result": "error: DEPTH_ZERO_SELF_SIGNED_CERT"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ckan.datenplattform.heidelberg.de/robots.txt",
+          "result": "error: DEPTH_ZERO_SELF_SIGNED_CERT"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://ckan.datenplattform.heidelberg.de/dataset/03712020-6100-45b5-ac61-9239de6b6dd3/resource/88e47833-5928-4c19-ad08-2fe011d17339/download/statistisches-jahrbuch_bevolkerung.xlsx",
+          "result": "error: DEPTH_ZERO_SELF_SIGNED_CERT"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Hostname is a Heidelberg city data-platform subdomain and the single dataset title \"Statistisches Jahrbuch Heidelberg_Kapitel Bevölkerung\" matches publisher Amt für Stadtentwicklung und Stadtplanung, but neither TLS nor HTTP content could be verified."
+        }
+      ]
+    },
+    {
+      "origin": "https://data.worldbank.org",
+      "host": "data.worldbank.org",
+      "recommendation": "needs-review",
+      "assetCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "registry"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "World Bank"
+      ],
+      "sampleTitles": [
+        "GDP per capita (current US$)",
+        "Population, total"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "104.18.35.190",
+            "172.64.152.66",
+            "2606:4700:4407::ac40:9842",
+            "2a06:98c1:310b::6812:23be"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "data.worldbank.org",
+          "subjectO": null,
+          "issuerCN": "WE1",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 12 10:00:38 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "172.64.152.66",
+          "sanMatchesHost": true,
+          "matchedSan": "data.worldbank.org"
+        },
+        "pageTitle": "Just a moment...",
+        "evidence": "TLS CN=data.worldbank.org (Google Trust Services, Cloudflare addresses); DNS public; homepage, robots.txt and sample asset all return HTTP 403 with Cloudflare \"Just a moment...\" challenge HTML."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://data.worldbank.org/",
+          "status": 403,
+          "error": null,
+          "finalUrl": "https://data.worldbank.org/",
+          "contentType": "text/html; charset=UTF-8",
+          "title": "Just a moment..."
+        },
+        "robots": {
+          "url": "https://data.worldbank.org/robots.txt",
+          "status": 403,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+          "status": 403,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentLength": "5570"
+        }
+      },
+      "termsUrl": "https://www.worldbank.org/ext/en/legal/terms-conditions",
+      "privacyUrl": null,
+      "correspondence": "Domain and certificate name the World Bank data portal; sample titles GDP per capita (current US$) and Population, total match publisher \"World Bank\". No page content could be inspected due to the bot challenge.",
+      "recommendationRationale": "Ownership is strongly indicated by the exact hostname certificate and publisher metadata, but all automated HTTPS requests are blocked by Cloudflare (403 challenge), so reachability/content could not be verified and robots access is blocked. needs-review pending an operator decision on the Cloudflare block; note api.worldbank.org is already allowlisted.",
+      "risks": [
+        "Cloudflare bot challenge returns 403 to non-browser HTTPS clients on homepage, robots.txt and asset paths.",
+        "Asset URLs are HTML indicator pages rather than direct data endpoints; api.worldbank.org is already allowlisted for World Bank API access."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 4 public address(es): 104.18.35.190, 172.64.152.66, 2606:4700:4407::ac40:9842, 2a06:98c1:310b::6812:23be"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=data.worldbank.org; issuer WE1; expires Feb 12 10:00:38 2027 GMT; SAN matches host",
+          "url": "https://data.worldbank.org"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.worldbank.org/",
+          "result": "HTTP 403; content-type text/html; charset=UTF-8; title \"Just a moment...\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.worldbank.org/robots.txt",
+          "result": "HTTP 403"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+          "result": "HTTP 403; content-type text/html; charset=UTF-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Domain and certificate name the World Bank data portal; sample titles GDP per capita (current US$) and Population, total match publisher \"World Bank\". No page content could be inspected due to the bot challenge."
+        }
+      ]
+    },
+    {
+      "origin": "https://geoservices1.civis.bz.it",
+      "host": "geoservices1.civis.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "Popolazione ufficiale"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "62.101.0.189"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.civis.bz.it",
+          "subjectO": "INFORMATICA ALTO ADIGE SPA",
+          "issuerCN": "Sectigo Public Server Authentication CA OV R36",
+          "issuerO": "Sectigo Limited",
+          "validTo": "Mar  6 23:59:59 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "62.101.0.189",
+          "sanMatchesHost": true,
+          "matchedSan": "*.civis.bz.it"
+        },
+        "pageTitle": "GeoServer: Redirecting",
+        "evidence": "TLS subject O=INFORMATICA ALTO ADIGE SPA, CN=*.civis.bz.it (Sectigo); root redirects to GeoServer; sample WFS GetCapabilities returns 200 application/xml."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://geoservices1.civis.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://geoservices1.civis.bz.it/geoserver/index.html",
+          "contentType": "text/html;charset=UTF-8",
+          "title": "GeoServer: Redirecting"
+        },
+        "robots": {
+          "url": "https://geoservices1.civis.bz.it/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://geoservices1.civis.bz.it/geoserver/p_bz-Astat/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+          "status": 200,
+          "error": null,
+          "contentType": "application/xml",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Provincial Alto Adige GeoServer host; dataset \"Popolazione ufficiale\" and publisher Provincia Autonoma di Bolzano match the p_bz-Astat workspace in the URL.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate for the provincial IT company, live GeoServer WMS/WFS endpoint returning 200 XML. Approve the exact origin.",
+      "risks": [
+        "OGC service host (non-tabular geospatial); classify before reading.",
+        "robots.txt returns 404."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 62.101.0.189"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.civis.bz.it, O=INFORMATICA ALTO ADIGE SPA; issuer Sectigo Public Server Authentication CA OV R36; expires Mar  6 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://geoservices1.civis.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices1.civis.bz.it/",
+          "result": "HTTP 200 -> https://geoservices1.civis.bz.it/geoserver/index.html; content-type text/html;charset=UTF-8; title \"GeoServer: Redirecting\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices1.civis.bz.it/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices1.civis.bz.it/geoserver/p_bz-Astat/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+          "result": "HTTP 200; content-type application/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Provincial Alto Adige GeoServer host; dataset \"Popolazione ufficiale\" and publisher Provincia Autonoma di Bolzano match the p_bz-Astat workspace in the URL."
+        }
+      ]
+    },
+    {
+      "origin": "https://geoservices8.civis.bz.it",
+      "host": "geoservices8.civis.bz.it",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "62.101.7.15"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.civis.bz.it",
+          "subjectO": "INFORMATICA ALTO ADIGE SPA",
+          "issuerCN": "Sectigo Public Server Authentication CA OV R36",
+          "issuerO": "Sectigo Limited",
+          "validTo": "Mar  6 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "62.101.7.15",
+          "sanMatchesHost": true,
+          "matchedSan": "*.civis.bz.it"
+        },
+        "pageTitle": "GeoServer: Redirecting",
+        "evidence": "TLS subject O=INFORMATICA ALTO ADIGE SPA, CN=*.civis.bz.it (Sectigo); root redirects to GeoServer; sample WMS/WFS GetCapabilities returns 200 text/xml."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://geoservices8.civis.bz.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://geoservices8.civis.bz.it/geoserver/index.html",
+          "contentType": "text/html;charset=UTF-8",
+          "title": "GeoServer: Redirecting"
+        },
+        "robots": {
+          "url": "https://geoservices8.civis.bz.it/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+          "status": 200,
+          "error": null,
+          "contentType": "text/xml",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Provincial Alto Adige GeoServer host; INSPIRE population-distribution dataset and publisher Provincia Autonoma di Bolzano match the p_bz-Inspire workspace.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate for the provincial IT company, live GeoServer endpoint returning 200 XML. Approve the exact origin.",
+      "risks": [
+        "OGC service host (non-tabular geospatial); classify before reading.",
+        "robots.txt returns 404."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 62.101.7.15"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.civis.bz.it, O=INFORMATICA ALTO ADIGE SPA; issuer Sectigo Public Server Authentication CA OV R36; expires Mar  6 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://geoservices8.civis.bz.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices8.civis.bz.it/",
+          "result": "HTTP 200 -> https://geoservices8.civis.bz.it/geoserver/index.html; content-type text/html;charset=UTF-8; title \"GeoServer: Redirecting\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices8.civis.bz.it/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+          "result": "HTTP 200; content-type text/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Provincial Alto Adige GeoServer host; INSPIRE population-distribution dataset and publisher Provincia Autonoma di Bolzano match the p_bz-Inspire workspace."
+        }
+      ]
+    },
+    {
+      "origin": "https://geoservizi.regione.liguria.it",
+      "host": "geoservizi.regione.liguria.it",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [],
+      "sampleTitles": [
+        "Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "81.23.86.121"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.regione.liguria.it",
+          "subjectO": "Regione Liguria",
+          "issuerCN": "Actalis Organization Validated TLS Server RSA CA 2025",
+          "issuerO": "Actalis S.p.A.",
+          "validTo": "Apr 16 10:42:30 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "81.23.86.121",
+          "sanMatchesHost": true,
+          "matchedSan": "*.regione.liguria.it"
+        },
+        "pageTitle": "403 Forbidden",
+        "evidence": "TLS subject O=Regione Liguria, CN=*.regione.liguria.it (Actalis); root returns 403 but sample WMS GetCapabilities returns 200 text/xml."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://geoservizi.regione.liguria.it/",
+          "status": 403,
+          "error": null,
+          "finalUrl": "https://geoservizi.regione.liguria.it/",
+          "contentType": "text/html; charset=iso-8859-1",
+          "title": "403 Forbidden"
+        },
+        "robots": {
+          "url": "https://geoservizi.regione.liguria.it/robots.txt",
+          "status": 403,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://geoservizi.regione.liguria.it/geoserver/M360/wms?version=1.3.0&request=getcapabilities",
+          "status": 200,
+          "error": null,
+          "contentType": "text/xml",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Certificate names Regione Liguria and dataset title \"Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006\" is regional forestry data; publisher string is blank in the harvest but the region domain matches.",
+      "recommendationRationale": "Public DNS, valid regional TLS certificate, and live MapServer WMS/WFS endpoints returning 200 XML. The root 403 is a directory-permission restriction. Approve the exact origin.",
+      "risks": [
+        "Root and robots.txt return 403 Forbidden; only service paths respond.",
+        "OGC service host (non-tabular geospatial); parent legal notes at https://www.regione.liguria.it/note-legali.html were not discoverable from this origin (root 403)."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 81.23.86.121"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.regione.liguria.it, O=Regione Liguria; issuer Actalis Organization Validated TLS Server RSA CA 2025; expires Apr 16 10:42:30 2027 GMT; SAN matches host",
+          "url": "https://geoservizi.regione.liguria.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservizi.regione.liguria.it/",
+          "result": "HTTP 403; content-type text/html; charset=iso-8859-1; title \"403 Forbidden\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservizi.regione.liguria.it/robots.txt",
+          "result": "HTTP 403"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geoservizi.regione.liguria.it/geoserver/M360/wms?version=1.3.0&request=getcapabilities",
+          "result": "HTTP 200; content-type text/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate names Regione Liguria and dataset title \"Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006\" is regional forestry data; publisher string is blank in the harvest but the region domain matches."
+        }
+      ]
+    },
+    {
+      "origin": "https://github.com",
+      "host": "github.com",
+      "recommendation": "reject",
+      "assetCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Provincia Autonoma di Bolzano"
+      ],
+      "sampleTitles": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "140.82.114.4"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "github.com",
+          "subjectO": null,
+          "issuerCN": "YE2",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar 27 23:42:09 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "140.82.114.4",
+          "sanMatchesHost": true,
+          "matchedSan": "github.com"
+        },
+        "pageTitle": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+        "evidence": "TLS CN=github.com (Let's Encrypt); homepage title \"GitHub · Change is constant...\"; sample asset URL is a github.com blob HTML page (200 text/html) in the INSPIRE-MIF/technical-guidelines repository."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://github.com/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://github.com/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub"
+        },
+        "robots": {
+          "url": "https://github.com/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://github.com/INSPIRE-MIF/technical-guidelines/blob/main/data/pd/dataspecification_pd.pdf",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html; charset=utf-8",
+          "contentLength": null
+        }
+      },
+      "termsUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "privacyUrl": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+      "correspondence": "No publisher-domain correspondence: GitHub is a shared code-hosting platform. The listed publisher Provincia Autonoma di Bolzano is not the repo/host owner; the asset is a technical-guidelines PDF page, not publisher data.",
+      "recommendationRationale": "Shared user-content code host whose exact-origin approval would permit arbitrary GitHub repositories and blob pages. The asset is an INSPIRE-MIF guideline document page (HTML), not a Bolzano-owned data endpoint; no strong ownership evidence. Reject for allowlisting.",
+      "risks": [
+        "Shared multi-tenant code host; arbitrary user repositories and mutable content.",
+        "Sample asset returns HTML blob page rather than a direct file; publisher identity is not established by the host."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 140.82.114.4"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=github.com; issuer YE2; expires Mar 27 23:42:09 2027 GMT; SAN matches host",
+          "url": "https://github.com"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://github.com/",
+          "result": "HTTP 200; content-type text/html; charset=utf-8; title \"GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://github.com/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://github.com/INSPIRE-MIF/technical-guidelines/blob/main/data/pd/dataspecification_pd.pdf",
+          "result": "HTTP 200; content-type text/html; charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "No publisher-domain correspondence: GitHub is a shared code-hosting platform. The listed publisher Provincia Autonoma di Bolzano is not the repo/host owner; the asset is a technical-guidelines PDF page, not publisher data."
+        }
+      ]
+    },
+    {
+      "origin": "https://irisapi.nso.gov.mt",
+      "host": "irisapi.nso.gov.mt",
+      "recommendation": "propose-approve",
+      "assetCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "National Statistics Office"
+      ],
+      "sampleTitles": [
+        "Population and employment (Annual)",
+        "Population and employment (Quarterly)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "20.54.127.147"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.nso.gov.mt",
+          "subjectO": "The Government of Malta",
+          "issuerCN": "Sectigo Public Server Authentication CA OV R36",
+          "issuerO": "Sectigo Limited",
+          "validTo": "Apr 21 23:59:59 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "20.54.127.147",
+          "sanMatchesHost": true,
+          "matchedSan": "*.nso.gov.mt"
+        },
+        "pageTitle": "403 - Forbidden: Access is denied.",
+        "evidence": "TLS subject O=The Government of Malta, CN=*.nso.gov.mt (Sectigo); root returns 403 and HEAD returns 405, but GET on the sample SDMX API path returns 200 (application/vnd.sdmx.genericdata+xml, 138,099 bytes) and ?format=jsondata returns 200 JSON (144,678 bytes)."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://irisapi.nso.gov.mt/",
+          "status": 403,
+          "error": null,
+          "finalUrl": "https://irisapi.nso.gov.mt/",
+          "contentType": "text/html",
+          "title": "403 - Forbidden: Access is denied."
+        },
+        "robots": {
+          "url": "https://irisapi.nso.gov.mt/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/data/MT1%2CDF_NA_NAMQ10PE1%2C1.0/",
+          "status": 405,
+          "error": null,
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Certificate names the Government of Malta / National Statistics Office domain; sample paths are NSO SDMX REST population/employment datasets matching publisher \"National Statistics Office\".",
+      "recommendationRationale": "Public DNS, valid government TLS certificate, and live SDMX API responses (200 XML and JSON) on the exact asset paths. Root 403/HEAD 405 are API-host method restrictions. Approve the exact origin.",
+      "risks": [
+        "Root homepage 403 and HEAD 405; API requires GET on specific paths.",
+        "No terms/privacy page discoverable on the API host."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 20.54.127.147"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.nso.gov.mt, O=The Government of Malta; issuer Sectigo Public Server Authentication CA OV R36; expires Apr 21 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://irisapi.nso.gov.mt"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://irisapi.nso.gov.mt/",
+          "result": "HTTP 403; content-type text/html; title \"403 - Forbidden: Access is denied.\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://irisapi.nso.gov.mt/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/data/MT1%2CDF_NA_NAMQ10PE1%2C1.0/",
+          "result": "HTTP 405; content-type n/a"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate names the Government of Malta / National Statistics Office domain; sample paths are NSO SDMX REST population/employment datasets matching publisher \"National Statistics Office\"."
+        },
+        {
+          "type": "sample-asset-get",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://irisapi.nso.gov.mt/nsi_ws/rest/data/MT1%2CDF_NA_NAMA10PE%2C1.0/",
+          "result": "HTTP 200 application/vnd.sdmx.genericdata+xml; size 138099 bytes; ?format=jsondata also HTTP 200 (144678 bytes)"
+        }
+      ]
+    },
+    {
+      "origin": "https://raw.githubusercontent.com",
+      "host": "raw.githubusercontent.com",
+      "recommendation": "reject",
+      "assetCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di Giovinazzo",
+        "Comune di Lizzano"
+      ],
+      "sampleTitles": [
+        "popolazione"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "185.199.109.133",
+            "185.199.108.133",
+            "185.199.111.133",
+            "185.199.110.133",
+            "2606:50c0:8002::154",
+            "2606:50c0:8003::154",
+            "2606:50c0:8001::154",
+            "2606:50c0:8000::154"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.github.io",
+          "subjectO": null,
+          "issuerCN": "YR2",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 26 23:45:44 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "185.199.109.133",
+          "sanMatchesHost": true,
+          "matchedSan": "*.githubusercontent.com"
+        },
+        "pageTitle": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+        "evidence": "TLS SAN *githubusercontent.com (Let's Encrypt); homepage redirects to github.com (200 HTML); sample asset returns 200 text/plain (787 bytes) from user repository giovinazzoTD/popolazione."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://raw.githubusercontent.com/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://github.com/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub"
+        },
+        "robots": {
+          "url": "https://raw.githubusercontent.com/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://raw.githubusercontent.com/giovinazzoTD/popolazione/refs/heads/main/giovinazzo-popolazione.csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/plain; charset=utf-8",
+          "contentLength": "787"
+        }
+      },
+      "termsUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "privacyUrl": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+      "correspondence": "No publisher-domain correspondence: raw.githubusercontent.com serves arbitrary GitHub user content. Sample paths are user repos (giovinazzoTD/popolazione, RTDLIZZANO/Comune_di_Lizzano) that cannot be verified as official municipal repositories.",
+      "recommendationRationale": "Raw shared user-content host: mutable files in arbitrary repositories, no publisher authentication, and exact-origin approval would allow any GitHub raw path. Reject; keep metadata-only unless the publishers move the files to official municipal domains.",
+      "risks": [
+        "Raw asset host serving arbitrary user-controlled files; no ownership verification.",
+        "Files can change or disappear without publisher-level change control."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 8 public address(es): 185.199.109.133, 185.199.108.133, 185.199.111.133, 185.199.110.133, 2606:50c0:8002::154, 2606:50c0:8003::154, 2606:50c0:8001::154, 2606:50c0:8000::154"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.github.io; issuer YR2; expires Feb 26 23:45:44 2027 GMT; SAN matches host",
+          "url": "https://raw.githubusercontent.com"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://raw.githubusercontent.com/",
+          "result": "HTTP 200 -> https://github.com/; content-type text/html; charset=utf-8; title \"GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://raw.githubusercontent.com/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://raw.githubusercontent.com/giovinazzoTD/popolazione/refs/heads/main/giovinazzo-popolazione.csv",
+          "result": "HTTP 200; content-type text/plain; charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "No publisher-domain correspondence: raw.githubusercontent.com serves arbitrary GitHub user content. Sample paths are user repos (giovinazzoTD/popolazione, RTDLIZZANO/Comune_di_Lizzano) that cannot be verified as official municipal repositories."
+        }
+      ]
+    },
+    {
+      "origin": "https://api.smartdatanet.it",
+      "host": "api.smartdatanet.it",
+      "recommendation": "needs-review",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "CSI PIEMONTE"
+      ],
+      "sampleTitles": [
+        "StaTÒmetro - Andamento della popolazione scolastica"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "158.102.203.202"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": false,
+          "error": "tls timeout",
+          "subjectCN": null,
+          "subjectO": null,
+          "issuerCN": null,
+          "issuerO": null,
+          "validTo": null,
+          "protocol": null,
+          "remoteAddress": null,
+          "sanMatchesHost": false,
+          "matchedSan": null
+        },
+        "pageTitle": null,
+        "evidence": "DNS resolves to public address 158.102.203.202, but TCP/TLS connection to port 443 timed out after 25 seconds (OpenSSL produced no certificate; curl exit 28). No TLS certificate or HTTP response could be verified."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://api.smartdatanet.it/",
+          "status": null,
+          "error": "timeout",
+          "finalUrl": null,
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://api.smartdatanet.it/robots.txt",
+          "status": null,
+          "error": "timeout"
+        },
+        "sampleAsset": {
+          "url": "https://api.smartdatanet.it/api/Status_open_csv_trend_popolazione_scolastica_v2_29474/download/29474/all",
+          "status": null,
+          "error": "timeout",
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Hostname and inventory publisher \"CSI PIEMONTE\" suggest the Piedmont regional SmartDataNet platform and title \"StaTÒmetro - Andamento della popolazione scolastica\", but no service response was obtained.",
+      "recommendationRationale": "Public DNS resolves, but the HTTPS endpoint is unreachable from the review environment (connect timeout), so valid TLS, host identity and content cannot be verified. needs-review; retry from another network or confirm with the operator before allowlisting.",
+      "risks": [
+        "TCP/TLS timeout on port 443 (>25 s); no certificate or HTTP evidence.",
+        "Could be firewall/geoblocking or service outage; do not weaken checks to obtain a response."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 158.102.203.202"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "TLS validation failed: tls timeout",
+          "url": "https://api.smartdatanet.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://api.smartdatanet.it/",
+          "result": "error: timeout"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://api.smartdatanet.it/robots.txt",
+          "result": "error: timeout"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://api.smartdatanet.it/api/Status_open_csv_trend_popolazione_scolastica_v2_29474/download/29474/all",
+          "result": "error: timeout"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Hostname and inventory publisher \"CSI PIEMONTE\" suggest the Piedmont regional SmartDataNet platform and title \"StaTÒmetro - Andamento della popolazione scolastica\", but no service response was obtained."
+        }
+      ]
+    },
+    {
+      "origin": "https://data.gov.gr",
+      "host": "data.gov.gr",
+      "recommendation": "needs-review",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Δήμος Νάξου και Μικρών Κυκλάδων"
+      ],
+      "sampleTitles": [
+        "Δείκτης ανεργίας (Οικονομικά Ενεργοί/ Πληθυσμό)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "108.143.82.110"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.data.gov.gr",
+          "subjectO": null,
+          "issuerCN": "Thawte TLS RSA CA G1",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Apr 15 23:59:59 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "108.143.82.110",
+          "sanMatchesHost": true,
+          "matchedSan": "*.data.gov.gr"
+        },
+        "pageTitle": null,
+        "evidence": "TLS SAN *.data.gov.gr (DigiCert, valid); DNS public; homepage, robots.txt and sample asset all return HTTP 403 with empty body."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://data.gov.gr/",
+          "status": 403,
+          "error": null,
+          "finalUrl": "https://data.gov.gr/",
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://data.gov.gr/robots.txt",
+          "status": 403,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://data.gov.gr/dataset/gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo",
+          "status": 403,
+          "error": null,
+          "contentType": null,
+          "contentLength": "0"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Certificate and domain name the Greek government open-data portal; asset path gis-naxos-mikres-kyklades-wms-naxosvec-... matches the Naxos dataset title/publisher, but no page content could be fetched.",
+      "recommendationRationale": "TLS and domain identity are strong, but every HTTPS request returns 403 with no content, so access and the dataset page could not be verified. needs-review pending operator confirmation of access policy/WAF behavior.",
+      "risks": [
+        "All HTTP requests (homepage, robots, asset) return 403 with empty body; likely WAF or access restriction.",
+        "Publisher is a municipality publishing through a central government portal; portal terms govern reuse."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 108.143.82.110"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.data.gov.gr; issuer Thawte TLS RSA CA G1; expires Apr 15 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://data.gov.gr"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.gov.gr/",
+          "result": "HTTP 403; content-type n/a; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.gov.gr/robots.txt",
+          "result": "HTTP 403"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://data.gov.gr/dataset/gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo",
+          "result": "HTTP 403; content-type n/a"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate and domain name the Greek government open-data portal; asset path gis-naxos-mikres-kyklades-wms-naxosvec-... matches the Naxos dataset title/publisher, but no page content could be fetched."
+        }
+      ]
+    },
+    {
+      "origin": "https://geodata.scb.se",
+      "host": "geodata.scb.se",
+      "recommendation": "propose-approve",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [],
+      "sampleTitles": [
+        "PD.Befolkningsfördelning.5årsklasser"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "193.180.124.123",
+            "2a01:9080:300:48::60"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.scb.se",
+          "subjectO": null,
+          "issuerCN": "YR2",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar 16 14:13:25 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "193.180.124.123",
+          "sanMatchesHost": true,
+          "matchedSan": "*.scb.se"
+        },
+        "pageTitle": null,
+        "evidence": "TLS CN=*.scb.se (Let's Encrypt) covers geodata.scb.se; DNS public; homepage 200 with no title; sample WMS GetCapabilities returns 200 text/xml (57,925 bytes)."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://geodata.scb.se/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://geodata.scb.se/",
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://geodata.scb.se/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://geodata.scb.se/geoserver/inspire/PD.StatisticalDistribution.AgeBy5YearsValue/ows?service=wms&version=1.3.0&request=GetCapabilities",
+          "status": 200,
+          "error": null,
+          "contentType": "text/xml",
+          "contentLength": "57925"
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Statistics Sweden (scb.se) geo-data host; sample title PD.Befolkningsfördelning.5årsklasser and WMS layer PD.StatisticalDistribution.AgeBy5YearsValue match the Swedish population dataset.",
+      "recommendationRationale": "Public DNS, valid wildcard TLS certificate for scb.se, and live WMS capabilities XML returning 200. Approve the exact origin.",
+      "risks": [
+        "OGC service host (non-tabular geospatial); classify before reading.",
+        "No homepage title or robots.txt; terms are not published on this subdomain."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 193.180.124.123, 2a01:9080:300:48::60"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.scb.se; issuer YR2; expires Mar 16 14:13:25 2027 GMT; SAN matches host",
+          "url": "https://geodata.scb.se"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geodata.scb.se/",
+          "result": "HTTP 200; content-type n/a; title null"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geodata.scb.se/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://geodata.scb.se/geoserver/inspire/PD.StatisticalDistribution.AgeBy5YearsValue/ows?service=wms&version=1.3.0&request=GetCapabilities",
+          "result": "HTTP 200; content-type text/xml"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Statistics Sweden (scb.se) geo-data host; sample title PD.Befolkningsfördelning.5årsklasser and WMS layer PD.StatisticalDistribution.AgeBy5YearsValue match the Swedish population dataset."
+        }
+      ]
+    },
+    {
+      "origin": "https://goo.gl",
+      "host": "goo.gl",
+      "recommendation": "reject",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Redazione OD"
+      ],
+      "sampleTitles": [
+        "POPOLAZIONE SCOLASTICA a.s. 2014/2015"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "172.253.63.100",
+            "172.253.63.138",
+            "172.253.63.113",
+            "172.253.63.139",
+            "172.253.63.101",
+            "172.253.63.102",
+            "2607:f8b0:4004:c08::64",
+            "2607:f8b0:4004:c08::71",
+            "2607:f8b0:4004:c08::66",
+            "2607:f8b0:4004:c08::65"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.google.com",
+          "subjectO": null,
+          "issuerCN": "WR2",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 22 08:34:08 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "172.253.63.113",
+          "sanMatchesHost": true,
+          "matchedSan": "goo.gl"
+        },
+        "pageTitle": "Invalid Dynamic Link",
+        "evidence": "TLS SAN *.google.com (Google Trust Services); root returns 400 \"Invalid Dynamic Link\"; goo.gl/M8koO5 returns 302 to docs.google.com/spreadsheets/d/1f7RZMlPH9T_AhgxQSjztATOxOPjfzQOaMt9Y7IJXAhk/export?format=csv&gid=1306552301&single=true then 307 to doc-0c-bg-sheets.googleusercontent.com (200 text/csv)."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://goo.gl/",
+          "status": 400,
+          "error": null,
+          "finalUrl": "https://goo.gl/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "Invalid Dynamic Link"
+        },
+        "robots": {
+          "url": "https://goo.gl/robots.txt",
+          "status": 400,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://goo.gl/M8koO5",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv; charset=utf-8",
+          "contentLength": null
+        }
+      },
+      "termsUrl": "https://policies.google.com/terms",
+      "privacyUrl": "https://policies.google.com/privacy",
+      "correspondence": "No publisher-domain correspondence: URL shortener controlled by Google; the link redirects to an arbitrary Google Sheet. Inventory publisher \"Redazione OD\" is catalogue metadata only.",
+      "recommendationRationale": "URL shortener: mutable redirect to third-party Google Sheets/googleusercontent, no publisher identity, and allowlisting it would grant access to arbitrary short-link targets. Reject; resolve and review the final publisher URL instead.",
+      "risks": [
+        "URL shortener with mutable redirect target (currently a Google Sheet export).",
+        "Redirect chain leaves the origin (docs.google.com, then doc-*-sheets.googleusercontent.com)."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 10 public address(es): 172.253.63.100, 172.253.63.138, 172.253.63.113, 172.253.63.139, 172.253.63.101, 172.253.63.102, 2607:f8b0:4004:c08::64, 2607:f8b0:4004:c08::71, 2607:f8b0:4004:c08::66, 2607:f8b0:4004:c08::65"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.google.com; issuer WR2; expires Feb 22 08:34:08 2027 GMT; SAN matches host",
+          "url": "https://goo.gl"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://goo.gl/",
+          "result": "HTTP 400; content-type text/html; charset=utf-8; title \"Invalid Dynamic Link\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://goo.gl/robots.txt",
+          "result": "HTTP 400"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://goo.gl/M8koO5",
+          "result": "HTTP 200; content-type text/csv; charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "No publisher-domain correspondence: URL shortener controlled by Google; the link redirects to an arbitrary Google Sheet. Inventory publisher \"Redazione OD\" is catalogue metadata only."
+        },
+        {
+          "type": "redirect-chain",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://goo.gl/M8koO5",
+          "result": "302 -> https://docs.google.com/spreadsheets/d/1f7RZMlPH9T_AhgxQSjztATOxOPjfzQOaMt9Y7IJXAhk/export?format=csv&gid=1306552301&single=true | 307 -> https://doc-0c-bg-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/qsk82lkbjpnphdvg8i3cqpf8o8/1798569690000/112847924588707257615/*/1f7RZMlPH9T_AhgxQSjztATOxOPjfzQOaMt9Y7IJXAhk?format=csv&gid=1306552301&single=true | 200"
+        }
+      ]
+    },
+    {
+      "origin": "https://nastat.navarra.es",
+      "host": "nastat.navarra.es",
+      "recommendation": "needs-review",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comunidad Foral de Navarra"
+      ],
+      "sampleTitles": [
+        "Biztanle erroldatuak"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "176.12.84.29"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": false,
+          "error": "tls timeout",
+          "subjectCN": null,
+          "subjectO": null,
+          "issuerCN": null,
+          "issuerO": null,
+          "validTo": null,
+          "protocol": null,
+          "remoteAddress": null,
+          "sanMatchesHost": false,
+          "matchedSan": null
+        },
+        "pageTitle": null,
+        "evidence": "DNS resolves to public address 176.12.84.29, but TCP/TLS connection to port 443 timed out after 25 seconds (OpenSSL produced no certificate; curl exit 28). No TLS certificate or HTTP response could be verified."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://nastat.navarra.es/",
+          "status": null,
+          "error": "timeout",
+          "finalUrl": null,
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://nastat.navarra.es/robots.txt",
+          "status": null,
+          "error": "timeout"
+        },
+        "sampleAsset": {
+          "url": "https://nastat.navarra.es/es/tablas_mixtas/-/tag/padrones",
+          "status": null,
+          "error": "timeout",
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Hostname and publisher \"Comunidad Foral de Navarra\" indicate the Navarra statistics portal and title \"Biztanle erroldatuak\" (registered population), but no service response was obtained.",
+      "recommendationRationale": "Public DNS resolves, but the HTTPS endpoint is unreachable from the review environment (connect timeout), so valid TLS, host identity and content cannot be verified. needs-review; retry later or verify from another network.",
+      "risks": [
+        "TCP/TLS timeout on port 443 (>25 s); no certificate or HTTP evidence.",
+        "Page is an HTML landing table tag, not a direct data endpoint."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 176.12.84.29"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "TLS validation failed: tls timeout",
+          "url": "https://nastat.navarra.es"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://nastat.navarra.es/",
+          "result": "error: timeout"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://nastat.navarra.es/robots.txt",
+          "result": "error: timeout"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://nastat.navarra.es/es/tablas_mixtas/-/tag/padrones",
+          "result": "error: timeout"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Hostname and publisher \"Comunidad Foral de Navarra\" indicate the Navarra statistics portal and title \"Biztanle erroldatuak\" (registered population), but no service response was obtained."
+        }
+      ]
+    },
+    {
+      "origin": "https://openalex.org",
+      "host": "openalex.org",
+      "recommendation": "propose-approve",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "OpenAlex (OurResearch)"
+      ],
+      "sampleTitles": [
+        "Scholarly works (OpenAlex)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "104.20.26.229",
+            "172.66.159.136",
+            "2606:4700:10::ac42:9f88",
+            "2606:4700:10::6814:1ae5"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "openalex.org",
+          "subjectO": null,
+          "issuerCN": "WE1",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 17 23:30:49 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "104.20.26.229",
+          "sanMatchesHost": true,
+          "matchedSan": "openalex.org"
+        },
+        "pageTitle": "OpenAlex: The open catalog to the global research system",
+        "evidence": "TLS CN=openalex.org (Google Trust Services, Cloudflare); homepage 200 title \"OpenAlex: The open catalog to the global research system\"; robots.txt states \"OpenAlex data is free and CC0\"."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://openalex.org/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://openalex.org/",
+          "contentType": "text/html;charset=utf-8",
+          "title": "OpenAlex: The open catalog to the global research system"
+        },
+        "robots": {
+          "url": "https://openalex.org/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://openalex.org/",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html;charset=utf-8",
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Official OpenAlex portal; registry publisher \"OpenAlex (OurResearch)\" and title \"Scholarly works (OpenAlex)\" match the domain and homepage.",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live homepage naming OpenAlex, and a robots.txt explicitly stating the data is free and CC0. Approve the exact origin.",
+      "risks": [
+        "Asset URL is the HTML homepage; classify as non-tabular landing page. Bulk/API access belongs to api.openalex.org (not this origin).",
+        "Cloudflare-hosted; respect Cloudflare rate limits."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 4 public address(es): 104.20.26.229, 172.66.159.136, 2606:4700:10::ac42:9f88, 2606:4700:10::6814:1ae5"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=openalex.org; issuer WE1; expires Feb 17 23:30:49 2027 GMT; SAN matches host",
+          "url": "https://openalex.org"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://openalex.org/",
+          "result": "HTTP 200; content-type text/html;charset=utf-8; title \"OpenAlex: The open catalog to the global research system\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://openalex.org/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://openalex.org/",
+          "result": "HTTP 200; content-type text/html;charset=utf-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Official OpenAlex portal; registry publisher \"OpenAlex (OurResearch)\" and title \"Scholarly works (OpenAlex)\" match the domain and homepage."
+        }
+      ]
+    },
+    {
+      "origin": "https://srvcarto.regione.liguria.it",
+      "host": "srvcarto.regione.liguria.it",
+      "recommendation": "propose-approve",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [],
+      "sampleTitles": [
+        "Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "81.23.86.28"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.regione.liguria.it",
+          "subjectO": "Regione Liguria",
+          "issuerCN": "Actalis Organization Validated TLS Server RSA CA 2025",
+          "issuerO": "Actalis S.p.A.",
+          "validTo": "Apr 16 10:42:30 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "81.23.86.28",
+          "sanMatchesHost": true,
+          "matchedSan": "*.regione.liguria.it"
+        },
+        "pageTitle": "Home - geoportal Regione Liguria",
+        "evidence": "TLS subject O=Regione Liguria, CN=*.regione.liguria.it (Actalis); homepage 200 redirects to geoportal.regione.liguria.it titled \"Home - geoportal Regione Liguria\"; note legali link discovered on geoportal."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://srvcarto.regione.liguria.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://geoportal.regione.liguria.it/",
+          "contentType": "text/html; charset=utf-8",
+          "title": "Home - geoportal Regione Liguria"
+        },
+        "robots": {
+          "url": "https://srvcarto.regione.liguria.it/robots.txt",
+          "status": 404,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://srvcarto.regione.liguria.it/geoservices/apps/viewer/pages/apps/download/index.html?id=360",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html",
+          "contentLength": "951"
+        }
+      },
+      "termsUrl": "https://www.regione.liguria.it/note-legali.html",
+      "privacyUrl": null,
+      "correspondence": "Regional domain/certificate and Liguria geoportal identify Regione Liguria; dataset title \"Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006\" matches regional forestry GIS catalogue.",
+      "recommendationRationale": "Public DNS, valid regional TLS certificate, live redirect to the regional geoportal, and discoverable legal notes. Approve the exact origin with the off-origin redirect caveat.",
+      "risks": [
+        "Homepage and asset redirect off-origin to geoportal.regione.liguria.it; exact-origin fetch needs that target reviewed separately.",
+        "Asset URL is a download viewer HTML page, not a direct tabular resource."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 81.23.86.28"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.regione.liguria.it, O=Regione Liguria; issuer Actalis Organization Validated TLS Server RSA CA 2025; expires Apr 16 10:42:30 2027 GMT; SAN matches host",
+          "url": "https://srvcarto.regione.liguria.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://srvcarto.regione.liguria.it/",
+          "result": "HTTP 200 -> https://geoportal.regione.liguria.it/; content-type text/html; charset=utf-8; title \"Home - geoportal Regione Liguria\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://srvcarto.regione.liguria.it/robots.txt",
+          "result": "HTTP 404"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://srvcarto.regione.liguria.it/geoservices/apps/viewer/pages/apps/download/index.html?id=360",
+          "result": "HTTP 200; content-type text/html"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Regional domain/certificate and Liguria geoportal identify Regione Liguria; dataset title \"Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006\" matches regional forestry GIS catalogue."
+        }
+      ]
+    },
+    {
+      "origin": "https://stat.nbb.be",
+      "host": "stat.nbb.be",
+      "recommendation": "needs-review",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Nationale Bank van België"
+      ],
+      "sampleTitles": [
+        "Durchschnittliche Bevölkerung"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "193.53.56.118"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.nbb.be",
+          "subjectO": "Banque Nationale de Belgique SA",
+          "issuerCN": "GlobalSign RSA OV SSL CA 2018",
+          "issuerO": "GlobalSign nv-sa",
+          "validTo": "Feb  6 07:19:02 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "193.53.56.118",
+          "sanMatchesHost": true,
+          "matchedSan": "*.nbb.be"
+        },
+        "pageTitle": null,
+        "evidence": "TLS handshake succeeds with CN=*.nbb.be, subject O=Banque Nationale de Belgique SA (GlobalSign); DNS resolves to public 193.53.56.118. Every HTTP request (homepage GET, robots, sample SDMX asset HEAD/GET, curl and Node) is reset by peer (ECONNRESET / curl exit 56) after TLS completes."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://stat.nbb.be/",
+          "status": null,
+          "error": "ECONNRESET",
+          "finalUrl": null,
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://stat.nbb.be/robots.txt",
+          "status": null,
+          "error": "ECONNRESET"
+        },
+        "sampleAsset": {
+          "url": "https://stat.nbb.be/restsdmx/sdmx.ashx/GetData/REGPOP/POPULA.000+100+200+210+211+212+213+220+221+222+223+230+231+232+233+234+235+236+240+241+242+250+251+252+253+254+255+256+257+258+300+310+320+321+322+323+324+325+326+327+328+329+330+331+332+333+335+337+334+340+341+342+343+344+345+350+351+352+353+400.A/all?startTime=2019&endTime=2023",
+          "status": null,
+          "error": "ECONNRESET",
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Certificate names the National Bank of Belgium and hostname stat.nbb.be; SDMX REGPOP path matches publisher \"Nationale Bank van België\" and title \"Durchschnittliche Bevölkerung\", but no HTTP content was received.",
+      "recommendationRationale": "TLS proves the National Bank of Belgium certificate, but the server resets all HTTP connections so reachability and content cannot be verified. needs-review; confirm whether the bank restricts automated/foreign clients before allowlisting.",
+      "risks": [
+        "HTTP connection reset after TLS handshake for all requests (homepage, robots, asset).",
+        "No content or terms could be retrieved from the origin."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 193.53.56.118"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.nbb.be, O=Banque Nationale de Belgique SA; issuer GlobalSign RSA OV SSL CA 2018; expires Feb  6 07:19:02 2027 GMT; SAN matches host",
+          "url": "https://stat.nbb.be"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://stat.nbb.be/",
+          "result": "error: ECONNRESET"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://stat.nbb.be/robots.txt",
+          "result": "error: ECONNRESET"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://stat.nbb.be/restsdmx/sdmx.ashx/GetData/REGPOP/POPULA.000+100+200+210+211+212+213+220+221+222+223+230+231+232+233+234+235+236+240+241+242+250+251+252+253+254+255+256+257+258+300+310+320+321+322+323+324+325+326+327+328+329+330+331+332+333+335+337+334+340+341+342+343+344+345+350+351+352+353+400.A/all?startTime=2019&endTime=2023",
+          "result": "error: ECONNRESET"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Certificate names the National Bank of Belgium and hostname stat.nbb.be; SDMX REGPOP path matches publisher \"Nationale Bank van België\" and title \"Durchschnittliche Bevölkerung\", but no HTTP content was received."
+        }
+      ]
+    },
+    {
+      "origin": "https://www.comune.sassari.it",
+      "host": "www.comune.sassari.it",
+      "recommendation": "needs-review",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di Sassari"
+      ],
+      "sampleTitles": [
+        "Popolazione Residente 2018 per sezione di censimento"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "62.233.58.19"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": false,
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+          "subjectCN": null,
+          "subjectO": null,
+          "issuerCN": null,
+          "issuerO": null,
+          "validTo": null,
+          "protocol": null,
+          "remoteAddress": null,
+          "sanMatchesHost": false,
+          "matchedSan": null
+        },
+        "pageTitle": null,
+        "evidence": "TLS leaf CN=*.comune.sassari.it issued by \"RapidSSL G5 TLS RSA4096 SHA384 2022 CA1\", but the server sends intermediate \"RapidSSL TLS RSA CA G1\" (mismatch). OpenSSL verify error 20/21 (unable to get local issuer certificate / unable to verify the first certificate); curl and Node reject the chain. DNS public 62.233.58.19."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.comune.sassari.it/",
+          "status": null,
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+          "finalUrl": null,
+          "contentType": null,
+          "title": null
+        },
+        "robots": {
+          "url": "https://www.comune.sassari.it/robots.txt",
+          "status": null,
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        },
+        "sampleAsset": {
+          "url": "https://www.comune.sassari.it/.galleries/doc-testi%5Famm%5Ftrasp/popolazione.csv",
+          "status": null,
+          "error": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+          "contentType": null,
+          "contentLength": null
+        }
+      },
+      "termsUrl": null,
+      "privacyUrl": null,
+      "correspondence": "Leaf certificate and hostname identify the Comune di Sassari and sample title \"Popolazione Residente 2018 per sezione di censimento\" matches publisher Comune di Sassari, but HTTP content could not be fetched under strict TLS validation.",
+      "recommendationRationale": "Fails the valid-TLS requirement for strict clients: the server presents an incomplete/mismatched intermediate chain. Do not bypass certificate verification; needs-review until the comune fixes its TLS chain.",
+      "risks": [
+        "Incomplete/mismatched intermediate certificate chain; strict TLS verification fails (verify code 21).",
+        "Asset is unreachable until the chain is corrected; do not disable TLS verification."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 1 public address(es): 62.233.58.19"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "TLS validation failed: UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+          "url": "https://www.comune.sassari.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.comune.sassari.it/",
+          "result": "error: UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.comune.sassari.it/robots.txt",
+          "result": "error: UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.comune.sassari.it/.galleries/doc-testi%5Famm%5Ftrasp/popolazione.csv",
+          "result": "error: UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Leaf certificate and hostname identify the Comune di Sassari and sample title \"Popolazione Residente 2018 per sezione di censimento\" matches publisher Comune di Sassari, but HTTP content could not be fetched under strict TLS validation."
+        }
+      ]
+    },
+    {
+      "origin": "https://www.dati.gov.it",
+      "host": "www.dati.gov.it",
+      "recommendation": "propose-approve",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "licenceIds": [
+        "CC-BY-4.0"
+      ],
+      "publishers": [
+        "Comune di San Nicola La Strada"
+      ],
+      "sampleTitles": [
+        "StatisticaCittadiniPerStatoAnagrafico"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "16.22.68.121",
+            "35.152.237.92"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "dati.gov.it",
+          "subjectO": null,
+          "issuerCN": "Amazon RSA 2048 M01",
+          "issuerO": "Amazon",
+          "validTo": "Mar 12 23:59:59 2027 GMT",
+          "protocol": "TLSv1.2",
+          "remoteAddress": "16.22.68.121",
+          "sanMatchesHost": true,
+          "matchedSan": "www.dati.gov.it"
+        },
+        "pageTitle": "Home Page | dati.gov.it",
+        "evidence": "TLS CN=dati.gov.it, SAN www.dati.gov.it (Amazon); homepage 200 title \"Home Page | dati.gov.it\"; sample CSV returns 200 text/csv; robots.txt returns 403."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.dati.gov.it/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://www.dati.gov.it/",
+          "contentType": "text/html; charset=UTF-8",
+          "title": "Home Page | dati.gov.it"
+        },
+        "robots": {
+          "url": "https://www.dati.gov.it/robots.txt",
+          "status": 403,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://www.dati.gov.it/sites/default/files/c-i056_statisticacittadiniperstatoanagrafico.csv",
+          "status": 200,
+          "error": null,
+          "contentType": "text/csv",
+          "contentLength": null
+        }
+      },
+      "termsUrl": "https://www.dati.gov.it/note-legali",
+      "privacyUrl": null,
+      "correspondence": "National Italian open-data portal domain and page title; sample asset is a municipality-published CSV (Comune di San Nicola La Strada, \"StatisticaCittadiniPerStatoAnagrafico\") distributed through the national portal.",
+      "recommendationRationale": "Public DNS, valid TLS certificate, live portal homepage, sample CSV 200, and discoverable note-legali page. Approve the exact origin.",
+      "risks": [
+        "robots.txt returns 403 Forbidden (WAF), so robots directives could not be read.",
+        "Publisher is a municipality using the national portal as distribution host; confirm portal terms and attribution."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 16.22.68.121, 35.152.237.92"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=dati.gov.it; issuer Amazon RSA 2048 M01; expires Mar 12 23:59:59 2027 GMT; SAN matches host",
+          "url": "https://www.dati.gov.it"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.gov.it/",
+          "result": "HTTP 200; content-type text/html; charset=UTF-8; title \"Home Page | dati.gov.it\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.gov.it/robots.txt",
+          "result": "HTTP 403"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.dati.gov.it/sites/default/files/c-i056_statisticacittadiniperstatoanagrafico.csv",
+          "result": "HTTP 200; content-type text/csv"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "National Italian open-data portal domain and page title; sample asset is a municipality-published CSV (Comune di San Nicola La Strada, \"StatisticaCittadiniPerStatoAnagrafico\") distributed through the national portal."
+        }
+      ]
+    },
+    {
+      "origin": "https://www.wikidata.org",
+      "host": "www.wikidata.org",
+      "recommendation": "propose-approve",
+      "assetCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "licenceIds": [
+        "CC0-1.0"
+      ],
+      "publishers": [
+        "Wikidata (Wikimedia Foundation)"
+      ],
+      "sampleTitles": [
+        "Wikidata statements (RDF triples)"
+      ],
+      "hostIdentity": {
+        "dns": {
+          "addresses": [
+            "208.80.154.224",
+            "2620:0:861:ed1a::1"
+          ],
+          "allPublic": true
+        },
+        "tls": {
+          "valid": true,
+          "error": null,
+          "subjectCN": "*.wikipedia.org",
+          "subjectO": null,
+          "issuerCN": "YE1",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar  3 18:11:15 2027 GMT",
+          "protocol": "TLSv1.3",
+          "remoteAddress": "208.80.154.224",
+          "sanMatchesHost": true,
+          "matchedSan": "*.wikidata.org"
+        },
+        "pageTitle": "Wikidata",
+        "evidence": "TLS SAN covers www.wikidata.org (certificate CN=*.wikipedia.org, Let's Encrypt); DNS public; homepage 301 redirects to /wiki/Wikidata:Main_Page, 200 title \"Wikidata\"; robots 200."
+      },
+      "http": {
+        "homepage": {
+          "url": "https://www.wikidata.org/",
+          "status": 200,
+          "error": null,
+          "finalUrl": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+          "contentType": "text/html; charset=UTF-8",
+          "title": "Wikidata"
+        },
+        "robots": {
+          "url": "https://www.wikidata.org/robots.txt",
+          "status": 200,
+          "error": null
+        },
+        "sampleAsset": {
+          "url": "https://www.wikidata.org/",
+          "status": 200,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentLength": "212897"
+        }
+      },
+      "termsUrl": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use",
+      "privacyUrl": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+      "correspondence": "Official Wikidata site (Wikimedia Foundation); registry publisher \"Wikidata (Wikimedia Foundation)\" and title \"Wikidata statements (RDF triples)\" match.",
+      "recommendationRationale": "Public DNS, valid TLS certificate with wikidata.org SAN, live homepage naming Wikidata, robots.txt allowing general crawlers, and discoverable Wikimedia terms/privacy. Approve the exact origin.",
+      "risks": [
+        "Asset URL is the HTML homepage; classify non-tabular landing page. Query access belongs to query.wikidata.org, not this origin.",
+        "Shared Wikimedia infrastructure host; respect rate limits."
+      ],
+      "reviewer": "automated-review:hermes-origin-review-2026-12-29",
+      "reviewKind": "automated-verification-proposal",
+      "requiresHumanApproval": true,
+      "reviewedAt": "2026-12-29T18:53:00Z",
+      "evidence": [
+        {
+          "type": "dns",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "resolves to 2 public address(es): 208.80.154.224, 2620:0:861:ed1a::1"
+        },
+        {
+          "type": "tls",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "valid certificate: subject CN=*.wikipedia.org; issuer YE1; expires Mar  3 18:11:15 2027 GMT; SAN matches host",
+          "url": "https://www.wikidata.org"
+        },
+        {
+          "type": "http-homepage",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.wikidata.org/",
+          "result": "HTTP 200 -> https://www.wikidata.org/wiki/Wikidata:Main_Page; content-type text/html; charset=UTF-8; title \"Wikidata\""
+        },
+        {
+          "type": "http-robots",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.wikidata.org/robots.txt",
+          "result": "HTTP 200"
+        },
+        {
+          "type": "http-sample-asset",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "url": "https://www.wikidata.org/",
+          "result": "HTTP 200; content-type text/html; charset=UTF-8"
+        },
+        {
+          "type": "identity-correspondence",
+          "checkedAt": "2026-12-29T18:53:00Z",
+          "result": "Official Wikidata site (Wikimedia Foundation); registry publisher \"Wikidata (Wikimedia Foundation)\" and title \"Wikidata statements (RDF triples)\" match."
+        }
+      ]
+    }
+  ]
+}

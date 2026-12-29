@@ -1,0 +1,1085 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+  "@type": "skos:ConceptScheme",
+  "dct:hasVersion": "1.0.0",
+  "dct:title": "Open Data Question Concepts",
+  "skos:Concept": [
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "baby sex"
+        },
+        {
+          "@language": "en",
+          "@value": "gender"
+        },
+        {
+          "@language": "en",
+          "@value": "sex of baby"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-girls",
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-boys"
+      ],
+      "skos:notation": "dimension:sex",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Geschlecht"
+        },
+        {
+          "@language": "en",
+          "@value": "sex"
+        },
+        {
+          "@language": "fr",
+          "@value": "sexe"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-boys",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "männlich"
+        },
+        {
+          "@language": "en",
+          "@value": "boy"
+        },
+        {
+          "@language": "en",
+          "@value": "male"
+        },
+        {
+          "@language": "en",
+          "@value": "male babies"
+        },
+        {
+          "@language": "en",
+          "@value": "males"
+        },
+        {
+          "@language": "fr",
+          "@value": "masculin"
+        }
+      ],
+      "skos:broader": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex"
+      ],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "dimension:sex-boys",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Jungen"
+        },
+        {
+          "@language": "en",
+          "@value": "boys"
+        },
+        {
+          "@language": "fr",
+          "@value": "garçons"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-girls"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-girls",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "weiblich"
+        },
+        {
+          "@language": "en",
+          "@value": "female"
+        },
+        {
+          "@language": "en",
+          "@value": "female babies"
+        },
+        {
+          "@language": "en",
+          "@value": "females"
+        },
+        {
+          "@language": "en",
+          "@value": "girl"
+        },
+        {
+          "@language": "fr",
+          "@value": "féminin"
+        }
+      ],
+      "skos:broader": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex"
+      ],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "dimension:sex-girls",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Mädchen"
+        },
+        {
+          "@language": "en",
+          "@value": "girls"
+        },
+        {
+          "@language": "fr",
+          "@value": "filles"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex-boys"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:ca",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Canadian"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:ca-ns"
+      ],
+      "skos:notation": "geography:ca",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Kanada"
+        },
+        {
+          "@language": "en",
+          "@value": "Canada"
+        },
+        {
+          "@language": "fr",
+          "@value": "Canada"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:ca-ns",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "CA-NS"
+        },
+        {
+          "@language": "en",
+          "@value": "NS"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nouvelle Ecosse"
+        }
+      ],
+      "skos:broader": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:ca"
+      ],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "geography:ca-ns",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Neuschottland"
+        },
+        {
+          "@language": "en",
+          "@value": "Nova Scotia"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nouvelle-Écosse"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:de",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "Deutschlands"
+        },
+        {
+          "@language": "en",
+          "@value": "DE"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "geography:de",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Deutschland"
+        },
+        {
+          "@language": "en",
+          "@value": "Germany"
+        },
+        {
+          "@language": "fr",
+          "@value": "Allemagne"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:fr",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "FR"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "geography:fr",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Frankreich"
+        },
+        {
+          "@language": "en",
+          "@value": "France"
+        },
+        {
+          "@language": "fr",
+          "@value": "France"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:us",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "U.S."
+        },
+        {
+          "@language": "en",
+          "@value": "United States of America"
+        },
+        {
+          "@language": "en",
+          "@value": "US"
+        },
+        {
+          "@language": "en",
+          "@value": "USA"
+        },
+        {
+          "@language": "en",
+          "@value": "whole United States"
+        },
+        {
+          "@language": "en",
+          "@value": "whole US"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:us-ca"
+      ],
+      "skos:notation": "geography:us",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Vereinigte Staaten"
+        },
+        {
+          "@language": "en",
+          "@value": "United States"
+        },
+        {
+          "@language": "fr",
+          "@value": "États-Unis"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:us-ca",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Calif."
+        },
+        {
+          "@language": "en",
+          "@value": "US-CA"
+        }
+      ],
+      "skos:broader": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:us"
+      ],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "geography:us-ca",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Kalifornien"
+        },
+        {
+          "@language": "en",
+          "@value": "California"
+        },
+        {
+          "@language": "fr",
+          "@value": "Californie"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:name-count",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "baby names"
+        },
+        {
+          "@language": "en",
+          "@value": "boys names"
+        },
+        {
+          "@language": "en",
+          "@value": "count of occurrences by given name"
+        },
+        {
+          "@language": "en",
+          "@value": "first name"
+        },
+        {
+          "@language": "en",
+          "@value": "first names"
+        },
+        {
+          "@language": "en",
+          "@value": "first_name"
+        },
+        {
+          "@language": "en",
+          "@value": "girls names"
+        },
+        {
+          "@language": "en",
+          "@value": "given name"
+        },
+        {
+          "@language": "en",
+          "@value": "given name count"
+        },
+        {
+          "@language": "en",
+          "@value": "given names"
+        },
+        {
+          "@language": "en",
+          "@value": "most popular baby names"
+        },
+        {
+          "@language": "en",
+          "@value": "NS Top Twenty Baby Names - 1920-Current"
+        },
+        {
+          "@language": "en",
+          "@value": "popular names"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "measure:name-count",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "name count"
+        },
+        {
+          "@language": "fr",
+          "@value": "nombre de prénoms"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:population",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "Einwohner"
+        },
+        {
+          "@language": "de",
+          "@value": "Einwohnerzahl"
+        },
+        {
+          "@language": "en",
+          "@value": "inhabitants"
+        },
+        {
+          "@language": "en",
+          "@value": "population estimate"
+        },
+        {
+          "@language": "en",
+          "@value": "population estimates"
+        },
+        {
+          "@language": "en",
+          "@value": "Population on 1 January"
+        },
+        {
+          "@language": "en",
+          "@value": "population total"
+        },
+        {
+          "@language": "en",
+          "@value": "Population, total"
+        },
+        {
+          "@language": "fr",
+          "@value": "habitants"
+        },
+        {
+          "@language": "fr",
+          "@value": "population totale"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "measure:population",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Bevölkerung"
+        },
+        {
+          "@language": "en",
+          "@value": "population"
+        },
+        {
+          "@language": "fr",
+          "@value": "population"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:quasi-jobless-households",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "quasi jobless households"
+        },
+        {
+          "@language": "en",
+          "@value": "quasi-jobless household rate"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "measure:quasi-jobless-households",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "quasi-jobless households"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-rate"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-count",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "number unemployed"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployed count"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployed persons"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment level"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "measure:unemployment-count",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "unemployment count"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-rate"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-rate",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "Arbeitslosigkeit"
+        },
+        {
+          "@language": "en",
+          "@value": "jobless rate"
+        },
+        {
+          "@language": "en",
+          "@value": "rate of unemployment"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment rate (%)"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment rate percent"
+        },
+        {
+          "@language": "fr",
+          "@value": "chômage"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "measure:unemployment-rate",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Arbeitslosenquote"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment rate"
+        },
+        {
+          "@language": "fr",
+          "@value": "taux de chômage"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:quasi-jobless-households",
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-count"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:annual",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "annual average"
+        },
+        {
+          "@language": "en",
+          "@value": "annual estimate"
+        },
+        {
+          "@language": "en",
+          "@value": "annually"
+        },
+        {
+          "@language": "en",
+          "@value": "per year"
+        },
+        {
+          "@language": "en",
+          "@value": "yearly"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "period:annual",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "jährlich"
+        },
+        {
+          "@language": "en",
+          "@value": "annual"
+        },
+        {
+          "@language": "fr",
+          "@value": "annuel"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:january-1"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:fiscal-year",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "financial year"
+        },
+        {
+          "@language": "en",
+          "@value": "fiscal-year"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "period:fiscal-year",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "fiscal year"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:year"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:january-1",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "1 Januar"
+        },
+        {
+          "@language": "en",
+          "@value": "1st January"
+        },
+        {
+          "@language": "en",
+          "@value": "Jan 1"
+        },
+        {
+          "@language": "en",
+          "@value": "Jan. 1"
+        },
+        {
+          "@language": "en",
+          "@value": "January 1"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "period:january-1",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "1. Januar"
+        },
+        {
+          "@language": "en",
+          "@value": "1 January"
+        },
+        {
+          "@language": "fr",
+          "@value": "1er janvier"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:annual"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:year",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "calendar year"
+        },
+        {
+          "@language": "en",
+          "@value": "years"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "period:year",
+      "skos:prefLabel": [
+        {
+          "@language": "de",
+          "@value": "Jahr"
+        },
+        {
+          "@language": "en",
+          "@value": "year"
+        },
+        {
+          "@language": "fr",
+          "@value": "année"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:fiscal-year"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:registered-voters",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "electorate"
+        },
+        {
+          "@language": "en",
+          "@value": "registered voter population"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "population:registered-voters",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "registered voters"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:residents"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:residents",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "de jure population"
+        },
+        {
+          "@language": "en",
+          "@value": "resident population"
+        },
+        {
+          "@language": "en",
+          "@value": "usual residents"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "population:residents",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "residents"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:registered-voters",
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:total-population"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:total-population",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "all residents"
+        },
+        {
+          "@language": "en",
+          "@value": "entire population"
+        },
+        {
+          "@language": "en",
+          "@value": "whole population"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "population:total-population",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "total population"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:residents"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:name-rank",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "baby names by year"
+        },
+        {
+          "@language": "en",
+          "@value": "most popular baby names by year"
+        },
+        {
+          "@language": "en",
+          "@value": "one row per name, sex and year"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "rowMeaning:name-rank",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "name count by year"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:population-by-country-year",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "one row per country and year"
+        },
+        {
+          "@language": "en",
+          "@value": "population on 1 January by country"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "rowMeaning:population-by-country-year",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "population by country and year"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:unemployment-rate-row",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "one row per period"
+        },
+        {
+          "@language": "en",
+          "@value": "unemployment rate by period"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "rowMeaning:unemployment-rate-row",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "unemployment rate observation"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:count",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "number of occurrences"
+        },
+        {
+          "@language": "en",
+          "@value": "occurrences"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "unit:count",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "count"
+        },
+        {
+          "@language": "fr",
+          "@value": "nombre"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:persons"
+      ]
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:percent",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "de",
+          "@value": "Prozent"
+        },
+        {
+          "@language": "en",
+          "@value": "%"
+        },
+        {
+          "@language": "en",
+          "@value": "percentage"
+        },
+        {
+          "@language": "en",
+          "@value": "rate per 100"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "unit:percent",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "percent"
+        },
+        {
+          "@language": "fr",
+          "@value": "pour cent"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:persons",
+      "@type": "skos:Concept",
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "number of persons"
+        },
+        {
+          "@language": "en",
+          "@value": "person"
+        },
+        {
+          "@language": "fr",
+          "@value": "personnes"
+        }
+      ],
+      "skos:broader": [],
+      "skos:inScheme": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+      "skos:narrower": [],
+      "skos:notation": "unit:persons",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "people"
+        },
+        {
+          "@language": "en",
+          "@value": "persons"
+        }
+      ],
+      "skos:related": [
+        "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:count"
+      ]
+    }
+  ],
+  "skos:hasTopConcept": [
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#dimension:sex",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:ca",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:de",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:fr",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#geography:us",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:name-count",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:population",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:quasi-jobless-households",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-count",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#measure:unemployment-rate",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:annual",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:fiscal-year",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:january-1",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#period:year",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:registered-voters",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:residents",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#population:total-population",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:name-rank",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:population-by-country-year",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#rowMeaning:unemployment-rate-row",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:count",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:percent",
+    "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1#unit:persons"
+  ]
+}

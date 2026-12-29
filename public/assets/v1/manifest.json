@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T19:09:09.504Z",
+  "totals": {
+    "datasetRecords": 813,
+    "datasetRecordsWithAssets": 575,
+    "datasetRecordsWithoutDistributions": 238,
+    "distributions": 2120,
+    "assets": 2120,
+    "shards": 5
+  },
+  "datasetRollup": {
+    "source": "index",
+    "datasetRecords": 813,
+    "datasetRecordsWithAssets": 575,
+    "datasetRecordsWithoutDistributions": 238,
+    "distributions": 2120,
+    "dispositions": {
+      "active-connector": 76,
+      "metadata-only": 1968,
+      "unavailable": 33,
+      "unsupported": 13,
+      "verified-non-tabular": 30
+    },
+    "unmatchedLedgerDatasetRecords": 0
+  },
+  "reconciliation": {
+    "ok": true,
+    "expected": {
+      "datasetRecords": 813,
+      "distributions": 2120
+    },
+    "actual": {
+      "datasetRecords": 813,
+      "distributions": 2120,
+      "datasetRecordsWithAssets": 575,
+      "datasetRecordsWithoutDistributions": 238
+    },
+    "mismatches": []
+  },
+  "counts": {
+    "bySource": {
+      "data.europa.eu": 475,
+      "data.gov": 574,
+      "open.canada.ca": 1056,
+      "registry": 15
+    },
+    "byClassification": {
+      "archive": 266,
+      "document": 662,
+      "geospatial": 5,
+      "spreadsheet": 73,
+      "tabular-file": 337,
+      "unknown": 777
+    },
+    "byRights": {
+      "confirmed-open": 175,
+      "pending": 1945
+    },
+    "byReachability": {
+      "blocked": 198,
+      "not-probed": 72,
+      "reachable": 1535,
+      "transient-failure": 1,
+      "unavailable": 264,
+      "unreachable": 50
+    },
+    "byVerification": {
+      "skipped": 2040,
+      "unsupported": 4,
+      "verified": 76
+    },
+    "byDisposition": {
+      "active-connector": 76,
+      "metadata-only": 1968,
+      "unavailable": 33,
+      "unsupported": 13,
+      "verified-non-tabular": 30
+    }
+  },
+  "shards": [
+    {
+      "id": "0001",
+      "path": "profiles/0001.json",
+      "count": 500,
+      "firstAssetKey": "data.europa.eu:-b0626a1a-4607-401e-8e0f-1a30cdc4954a-_100033_es:e27e0815-1a51-4049-9be2-0103260063b0",
+      "lastAssetKey": "data.gov:air-quality-flags-program-u-s-2017-epa-oar-oaqps-oid:e2715f5e820c2f9a",
+      "sha256": "4c7cd66fde61e0274a49935e90055a6c0cb08a920c80936c0a062cffeed952cb"
+    },
+    {
+      "id": "0002",
+      "path": "profiles/0002.json",
+      "count": 500,
+      "firstAssetKey": "data.gov:air-quality-history:4f69ef5901adbc71",
+      "lastAssetKey": "data.gov:u-s-population-data-for-human-identification-markers:f4b5d9e2815c4442",
+      "sha256": "b6d14679260e62b6a2f18c394c43024cda3c079e40700af03c3d6547761e463c"
+    },
+    {
+      "id": "0003",
+      "path": "profiles/0003.json",
+      "count": 500,
+      "firstAssetKey": "data.gov:unemployment-insurance-beneficiaries-and-benefit-amounts-paid-beginning-2001:10ce5ea6c862e01a",
+      "lastAssetKey": "open.canada.ca:70a97f9b-6fdd-4e73-82d4-83e88601d887",
+      "sha256": "f9997ee420231716aed382642bf4093c2e3e1f7e4a954628cb0671dda2034867"
+    },
+    {
+      "id": "0004",
+      "path": "profiles/0004.json",
+      "count": 500,
+      "firstAssetKey": "open.canada.ca:70b59a3e-9a68-46c0-8239-78dc407aa6f9",
+      "lastAssetKey": "open.canada.ca:e9f610ae-4f00-448a-8239-70a2faa9272a",
+      "sha256": "8901097794788b7d7c6d6bcafda1f9cb4721de5e323231606eb567d97347bc5d"
+    },
+    {
+      "id": "0005",
+      "path": "profiles/0005.json",
+      "count": 120,
+      "firstAssetKey": "open.canada.ca:ea8b1764-c569-4180-a035-19440ae63b0d",
+      "lastAssetKey": "socrata:x8jp-xwky:7",
+      "sha256": "d83e9eac39187a4d1ab6df2dc3b19c5fb9001cda85ff6e54c3cde81672f208d9"
+    }
+  ]
+}

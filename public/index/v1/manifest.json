@@ -1,0 +1,4033 @@
+{
+  "coverage": {
+    "byType": {
+      "dimension": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 186
+      },
+      "geography": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 486
+      },
+      "measure": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 669
+      },
+      "period": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 320
+      },
+      "population": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 36
+      },
+      "rowMeaning": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 9
+      },
+      "unit": {
+        "distributionsWithEntry": 2120,
+        "recordsWithEntry": 813,
+        "sameOrRelated": 212
+      }
+    },
+    "distributions": 2120,
+    "fullSevenTypeDistributions": 2120,
+    "fullSevenTypeRecords": 813,
+    "records": 813
+  },
+  "fixture": false,
+  "generatedAt": "2026-12-29T02:18:07.136Z",
+  "indexVersion": "v1",
+  "lookup": {
+    "files": [
+      {
+        "bytes": 199491,
+        "cappedKeys": [
+          {
+            "kept": 200,
+            "key": "data",
+            "kind": "token",
+            "total": 201
+          },
+          {
+            "kept": 200,
+            "key": "the",
+            "kind": "token",
+            "total": 237
+          }
+        ],
+        "conceptKeys": 18,
+        "path": "lookup/data-gov.json",
+        "sha256": "f639c53b559af15a39911f29b0a1581a5347bda29254f4cc007c3494a55fc05b",
+        "source": "data.gov",
+        "tokenKeys": 3632
+      },
+      {
+        "bytes": 251208,
+        "cappedKeys": [
+          {
+            "kept": 200,
+            "key": "measure:population",
+            "kind": "concept",
+            "total": 233
+          },
+          {
+            "kept": 200,
+            "key": "population",
+            "kind": "token",
+            "total": 222
+          }
+        ],
+        "conceptKeys": 13,
+        "path": "lookup/data-europa-eu.json",
+        "sha256": "b8de18ab29700bf52bc2ebfb2eaeb8c4c8b84cf9a5b0808846f2c8b60da44eab",
+        "source": "data.europa.eu",
+        "tokenKeys": 3452
+      },
+      {
+        "bytes": 374974,
+        "cappedKeys": [
+          {
+            "kept": 200,
+            "key": "and",
+            "kind": "token",
+            "total": 294
+          },
+          {
+            "kept": 200,
+            "key": "data",
+            "kind": "token",
+            "total": 342
+          },
+          {
+            "kept": 200,
+            "key": "dataset",
+            "kind": "token",
+            "total": 223
+          },
+          {
+            "kept": 200,
+            "key": "of",
+            "kind": "token",
+            "total": 307
+          },
+          {
+            "kept": 200,
+            "key": "the",
+            "kind": "token",
+            "total": 209
+          },
+          {
+            "kept": 200,
+            "key": "to",
+            "kind": "token",
+            "total": 235
+          }
+        ],
+        "conceptKeys": 17,
+        "path": "lookup/open-canada-ca.json",
+        "sha256": "7e4af2ac565a9ff9d47b8b7c75a1ff7096a65dc3339bbd3d0992a21add5faa35",
+        "source": "open.canada.ca",
+        "tokenKeys": 5502
+      },
+      {
+        "bytes": 83886,
+        "cappedKeys": [],
+        "conceptKeys": 13,
+        "path": "lookup/statcan.json",
+        "sha256": "d70f588c1a33aaeb38e294dedbbe5dcb5eefcb95dda9e2f17a6f820764d4ac9a",
+        "source": "statcan",
+        "tokenKeys": 1748
+      },
+      {
+        "bytes": 11146,
+        "cappedKeys": [],
+        "conceptKeys": 12,
+        "path": "lookup/registry.json",
+        "sha256": "54efc6076eb7c9ae6739b6cde27778cf75cbce56cd64958e8885e96acaccaf3a",
+        "source": "registry",
+        "tokenKeys": 297
+      }
+    ],
+    "maxPostingsPerKey": 200,
+    "maxShardsPerQuery": 8,
+    "schemaVersion": 1
+  },
+  "ontology": {
+    "sha256": "06c73f7565c2b32e8688590597a7defa912dbd40bf99d707c975a821535bf58e",
+    "version": "1.0.0"
+  },
+  "sample": {
+    "maxPerSource": 3000,
+    "seed": "v1-2026-12-28",
+    "strata": [
+      "targeted",
+      "theme",
+      "format",
+      "publisher",
+      "recency",
+      "language",
+      "geography"
+    ],
+    "targetPerPortal": 200
+  },
+  "schemaVersion": 1,
+  "shards": [
+    {
+      "bytes": 1048287,
+      "path": "shards/data-gov-0001.json",
+      "recordCount": 118,
+      "records": 118,
+      "sha256": "d7440e0d82afea0a964c239ad3ab7e9c700ab00c43537495bf8427449e489666",
+      "shardId": "data-gov-0001",
+      "source": "data.gov"
+    },
+    {
+      "bytes": 758761,
+      "path": "shards/data-gov-0002.json",
+      "recordCount": 82,
+      "records": 82,
+      "sha256": "701be89a83dd337068e5da599270e7e8f432e15da12854ea472468de4c4c83e3",
+      "shardId": "data-gov-0002",
+      "source": "data.gov"
+    },
+    {
+      "bytes": 1041946,
+      "path": "shards/data-europa-eu-0001.json",
+      "recordCount": 132,
+      "records": 132,
+      "sha256": "3758bf9c5f0021712c99ce67abb736851016d6337e6c20705340e9f7769eb1ea",
+      "shardId": "data-europa-eu-0001",
+      "source": "data.europa.eu"
+    },
+    {
+      "bytes": 660235,
+      "path": "shards/data-europa-eu-0002.json",
+      "recordCount": 68,
+      "records": 68,
+      "sha256": "79192fb27336a27e9eb5943738ad3b5fb9743049a8932d8cd3a417d5da419f73",
+      "shardId": "data-europa-eu-0002",
+      "source": "data.europa.eu"
+    },
+    {
+      "bytes": 1004983,
+      "path": "shards/open-canada-ca-0001.json",
+      "recordCount": 64,
+      "records": 64,
+      "sha256": "82ac1b4a29df7cbf31a7e3b86b5edcf327cc93c25f8560ee00d7babf0a859f78",
+      "shardId": "open-canada-ca-0001",
+      "source": "open.canada.ca"
+    },
+    {
+      "bytes": 1047499,
+      "path": "shards/open-canada-ca-0002.json",
+      "recordCount": 69,
+      "records": 69,
+      "sha256": "a183a6a437865ecb112c4df8ce810c91502cbc0478191055e03d9c1eb1253d32",
+      "shardId": "open-canada-ca-0002",
+      "source": "open.canada.ca"
+    },
+    {
+      "bytes": 993266,
+      "path": "shards/open-canada-ca-0003.json",
+      "recordCount": 67,
+      "records": 67,
+      "sha256": "7b1a4ad58c20da740d4cb4649f5f2d8641dc92cc0b7ca77d16ca24624d9dd572",
+      "shardId": "open-canada-ca-0003",
+      "source": "open.canada.ca"
+    },
+    {
+      "bytes": 585972,
+      "path": "shards/statcan-0001.json",
+      "recordCount": 200,
+      "records": 200,
+      "sha256": "1e03e289936a38dea032934103d22a418b0bcd91f794c1ff2580c028f6d6a3d8",
+      "shardId": "statcan-0001",
+      "source": "statcan"
+    },
+    {
+      "bytes": 79943,
+      "path": "shards/registry-0001.json",
+      "recordCount": 13,
+      "records": 13,
+      "sha256": "99614b318be0d3fddb3df0bbaa58848570115f0d8109511d8979166429e13aa9",
+      "shardId": "registry-0001",
+      "source": "registry"
+    }
+  ],
+  "sources": [
+    {
+      "apiKind": "datagov-search-cursor-after",
+      "catalogTotal": null,
+      "catalogUrl": "https://catalog.data.gov/",
+      "drops": [
+        {
+          "distributionKey": "data.gov:county-level-data-sets:13745e9b0200c5ab",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:county-level-data-sets"
+        },
+        {
+          "distributionKey": "data.gov:county-level-data-sets:d20e909a0e16c84a",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:county-level-data-sets"
+        },
+        {
+          "distributionKey": "data.gov:county-level-data-sets:c23d33d9d04fa1f9",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:county-level-data-sets"
+        },
+        {
+          "distributionKey": "data.gov:county-level-data-sets:952c74b84a1e0110",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:county-level-data-sets"
+        },
+        {
+          "distributionKey": "data.gov:title-xii-advance-activities-schedule:f3311466aae22bae",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:title-xii-advance-activities-schedule"
+        },
+        {
+          "distributionKey": "data.gov:rocis-team-air-quality-datasets:1d70e10b773d47bb",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:rocis-team-air-quality-datasets"
+        },
+        {
+          "count": 9,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "data.gov:extending-the-community-multiscale-air-quality-cmaq-modeling-system-to-hemispheric-scales"
+        },
+        {
+          "count": 51,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "data.gov:u-s-population-data-for-human-identification-markers"
+        },
+        {
+          "distributionKey": "data.gov:georeferenced-population-datasets-of-mexico-geo-mex-raster-based-gis-coverage-of-mexican-p:4dea6e636b189307",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "data.gov:georeferenced-population-datasets-of-mexico-geo-mex-raster-based-gis-coverage-of-mexican-p"
+        },
+        {
+          "count": 51,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "data.gov:u-s-population-data-for-human-identification-markers-80949"
+        }
+      ],
+      "duplicates": {
+        "groups": 1,
+        "recordsMerged": 1
+      },
+      "exhaustive": false,
+      "failures": [],
+      "gaps": [
+        {
+          "code": "catalog-total-unknown",
+          "message": "Catalog total was not reported; coverage cannot be bounded by total."
+        },
+        {
+          "code": "source-drops",
+          "drops": 10,
+          "message": "10 record/field/url drop(s) recorded"
+        }
+      ],
+      "harvestedAt": "2026-12-29T02:18:07.136Z",
+      "liveSearch": {
+        "available": true,
+        "bounded": true,
+        "paging": "cursor-after"
+      },
+      "metadataLicence": {
+        "rawId": "us-gov-work",
+        "rawLabel": "US Government work / public domain catalog metadata",
+        "url": "https://www.usa.gov/government-copyright"
+      },
+      "paging": {
+        "exhausted": false,
+        "mode": "cursor-after",
+        "pages": 9,
+        "rewound": false
+      },
+      "records": 200,
+      "sampled": 200,
+      "source": "data.gov",
+      "stalenessDays": 7,
+      "status": "partial",
+      "strata": [
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 60,
+          "value": "air-quality"
+        },
+        {
+          "available": 1,
+          "facet": "targeted",
+          "sampled": 1,
+          "value": "baby-names-ca"
+        },
+        {
+          "available": 1,
+          "facet": "targeted",
+          "sampled": 1,
+          "value": "jobless"
+        },
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 75,
+          "value": "population"
+        },
+        {
+          "available": 3,
+          "facet": "targeted",
+          "sampled": 3,
+          "value": "ssa-baby-names"
+        },
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 60,
+          "value": "unemployment"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "API"
+        },
+        {
+          "available": 5,
+          "facet": "format",
+          "sampled": 3,
+          "value": "ArcGIS GeoServices REST API"
+        },
+        {
+          "available": 16,
+          "facet": "format",
+          "sampled": 12,
+          "value": "CSV"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "GeoServices REST"
+        },
+        {
+          "available": 19,
+          "facet": "format",
+          "sampled": 12,
+          "value": "HTML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "HyperText Markup Language (HTML) (.html)"
+        },
+        {
+          "available": 22,
+          "facet": "format",
+          "sampled": 17,
+          "value": "ISO"
+        },
+        {
+          "available": 5,
+          "facet": "format",
+          "sampled": 4,
+          "value": "JPEG"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "PDF"
+        },
+        {
+          "available": 8,
+          "facet": "format",
+          "sampled": 7,
+          "value": "Web Page"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 1,
+          "value": "XLSX"
+        },
+        {
+          "available": 6,
+          "facet": "format",
+          "sampled": 1,
+          "value": "XML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "ZIP"
+        },
+        {
+          "available": 89,
+          "facet": "format",
+          "sampled": 55,
+          "value": "application/json"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 1,
+          "value": "application/pdf"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "application/vnd.api+json"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 1,
+          "value": "application/vnd.ms-excel"
+        },
+        {
+          "available": 9,
+          "facet": "format",
+          "sampled": 4,
+          "value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 2,
+          "value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "application/x-gtar"
+        },
+        {
+          "available": 11,
+          "facet": "format",
+          "sampled": 7,
+          "value": "application/x-zip-compressed"
+        },
+        {
+          "available": 11,
+          "facet": "format",
+          "sampled": 8,
+          "value": "application/zip"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "json"
+        },
+        {
+          "available": 5,
+          "facet": "format",
+          "sampled": 4,
+          "value": "text/csv"
+        },
+        {
+          "available": 14,
+          "facet": "format",
+          "sampled": 10,
+          "value": "text/html"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 2,
+          "value": "text/plain"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "txt"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "zip"
+        },
+        {
+          "available": 9,
+          "facet": "language",
+          "sampled": 8,
+          "value": "en"
+        },
+        {
+          "available": 57,
+          "facet": "language",
+          "sampled": 37,
+          "value": "en-US"
+        },
+        {
+          "available": 5,
+          "facet": "language",
+          "sampled": 5,
+          "value": "eng"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Bureau of Justice Statistics"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Bureau of Labor Statistics"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Bureau of Transportation Statistics"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Bureau of the Fiscal Service"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "California Department of Fish and Wildlife"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "California Department of Public Health"
+        },
+        {
+          "available": 5,
+          "facet": "publisher",
+          "sampled": 5,
+          "value": "California Employment Development Department"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "City of Seattle ArcGIS Online"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "City of Sioux Falls GIS"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "City of Tempe"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "City of Washington, DC"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Data Driven Detroit"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Data Hub Administration"
+        },
+        {
+          "available": 5,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Department of Energy and Environment"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Department of Veterans Affairs"
+        },
+        {
+          "available": 15,
+          "facet": "publisher",
+          "sampled": 13,
+          "value": "ESDIS"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Economic Research Service, Department of Agriculture"
+        },
+        {
+          "available": 25,
+          "facet": "publisher",
+          "sampled": 14,
+          "value": "Employment and Training Administration"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Historical and Library Services Enterprise"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Labor Market Information"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Louisville/Jefferson County Information Consortium"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "MGMT"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "NASA/GSFC/SED/ESD/TISL/GESDISC"
+        },
+        {
+          "available": 5,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "NASA/LARC/SD/ASDC"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "National Center for Emerging and Zoonotic Infectious Diseases (NCEZID), Division of Foodborne, Waterborne, and Environmental Diseases (DFWED)"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "National Center for Environmental Health (NCEH), Division of Environmental Health Science and Practice (DEHSP), Environmental Public Health Tracking Branch (EPHTB)"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "National Institute of Justice"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "National Institute of Standards and Technology"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "National Park Service"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "National Spinal Cord Injury Statistical Center (NSCISC), Department of Physical Medicine and Rehabilitation, University of Alabama at Birmingham"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Northwest Fisheries Science Center"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "OKStateStat"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "ORNL_DAAC"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Office of Minority Health (OMH)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Office of Policy Development and Research, GIS Helpdesk and Open Data Division"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Oregon Department of Environmental Quality, Air Quality Division."
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "PHMSA-Data Team"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Penn State Data Commons"
+        },
+        {
+          "available": 17,
+          "facet": "publisher",
+          "sampled": 12,
+          "value": "SEDAC"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 4,
+          "value": "Social Security Administration"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Southwest Fisheries Science Center"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Tennessee Valley Authority"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Town of Chapel Hill"
+        },
+        {
+          "available": 11,
+          "facet": "publisher",
+          "sampled": 7,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of Air Quality Planning and Standards (OAQPS)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of Clean Air Programs (OCAP)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of Radiation and Indoor Air (ORIA)"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of State Air Partnerships (OSAP)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of State and Partnerships (OSAP)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "U.S. EPA Office of Air and Radiation (OAR) - Office of Transportation and Air Quality (OTAQ)"
+        },
+        {
+          "available": 41,
+          "facet": "publisher",
+          "sampled": 27,
+          "value": "U.S. EPA Office of Research and Development (ORD)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. Energy Information Administration"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. Environmental Protection Agency"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. Geological Survey"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "U.S. Geological Survey, Fort Collins Science Center (FORT)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "US Environmental Protection Agency"
+        },
+        {
+          "available": 27,
+          "facet": "publisher",
+          "sampled": 17,
+          "value": "Unemployment Insurance"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "data.austintexas.gov"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "data.cityofchicago.org"
+        },
+        {
+          "available": 12,
+          "facet": "publisher",
+          "sampled": 8,
+          "value": "data.cityofnewyork.us"
+        },
+        {
+          "available": 11,
+          "facet": "publisher",
+          "sampled": 7,
+          "value": "data.ct.gov"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "data.kingcounty.gov"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "data.lacity.org"
+        },
+        {
+          "available": 8,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "data.mo.gov"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "data.montgomerycountymd.gov"
+        },
+        {
+          "available": 7,
+          "facet": "publisher",
+          "sampled": 4,
+          "value": "data.ny.gov"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "data.ok.gov"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "data.wa.gov"
+        },
+        {
+          "available": 9,
+          "facet": "publisher",
+          "sampled": 6,
+          "value": "opendata.maryland.gov"
+        },
+        {
+          "available": 2,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2001"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2004"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2005"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2006"
+        },
+        {
+          "available": 2,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2013"
+        },
+        {
+          "available": 13,
+          "facet": "recency",
+          "sampled": 8,
+          "value": "2014"
+        },
+        {
+          "available": 7,
+          "facet": "recency",
+          "sampled": 4,
+          "value": "2015"
+        },
+        {
+          "available": 13,
+          "facet": "recency",
+          "sampled": 10,
+          "value": "2016"
+        },
+        {
+          "available": 10,
+          "facet": "recency",
+          "sampled": 8,
+          "value": "2017"
+        },
+        {
+          "available": 3,
+          "facet": "recency",
+          "sampled": 2,
+          "value": "2018"
+        },
+        {
+          "available": 10,
+          "facet": "recency",
+          "sampled": 5,
+          "value": "2019"
+        },
+        {
+          "available": 12,
+          "facet": "recency",
+          "sampled": 4,
+          "value": "2020"
+        },
+        {
+          "available": 8,
+          "facet": "recency",
+          "sampled": 6,
+          "value": "2021"
+        },
+        {
+          "available": 12,
+          "facet": "recency",
+          "sampled": 7,
+          "value": "2022"
+        },
+        {
+          "available": 12,
+          "facet": "recency",
+          "sampled": 11,
+          "value": "2023"
+        },
+        {
+          "available": 11,
+          "facet": "recency",
+          "sampled": 6,
+          "value": "2024"
+        },
+        {
+          "available": 64,
+          "facet": "recency",
+          "sampled": 42,
+          "value": "2025"
+        },
+        {
+          "available": 123,
+          "facet": "recency",
+          "sampled": 82,
+          "value": "2026"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Business"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Business & Employment"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "Business and Economy"
+        },
+        {
+          "available": 5,
+          "facet": "theme",
+          "sampled": 4,
+          "value": "City Government"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "City Infrastructure & Service Requests"
+        },
+        {
+          "available": 5,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "Demographic"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Demographics"
+        },
+        {
+          "available": 4,
+          "facet": "theme",
+          "sampled": 4,
+          "value": "Demographics & Geography"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Disability"
+        },
+        {
+          "available": 22,
+          "facet": "theme",
+          "sampled": 17,
+          "value": "Earth Science"
+        },
+        {
+          "available": 6,
+          "facet": "theme",
+          "sampled": 4,
+          "value": "Economic Development"
+        },
+        {
+          "available": 5,
+          "facet": "theme",
+          "sampled": 5,
+          "value": "Economy & Employment"
+        },
+        {
+          "available": 11,
+          "facet": "theme",
+          "sampled": 8,
+          "value": "Economy & Workforce"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Education"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Employment"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Energy & Environment"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "Environment"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Facilities & Geographic Boundaries"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "Forensics:DNA and biological evidence"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "GEO-MEX"
+        },
+        {
+          "available": 9,
+          "facet": "theme",
+          "sampled": 4,
+          "value": "GPW"
+        },
+        {
+          "available": 6,
+          "facet": "theme",
+          "sampled": 4,
+          "value": "Government"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Health"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "Health & Human Services"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Health & Wellness"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Health; Minority Health; Health Statistics; Demographics"
+        },
+        {
+          "available": 8,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "Labor"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Licensing & Compliance"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Local Government"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "MA"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "Natural Resources & Environment"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "POPDYNAMICS"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Planning"
+        },
+        {
+          "available": 3,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "Public Safety"
+        },
+        {
+          "available": 18,
+          "facet": "theme",
+          "sampled": 10,
+          "value": "Social Services"
+        },
+        {
+          "available": 5,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "State Government"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Tabular Dataset"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "USPAT"
+        },
+        {
+          "available": 4,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "Wildlife & Ecosystems"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "demographics"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "energy"
+        },
+        {
+          "available": 38,
+          "facet": "theme",
+          "sampled": 26,
+          "value": "geospatial"
+        }
+      ],
+      "target": 200
+    },
+    {
+      "apiKind": "eu-hub-search-page-limit",
+      "catalogTotal": 1892889,
+      "catalogUrl": "https://data.europa.eu/",
+      "drops": [
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:ea99c825-ed69-4375-ba80-f0e52038aa45",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:512782f6-4cce-48a3-a647-238ffb90c4ae",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:be933bd5-540a-4815-9b34-809d68c39b6f",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:49f5b537-0db1-4316-9194-52ba7c676144",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:79a519f9-25d4-47c5-93d3-1b0d6e044e74",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:9343855f-c0c6-4777-afa8-cb74d79a1c24",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121:3d98892e-ccd4-48ae-9dcf-f895f0a6394a",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-20121"
+        },
+        {
+          "distributionKey": "data.europa.eu:https-doi-org-10-17197-sumfolkdb_v01_03:dc681bf7-473c-4440-a1b2-0985a4ddffd7",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:https-doi-org-10-17197-sumfolkdb_v01_03"
+        },
+        {
+          "distributionKey": "data.europa.eu:es-gopeg-wfs-bu:d61bf3f9-5b59-480a-9f1f-465953fe525b",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:es-gopeg-wfs-bu"
+        },
+        {
+          "distributionKey": "data.europa.eu:4895~~1:592b813c-8c2a-4f15-82b3-65269709ceb6",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4895~~1"
+        },
+        {
+          "distributionKey": "data.europa.eu:4861:487bf57d-66c2-4faf-b8f2-864b5eeba29f",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4861"
+        },
+        {
+          "distributionKey": "data.europa.eu:4673:be72efbc-388b-4fd4-be86-f478d296ffb5",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4673"
+        },
+        {
+          "distributionKey": "data.europa.eu:5055~~2:d0f1a789-f0a9-4532-bd43-3f6f3dbeef24",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:5055~~2"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:8fa4bd5d-cd53-47fc-934e-7016409bf9f1",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:2053e889-ce0b-403f-9e78-b87949a5370d",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:4467d6d1-87d7-4936-86e0-f7a02d2b1350",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:916c1daf-3fa7-4e77-9137-d211fa719870",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:a1e36bfc-a587-4015-9302-f162a139ae16",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop:3d8c4f32-d4fb-4808-9aba-a2186fd3bc33",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdcarte-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:https-doi-org-10-17197-sumfolkdb_v01_02:1943e35c-e3eb-4061-a988-1a0b3c641ff4",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:https-doi-org-10-17197-sumfolkdb_v01_02"
+        },
+        {
+          "distributionKey": "data.europa.eu:c_l219-1cc8edb6-9a2a-4c0d-b116-8004f288d227:8cdc406f-7c0b-4308-bb02-0c2a858f3cc9",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:c_l219-1cc8edb6-9a2a-4c0d-b116-8004f288d227"
+        },
+        {
+          "distributionKey": "data.europa.eu:c_l219-1cc8edb6-9a2a-4c0d-b116-8004f288d227:fd803453-ebab-432d-ba0e-e89ec4c5b343",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:c_l219-1cc8edb6-9a2a-4c0d-b116-8004f288d227"
+        },
+        {
+          "distributionKey": "data.europa.eu:fr-120066022-mdwfs-ddt_53-logements_pop:69106ba8-a9d6-447a-bd89-1d6b76f148fb",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fr-120066022-mdwfs-ddt_53-logements_pop"
+        },
+        {
+          "distributionKey": "data.europa.eu:5026~~1:0577f4bb-decb-49e0-8924-ddf8c993405e",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:5026~~1"
+        },
+        {
+          "distributionKey": "data.europa.eu:4934:28800686-6c2c-4e42-99cb-180a705a321c",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4934"
+        },
+        {
+          "distributionKey": "data.europa.eu:4788:e3ffb7ca-9721-4cdf-ad51-e5e5a4df912d",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4788"
+        },
+        {
+          "distributionKey": "data.europa.eu:small_area_population_estimates_scotland:202564ad-771b-4c65-b0b3-4aa8035badc9",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:small_area_population_estimates_scotland"
+        },
+        {
+          "distributionKey": "data.europa.eu:small_area_population_estimates_scotland:98254a41-1edd-467f-abc7-197344e2ea58",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:small_area_population_estimates_scotland"
+        },
+        {
+          "distributionKey": "data.europa.eu:small_area_population_estimates_scotland:84b603c4-05b3-439e-90b8-5fbbd190f0d6",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:small_area_population_estimates_scotland"
+        },
+        {
+          "distributionKey": "data.europa.eu:small_area_population_estimates_scotland:015c6c69-8a4f-4132-a5c7-7d22f53ce07a",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:small_area_population_estimates_scotland"
+        },
+        {
+          "distributionKey": "data.europa.eu:small_area_population_estimates_scotland:ab2436c1-3e32-476c-872e-c888dfa6618d",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:small_area_population_estimates_scotland"
+        },
+        {
+          "distributionKey": "data.europa.eu:4981~~1:b56a5e7f-e181-457a-b14d-f142230823b8",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4981~~1"
+        },
+        {
+          "distributionKey": "data.europa.eu:4679:032c5a27-4de7-4c89-a9c4-6edf9e80404b",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4679"
+        },
+        {
+          "distributionKey": "data.europa.eu:4786:c6ee2506-1f03-427d-93ce-a1084700a090",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4786"
+        },
+        {
+          "distributionKey": "data.europa.eu:4677:cec761d5-7568-4dfa-bc17-422c7f3858c7",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:4677"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:316126fe-c5d4-40de-9ed0-5084812b6d02",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:4994014d-cdb5-4290-b58e-e95f6962b677",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:9b921966-5345-40ab-b9c5-4ab1953a4b37",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:fc43f0db-78af-4158-8daa-535015f5ab16",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:08a7ad02-8500-4fe8-9867-0951ffc15c30",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:0775fc32-d2a4-4106-801b-3cdf905edcd5",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013:c911ec28-3734-4b60-aafc-381a755b7d1d",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:cambridgeshire-population-and-dwelling-stock-estimates-2013"
+        },
+        {
+          "distributionKey": "data.europa.eu:5152~~1:a756a290-3038-4705-ba4e-ffff4a071d9a",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:5152~~1"
+        },
+        {
+          "distributionKey": "data.europa.eu:fenland-mid-2010-population-estimates:5290916f-8ad6-49f4-aabf-3aac2a202be5",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fenland-mid-2010-population-estimates"
+        },
+        {
+          "distributionKey": "data.europa.eu:fenland-mid-2010-population-estimates:1797fdd7-8475-4103-b8f2-7a6f7cc49e46",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:fenland-mid-2010-population-estimates"
+        },
+        {
+          "distributionKey": "data.europa.eu:c_l219-5908b85c-09de-405f-8183-e71874cc9dcc:72aa7007-2d36-414d-a730-e17f324da1e3",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:c_l219-5908b85c-09de-405f-8183-e71874cc9dcc"
+        },
+        {
+          "distributionKey": "data.europa.eu:c_l219-5908b85c-09de-405f-8183-e71874cc9dcc:8fb28e0c-492d-426b-bc5f-230408ecc495",
+          "field": "accessUrl",
+          "reason": "non-https-url",
+          "recordKey": "data.europa.eu:c_l219-5908b85c-09de-405f-8183-e71874cc9dcc"
+        }
+      ],
+      "duplicates": {
+        "groups": 2,
+        "recordsMerged": 2
+      },
+      "exhaustive": false,
+      "failures": [],
+      "gaps": [
+        {
+          "catalogTotal": 1892889,
+          "code": "sampled-partial",
+          "message": "sampled 200 of catalog total 1892889",
+          "requested": 200,
+          "sampled": 200
+        },
+        {
+          "code": "source-drops",
+          "drops": 47,
+          "message": "47 record/field/url drop(s) recorded"
+        }
+      ],
+      "harvestedAt": "2026-12-29T02:18:07.136Z",
+      "liveSearch": {
+        "available": true,
+        "bounded": true,
+        "paging": "eu-page-limit"
+      },
+      "metadataLicence": {
+        "rawId": "eu-portal-metadata",
+        "rawLabel": "data.europa.eu catalog metadata",
+        "url": "https://data.europa.eu/en/terms-and-conditions"
+      },
+      "paging": {
+        "exhausted": false,
+        "mode": "eu-page-limit",
+        "pages": 6,
+        "rewound": false
+      },
+      "records": 200,
+      "sampled": 200,
+      "source": "data.europa.eu",
+      "stalenessDays": 7,
+      "status": "partial",
+      "strata": [
+        {
+          "available": 250,
+          "facet": "targeted",
+          "sampled": 200,
+          "value": "europe-population"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 2,
+          "value": "API"
+        },
+        {
+          "available": 5,
+          "facet": "format",
+          "sampled": 1,
+          "value": "ATOM"
+        },
+        {
+          "available": 94,
+          "facet": "format",
+          "sampled": 81,
+          "value": "CSV"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "GEOJSON"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "GPKG"
+        },
+        {
+          "available": 4,
+          "facet": "format",
+          "sampled": 3,
+          "value": "HTML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "HTML_SIMPL"
+        },
+        {
+          "available": 28,
+          "facet": "format",
+          "sampled": 23,
+          "value": "INSPIRE DOWNLOAD SERVICE"
+        },
+        {
+          "available": 6,
+          "facet": "format",
+          "sampled": 5,
+          "value": "JSON"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 1,
+          "value": "JSON-STAT"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "JSON_LD"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "KML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "N3"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "ODS"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 2,
+          "value": "OP_DATPRO"
+        },
+        {
+          "available": 8,
+          "facet": "format",
+          "sampled": 5,
+          "value": "PDF"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "PNG"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "PX"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "RDF_TURTLE"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 2,
+          "value": "RDF_XML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "SDMX"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 1,
+          "value": "TIFF"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "TSV"
+        },
+        {
+          "available": 13,
+          "facet": "format",
+          "sampled": 10,
+          "value": "WFS_SRVC"
+        },
+        {
+          "available": 18,
+          "facet": "format",
+          "sampled": 12,
+          "value": "WMS_SRVC"
+        },
+        {
+          "available": 4,
+          "facet": "format",
+          "sampled": 2,
+          "value": "XLS"
+        },
+        {
+          "available": 10,
+          "facet": "format",
+          "sampled": 8,
+          "value": "XLSX"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "XML"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 2,
+          "value": "ZIP"
+        },
+        {
+          "available": 5,
+          "facet": "format",
+          "sampled": 4,
+          "value": "web page"
+        },
+        {
+          "available": 5,
+          "facet": "geography",
+          "sampled": 3,
+          "value": "Belgium"
+        },
+        {
+          "available": 1,
+          "facet": "geography",
+          "sampled": 1,
+          "value": "Cyprus"
+        },
+        {
+          "available": 4,
+          "facet": "geography",
+          "sampled": 3,
+          "value": "Europe"
+        },
+        {
+          "available": 15,
+          "facet": "geography",
+          "sampled": 12,
+          "value": "France"
+        },
+        {
+          "available": 48,
+          "facet": "geography",
+          "sampled": 38,
+          "value": "Germany"
+        },
+        {
+          "available": 4,
+          "facet": "geography",
+          "sampled": 4,
+          "value": "Greece"
+        },
+        {
+          "available": 6,
+          "facet": "geography",
+          "sampled": 4,
+          "value": "Ireland"
+        },
+        {
+          "available": 78,
+          "facet": "geography",
+          "sampled": 66,
+          "value": "Italy"
+        },
+        {
+          "available": 5,
+          "facet": "geography",
+          "sampled": 4,
+          "value": "Malta"
+        },
+        {
+          "available": 14,
+          "facet": "geography",
+          "sampled": 10,
+          "value": "Netherlands"
+        },
+        {
+          "available": 2,
+          "facet": "geography",
+          "sampled": 2,
+          "value": "Slovakia"
+        },
+        {
+          "available": 23,
+          "facet": "geography",
+          "sampled": 19,
+          "value": "Spain"
+        },
+        {
+          "available": 9,
+          "facet": "geography",
+          "sampled": 7,
+          "value": "Sweden"
+        },
+        {
+          "available": 6,
+          "facet": "geography",
+          "sampled": 5,
+          "value": "Switzerland"
+        },
+        {
+          "available": 30,
+          "facet": "geography",
+          "sampled": 22,
+          "value": "United Kingdom"
+        },
+        {
+          "available": 57,
+          "facet": "language",
+          "sampled": 43,
+          "value": "de"
+        },
+        {
+          "available": 5,
+          "facet": "language",
+          "sampled": 5,
+          "value": "el"
+        },
+        {
+          "available": 44,
+          "facet": "language",
+          "sampled": 33,
+          "value": "en"
+        },
+        {
+          "available": 21,
+          "facet": "language",
+          "sampled": 17,
+          "value": "es"
+        },
+        {
+          "available": 1,
+          "facet": "language",
+          "sampled": 1,
+          "value": "eu"
+        },
+        {
+          "available": 18,
+          "facet": "language",
+          "sampled": 15,
+          "value": "fr"
+        },
+        {
+          "available": 77,
+          "facet": "language",
+          "sampled": 66,
+          "value": "it"
+        },
+        {
+          "available": 2,
+          "facet": "language",
+          "sampled": 1,
+          "value": "mt"
+        },
+        {
+          "available": 14,
+          "facet": "language",
+          "sampled": 10,
+          "value": "nl"
+        },
+        {
+          "available": 2,
+          "facet": "language",
+          "sampled": 2,
+          "value": "sk"
+        },
+        {
+          "available": 9,
+          "facet": "language",
+          "sampled": 7,
+          "value": "sv"
+        },
+        {
+          "available": 5,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Agent"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Agenzia per la Protezione civile"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Amt für Stadtentwicklung und Stadtplanung"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Area Valutazione e Ricerca"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Ayuntamiento de Alcobendas"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Bundesamt für Statistik"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "CSI PIEMONTE"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Cambridgeshire Insight"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 4,
+          "value": "Central Statistics Office"
+        },
+        {
+          "available": 12,
+          "facet": "publisher",
+          "sampled": 8,
+          "value": "Centro de Información Territorial. Junta de Castilla y León."
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Collectivité de Corse"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Commune de Brocas"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune Lecce"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Albenga"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Comune di Albiate"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Altamura"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Arzignano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Bagnolo Cremasco"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Baronissi"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Bernareggio"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Besnate"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Bientina"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Brusciano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Bussero"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Bussoleno"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Buti"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Calcinaia"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Capannoli"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Comune di Chianni"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Cologno Monzese"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Corbetta"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Cormano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Fiorano Modenese"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Comune di Flero"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Frassinoro"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Frattamaggiore"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Galbiate"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Giovinazzo"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Grezzana"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Ivrea"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Laveno Mombello"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Lizzano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Longare"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Luino"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Marigliano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Comune di Melzo"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Montefiorino"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Monterotondo"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Morbegno"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Orbassano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Pagani"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 6,
+          "value": "Comune di Palermo"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Peschiera Borromeo"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Comune di Pontedera"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di San Nicola La Strada"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Santeramo in Colle"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Sassari"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Comune di Seriate"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Tarquinia"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comune di Triuggio"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Comunidad Foral de Navarra"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Diputación Provincial de Alicante"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Diputación Provincial de Castelló/Castellón"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Département de la Seine Maritime"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Département de la Seine-Maritime"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 5,
+          "value": "Greater London Authority"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Hessisches Statistisches Landesamt"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Joint Research Centre"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "London Borough of Camden"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Mairie de Toulouse"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Mesto Levoča"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Ministero della Salute"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "National Records of Scotland"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "National Statistics Office"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Nationale Bank van België"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "North Gate II & III - INS (STATBEL - Statistics Belgium)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Occitanie Pyrénées en Intelligence Géomatique"
+        },
+        {
+          "available": 6,
+          "facet": "publisher",
+          "sampled": 5,
+          "value": "Office for National Statistics"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Office fédéral de la statistique"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "OpenDataNI"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Ozwillo"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Provincia Autonoma di Bolzano"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Public Health England"
+        },
+        {
+          "available": 8,
+          "facet": "publisher",
+          "sampled": 7,
+          "value": "Recklinghausen"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Redazione OD"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Regierung und Verwaltung/Präsidialdepartement/Statistisches Amt/Methoden & Datenwissenschaft"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Regione Lombardia"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung"
+        },
+        {
+          "available": 13,
+          "facet": "publisher",
+          "sampled": 12,
+          "value": "Stadt Dresden"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Statistikmyndigheten SCB - Statistiska centralbyrån"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Statistisches Amt für Hamburg und Schleswig-Holstein"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Statistisches Landesamt Rheinland-Pfalz"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Umeå universitet"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Unione Valdera"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "comune-di-livigno"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "http://standaarden.overheid.nl/owms/terms/Centraal_Bureau_voor_de_Statistiek"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "http://standaarden.overheid.nl/owms/terms/Zuid-Holland"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "ssd"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Δήμος Αθηναίων"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Δήμος Νάξου και Μικρών Κυκλάδων"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Στατιστική Υπηρεσία"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2006"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2007"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2014"
+        },
+        {
+          "available": 2,
+          "facet": "recency",
+          "sampled": 2,
+          "value": "2015"
+        },
+        {
+          "available": 2,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2016"
+        },
+        {
+          "available": 8,
+          "facet": "recency",
+          "sampled": 8,
+          "value": "2017"
+        },
+        {
+          "available": 3,
+          "facet": "recency",
+          "sampled": 3,
+          "value": "2018"
+        },
+        {
+          "available": 4,
+          "facet": "recency",
+          "sampled": 4,
+          "value": "2019"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2020"
+        },
+        {
+          "available": 2,
+          "facet": "recency",
+          "sampled": 0,
+          "value": "2021"
+        },
+        {
+          "available": 7,
+          "facet": "recency",
+          "sampled": 5,
+          "value": "2022"
+        },
+        {
+          "available": 4,
+          "facet": "recency",
+          "sampled": 4,
+          "value": "2023"
+        },
+        {
+          "available": 40,
+          "facet": "recency",
+          "sampled": 30,
+          "value": "2024"
+        },
+        {
+          "available": 47,
+          "facet": "recency",
+          "sampled": 39,
+          "value": "2025"
+        },
+        {
+          "available": 127,
+          "facet": "recency",
+          "sampled": 100,
+          "value": "2026"
+        }
+      ],
+      "target": 200
+    },
+    {
+      "apiKind": "ckan-package-search-start-rows",
+      "catalogTotal": 48624,
+      "catalogUrl": "https://open.canada.ca/data/en/dataset",
+      "drops": [
+        {
+          "distributionKey": "open.canada.ca:c95b1e1b-b941-449d-a828-bfb219f23fae",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:6ff214f0-e462-44a5-b444-0ce055a3d591"
+        },
+        {
+          "distributionKey": "open.canada.ca:27f109c4-a54e-419f-809b-f21213099699",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:9e9aa7f5-20e5-4345-89cf-1f7c9b320661"
+        },
+        {
+          "distributionKey": "open.canada.ca:eb672224-3a06-4fd2-bf44-b79a4fbafd78",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:cbf6889d-6e0a-42ec-8a6b-63feb6cb4e16"
+        },
+        {
+          "distributionKey": "open.canada.ca:fe4ae0d4-bcb5-4ce3-af4e-aeaddb77eaba",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:0f5d77c9-019b-40dc-a41d-3f7be57aa179"
+        },
+        {
+          "distributionKey": "open.canada.ca:6f5c70cd-806e-42d3-acda-6b0e660929e4",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:097095e1-788a-430e-b120-446e066778d2"
+        },
+        {
+          "distributionKey": "open.canada.ca:0632374a-9ea2-4bc8-b23d-31f1a1341a7b",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:3223442d-848b-46db-9e95-ae17b1aad80d"
+        },
+        {
+          "distributionKey": "open.canada.ca:7edcedad-e1bb-4666-b273-eb8b9e27e536",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:d397bff0-2fbf-47f7-9ace-4df0aed45dac"
+        },
+        {
+          "distributionKey": "open.canada.ca:d1c3a38d-983a-45bc-82f8-ac674d93fc60",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:77eeadf4-0c19-48bf-a47a-fa9eef01f409"
+        },
+        {
+          "distributionKey": "open.canada.ca:23899958-3e13-4c24-a2de-be8462f27fe4",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:77eeadf4-0c19-48bf-a47a-fa9eef01f409"
+        },
+        {
+          "count": 30,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:8c3d9333-fd03-4f32-b991-580e4fa6c343"
+        },
+        {
+          "count": 32,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:a80757bd-d442-4d3d-9269-11628330b727"
+        },
+        {
+          "count": 2,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:d3812df2-6988-409d-a626-ccbc58a59431"
+        },
+        {
+          "count": 6,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:a232475f-ec3d-476a-8725-d0c12367b3f0"
+        },
+        {
+          "count": 11,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:4a0471c1-399d-485d-9285-129fdfbeace7"
+        },
+        {
+          "distributionKey": "open.canada.ca:3e2a0945-97de-4e30-8f4b-e2e68c8c9117",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:1ef02b5f-81c9-4a72-b9b4-93d514c35a8f"
+        },
+        {
+          "distributionKey": "open.canada.ca:e2c8f1a9-1838-4b71-829d-56b4089d72a8",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:5b5f8913-c282-4328-b90b-d013173f47cb"
+        },
+        {
+          "distributionKey": "open.canada.ca:0297a795-d17a-4d61-b269-47b46cfebc48",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:0833c21d-fb0e-4bf3-9d50-fa18b5cc0541"
+        },
+        {
+          "distributionKey": "open.canada.ca:e8a06647-c2ef-497f-b23f-7ed600d1c28a",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:fb3d75b9-acd8-4e6f-bd83-9483bf66f3ab"
+        },
+        {
+          "distributionKey": "open.canada.ca:2051a3aa-0ea5-4e00-86ed-03e12c1b30e2",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:c8389118-4ae8-4f10-b768-85d9d7e1d8e3"
+        },
+        {
+          "count": 6,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:56a71255-0633-4f74-bfbc-2a7823c828a5"
+        },
+        {
+          "distributionKey": "open.canada.ca:a4c4df20-053d-4141-ab0a-bb87d440cc6a",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:103d7908-229a-4b99-a2d5-e5fa4aac8b89"
+        },
+        {
+          "count": 40,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:a849ef4f-da7c-4ea6-9a72-a5c3a22179e7"
+        },
+        {
+          "distributionKey": "open.canada.ca:e16ce4ae-d97f-46e6-94f3-f4759351891a",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:4da0db55-004b-4849-b5ec-13ac1eb66ff5"
+        },
+        {
+          "distributionKey": "open.canada.ca:0e89059a-0e17-4b3b-a158-68bce3011b47",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:003be852-bdea-4d6b-aa5b-b653fd3f0658"
+        },
+        {
+          "distributionKey": "open.canada.ca:a5b82700-446a-4115-a069-82edf0bbf127",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:f9bebafb-a972-4425-9528-b24b2ef2c2e8"
+        },
+        {
+          "distributionKey": "open.canada.ca:3dcef5ef-1972-47fb-a24c-3ad4c85cdda8",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:c08a19a0-71bb-4eba-a325-c7a034f50058"
+        },
+        {
+          "distributionKey": "open.canada.ca:88ff94bf-9fc1-422a-9cb8-d297a77bdc23",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:e91d767a-1459-4fe0-9f4d-52dbeff9995a"
+        },
+        {
+          "distributionKey": "open.canada.ca:d42dbf54-ed8a-46de-8d80-f53508142f47",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:74d5ad5a-7ea3-47d5-8365-52e5a46464f7"
+        },
+        {
+          "distributionKey": "open.canada.ca:47b3e9ca-f61d-45eb-a014-59299af9a379",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:20aa6c44-6b90-4935-985e-8de7bc82101a"
+        },
+        {
+          "distributionKey": "open.canada.ca:b443dea8-bf69-4879-89be-04658bb779f2",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:eb567a8a-d0eb-4d6f-ba1b-8f3554b76193"
+        },
+        {
+          "distributionKey": "open.canada.ca:d4d6d42c-f8ca-416c-a757-2e76e9b617e9",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:53517cfd-12ac-45bb-86bf-510c7883d023"
+        },
+        {
+          "distributionKey": "open.canada.ca:5f2441d2-32ae-4740-86b8-428fecec32ee",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:e057ce7f-13ff-4105-bebe-4b680bbe92db"
+        },
+        {
+          "distributionKey": "open.canada.ca:cc9989b0-05df-4201-9bca-d07796045ce0",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:0478c30f-9efe-4393-9d47-fb8b42e0214b"
+        },
+        {
+          "count": 21,
+          "field": "distributions",
+          "reason": "distribution-cap",
+          "recordKey": "open.canada.ca:254db80e-966d-a12a-bfe5-b359abbe55f1"
+        },
+        {
+          "distributionKey": "open.canada.ca:d0b0aaf1-6658-44f8-a489-c8800e99f645",
+          "field": "url",
+          "reason": "non-https-url",
+          "recordKey": "open.canada.ca:14fbceb4-c141-461f-a5c8-f0f7d0d25462"
+        }
+      ],
+      "duplicates": {
+        "groups": 4,
+        "recordsMerged": 4
+      },
+      "exhaustive": false,
+      "failures": [],
+      "gaps": [
+        {
+          "catalogTotal": 48624,
+          "code": "sampled-partial",
+          "message": "sampled 200 of catalog total 48624",
+          "requested": 200,
+          "sampled": 200
+        },
+        {
+          "code": "source-drops",
+          "drops": 35,
+          "message": "35 record/field/url drop(s) recorded"
+        }
+      ],
+      "harvestedAt": "2026-12-29T02:18:07.136Z",
+      "liveSearch": {
+        "available": true,
+        "bounded": true,
+        "paging": "ckan-start-rows"
+      },
+      "metadataLicence": {
+        "rawId": "ca-ogl-lgo",
+        "rawLabel": "Open Government Licence – Canada",
+        "url": "https://open.canada.ca/en/open-government-licence-canada"
+      },
+      "paging": {
+        "exhausted": false,
+        "mode": "ckan-start-rows",
+        "pages": 5,
+        "rewound": false
+      },
+      "records": 200,
+      "sampled": 200,
+      "source": "open.canada.ca",
+      "stalenessDays": 7,
+      "status": "partial",
+      "strata": [
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 61,
+          "value": "air-quality"
+        },
+        {
+          "available": 4,
+          "facet": "targeted",
+          "sampled": 4,
+          "value": "baby-names-canada"
+        },
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 60,
+          "value": "population"
+        },
+        {
+          "available": 100,
+          "facet": "targeted",
+          "sampled": 75,
+          "value": "unemployment"
+        },
+        {
+          "available": 107,
+          "facet": "format",
+          "sampled": 76,
+          "value": "CSV"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "DOCX"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "ECW"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 2,
+          "value": "ESRI REST"
+        },
+        {
+          "available": 7,
+          "facet": "format",
+          "sampled": 2,
+          "value": "FGDB/GDB"
+        },
+        {
+          "available": 8,
+          "facet": "format",
+          "sampled": 5,
+          "value": "GEOJSON"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 1,
+          "value": "GPKG"
+        },
+        {
+          "available": 2,
+          "facet": "format",
+          "sampled": 0,
+          "value": "GeoTIF"
+        },
+        {
+          "available": 106,
+          "facet": "format",
+          "sampled": 69,
+          "value": "HTML"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "NetCDF"
+        },
+        {
+          "available": 6,
+          "facet": "format",
+          "sampled": 3,
+          "value": "PDF"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 0,
+          "value": "XLS"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 2,
+          "value": "XLSX"
+        },
+        {
+          "available": 56,
+          "facet": "format",
+          "sampled": 38,
+          "value": "other"
+        },
+        {
+          "available": 18,
+          "facet": "geography",
+          "sampled": 12,
+          "value": "0"
+        },
+        {
+          "available": 1,
+          "facet": "geography",
+          "sampled": 0,
+          "value": "3"
+        },
+        {
+          "available": 304,
+          "facet": "language",
+          "sampled": 200,
+          "value": "en+fr"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Agriculture and Agri-Food Canada | Agriculture et Agroalimentaire Canada"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Canadian Space Agency | Agence spatiale canadienne"
+        },
+        {
+          "available": 23,
+          "facet": "publisher",
+          "sampled": 17,
+          "value": "Environment and Climate Change Canada | Environnement et Changement climatique Canada"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Fisheries and Oceans Canada | Pêches et Océans Canada"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Global Affairs Canada | Affaires mondiales Canada"
+        },
+        {
+          "available": 47,
+          "facet": "publisher",
+          "sampled": 27,
+          "value": "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+        },
+        {
+          "available": 60,
+          "facet": "publisher",
+          "sampled": 41,
+          "value": "Government of Alberta | Gouvernement de l'Alberta"
+        },
+        {
+          "available": 9,
+          "facet": "publisher",
+          "sampled": 3,
+          "value": "Government of British Columbia | Gouvernment de la Colombie-Britannique"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "Government of Manitoba | Gouvernement du Manitoba"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Government of New Brunswick | Gouvernement du Nouveau-Brunswick"
+        },
+        {
+          "available": 62,
+          "facet": "publisher",
+          "sampled": 42,
+          "value": "Government of Nova Scotia | Gouvernment de la Nouvelle-Écosse"
+        },
+        {
+          "available": 3,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Government of Ontario | Gouvernement de l'Ontario"
+        },
+        {
+          "available": 13,
+          "facet": "publisher",
+          "sampled": 8,
+          "value": "Government of Saskatchewan | Gouvernement de la Saskatchewan"
+        },
+        {
+          "available": 4,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Government of Yukon | Gouvernement du Yukon"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 0,
+          "value": "Health Canada | Santé Canada"
+        },
+        {
+          "available": 73,
+          "facet": "publisher",
+          "sampled": 55,
+          "value": "Statistics Canada | Statistique Canada"
+        },
+        {
+          "available": 304,
+          "facet": "recency",
+          "sampled": 200,
+          "value": "2026"
+        },
+        {
+          "available": 8,
+          "facet": "theme",
+          "sampled": 3,
+          "value": "biota"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "climatology_meterology_atmosphere"
+        },
+        {
+          "available": 16,
+          "facet": "theme",
+          "sampled": 14,
+          "value": "economics_and_industry"
+        },
+        {
+          "available": 55,
+          "facet": "theme",
+          "sampled": 34,
+          "value": "economy"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "education_and_training"
+        },
+        {
+          "available": 62,
+          "facet": "theme",
+          "sampled": 39,
+          "value": "environment"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "farming"
+        },
+        {
+          "available": 39,
+          "facet": "theme",
+          "sampled": 23,
+          "value": "geoscientific_information"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "government_and_politics"
+        },
+        {
+          "available": 11,
+          "facet": "theme",
+          "sampled": 8,
+          "value": "health"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "health_and_safety"
+        },
+        {
+          "available": 55,
+          "facet": "theme",
+          "sampled": 39,
+          "value": "labour"
+        },
+        {
+          "available": 19,
+          "facet": "theme",
+          "sampled": 13,
+          "value": "nature_and_environment"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 0,
+          "value": "science_and_technology"
+        },
+        {
+          "available": 29,
+          "facet": "theme",
+          "sampled": 21,
+          "value": "society"
+        }
+      ],
+      "target": 200
+    },
+    {
+      "apiKind": "statcan-wds-offline-full-snapshot",
+      "catalogTotal": 8276,
+      "catalogUrl": "https://www150.statcan.gc.ca/t1/wds/rest/getAllCubesListLite",
+      "drops": [],
+      "duplicates": {
+        "groups": 0,
+        "recordsMerged": 0
+      },
+      "exhaustive": false,
+      "failures": [],
+      "gaps": [
+        {
+          "catalogTotal": 8276,
+          "code": "sampled-partial",
+          "message": "sampled 200 of catalog total 8276",
+          "requested": 200,
+          "sampled": 200
+        },
+        {
+          "code": "no-bounded-live-endpoint",
+          "message": "Statistics Canada is harvested from the offline full snapshot and has no bounded live endpoint."
+        }
+      ],
+      "harvestedAt": "2026-12-29T02:18:07.136Z",
+      "liveSearch": {
+        "available": false,
+        "bounded": false,
+        "paging": null,
+        "reason": "no-bounded-live-endpoint"
+      },
+      "metadataLicence": {
+        "rawId": "statcan-open-licence",
+        "rawLabel": "Statistics Canada Open Licence",
+        "url": "https://www.statcan.gc.ca/en/reference/licence"
+      },
+      "paging": {
+        "exhausted": true,
+        "mode": "offline-full-snapshot",
+        "pages": 1,
+        "rewound": false
+      },
+      "records": 200,
+      "sampled": 200,
+      "source": "statcan",
+      "stalenessDays": 7,
+      "status": "partial",
+      "strata": [
+        {
+          "available": 7,
+          "facet": "targeted",
+          "sampled": 7,
+          "value": "statcan-air-quality"
+        },
+        {
+          "available": 858,
+          "facet": "targeted",
+          "sampled": 20,
+          "value": "statcan-population"
+        },
+        {
+          "available": 510,
+          "facet": "targeted",
+          "sampled": 20,
+          "value": "statcan-unemployment"
+        },
+        {
+          "available": 153,
+          "facet": "targeted",
+          "sampled": 153,
+          "value": "subject-fill"
+        },
+        {
+          "available": 9,
+          "facet": "frequency",
+          "sampled": 0,
+          "value": "1"
+        },
+        {
+          "available": 84,
+          "facet": "frequency",
+          "sampled": 1,
+          "value": "11"
+        },
+        {
+          "available": 2663,
+          "facet": "frequency",
+          "sampled": 67,
+          "value": "12"
+        },
+        {
+          "available": 406,
+          "facet": "frequency",
+          "sampled": 14,
+          "value": "13"
+        },
+        {
+          "available": 40,
+          "facet": "frequency",
+          "sampled": 1,
+          "value": "14"
+        },
+        {
+          "available": 132,
+          "facet": "frequency",
+          "sampled": 2,
+          "value": "15"
+        },
+        {
+          "available": 319,
+          "facet": "frequency",
+          "sampled": 11,
+          "value": "16"
+        },
+        {
+          "available": 17,
+          "facet": "frequency",
+          "sampled": 1,
+          "value": "17"
+        },
+        {
+          "available": 2974,
+          "facet": "frequency",
+          "sampled": 62,
+          "value": "18"
+        },
+        {
+          "available": 51,
+          "facet": "frequency",
+          "sampled": 0,
+          "value": "19"
+        },
+        {
+          "available": 29,
+          "facet": "frequency",
+          "sampled": 2,
+          "value": "2"
+        },
+        {
+          "available": 53,
+          "facet": "frequency",
+          "sampled": 2,
+          "value": "20"
+        },
+        {
+          "available": 2,
+          "facet": "frequency",
+          "sampled": 0,
+          "value": "21"
+        },
+        {
+          "available": 867,
+          "facet": "frequency",
+          "sampled": 29,
+          "value": "6"
+        },
+        {
+          "available": 630,
+          "facet": "frequency",
+          "sampled": 8,
+          "value": "9"
+        },
+        {
+          "available": 8276,
+          "facet": "language",
+          "sampled": 200,
+          "value": "en+fr"
+        },
+        {
+          "available": 145,
+          "facet": "recency",
+          "sampled": 4,
+          "value": "2000"
+        },
+        {
+          "available": 39,
+          "facet": "recency",
+          "sampled": 2,
+          "value": "2001"
+        },
+        {
+          "available": 19,
+          "facet": "recency",
+          "sampled": 0,
+          "value": "2002"
+        },
+        {
+          "available": 8,
+          "facet": "recency",
+          "sampled": 0,
+          "value": "2003"
+        },
+        {
+          "available": 33,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2004"
+        },
+        {
+          "available": 1,
+          "facet": "recency",
+          "sampled": 0,
+          "value": "2005"
+        },
+        {
+          "available": 18,
+          "facet": "recency",
+          "sampled": 2,
+          "value": "2006"
+        },
+        {
+          "available": 155,
+          "facet": "recency",
+          "sampled": 5,
+          "value": "2007"
+        },
+        {
+          "available": 92,
+          "facet": "recency",
+          "sampled": 3,
+          "value": "2008"
+        },
+        {
+          "available": 77,
+          "facet": "recency",
+          "sampled": 1,
+          "value": "2009"
+        },
+        {
+          "available": 251,
+          "facet": "recency",
+          "sampled": 6,
+          "value": "2010"
+        },
+        {
+          "available": 100,
+          "facet": "recency",
+          "sampled": 5,
+          "value": "2011"
+        },
+        {
+          "available": 458,
+          "facet": "recency",
+          "sampled": 6,
+          "value": "2012"
+        },
+        {
+          "available": 216,
+          "facet": "recency",
+          "sampled": 7,
+          "value": "2013"
+        },
+        {
+          "available": 473,
+          "facet": "recency",
+          "sampled": 10,
+          "value": "2014"
+        },
+        {
+          "available": 718,
+          "facet": "recency",
+          "sampled": 15,
+          "value": "2015"
+        },
+        {
+          "available": 272,
+          "facet": "recency",
+          "sampled": 9,
+          "value": "2016"
+        },
+        {
+          "available": 801,
+          "facet": "recency",
+          "sampled": 25,
+          "value": "2017"
+        },
+        {
+          "available": 745,
+          "facet": "recency",
+          "sampled": 20,
+          "value": "2018"
+        },
+        {
+          "available": 288,
+          "facet": "recency",
+          "sampled": 8,
+          "value": "2019"
+        },
+        {
+          "available": 284,
+          "facet": "recency",
+          "sampled": 5,
+          "value": "2020"
+        },
+        {
+          "available": 482,
+          "facet": "recency",
+          "sampled": 10,
+          "value": "2021"
+        },
+        {
+          "available": 803,
+          "facet": "recency",
+          "sampled": 7,
+          "value": "2022"
+        },
+        {
+          "available": 588,
+          "facet": "recency",
+          "sampled": 13,
+          "value": "2023"
+        },
+        {
+          "available": 420,
+          "facet": "recency",
+          "sampled": 13,
+          "value": "2024"
+        },
+        {
+          "available": 545,
+          "facet": "recency",
+          "sampled": 16,
+          "value": "2025"
+        },
+        {
+          "available": 245,
+          "facet": "recency",
+          "sampled": 7,
+          "value": "2026"
+        },
+        {
+          "available": 156,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "10"
+        },
+        {
+          "available": 1,
+          "facet": "subject",
+          "sampled": 1,
+          "value": "1001"
+        },
+        {
+          "available": 1,
+          "facet": "subject",
+          "sampled": 1,
+          "value": "1005"
+        },
+        {
+          "available": 217,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "11"
+        },
+        {
+          "available": 186,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "12"
+        },
+        {
+          "available": 883,
+          "facet": "subject",
+          "sampled": 14,
+          "value": "13"
+        },
+        {
+          "available": 472,
+          "facet": "subject",
+          "sampled": 17,
+          "value": "14"
+        },
+        {
+          "available": 50,
+          "facet": "subject",
+          "sampled": 6,
+          "value": "15"
+        },
+        {
+          "available": 89,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "16"
+        },
+        {
+          "available": 1,
+          "facet": "subject",
+          "sampled": 1,
+          "value": "1602"
+        },
+        {
+          "available": 152,
+          "facet": "subject",
+          "sampled": 8,
+          "value": "17"
+        },
+        {
+          "available": 1,
+          "facet": "subject",
+          "sampled": 1,
+          "value": "171299"
+        },
+        {
+          "available": 284,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "18"
+        },
+        {
+          "available": 84,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "20"
+        },
+        {
+          "available": 258,
+          "facet": "subject",
+          "sampled": 7,
+          "value": "21"
+        },
+        {
+          "available": 143,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "22"
+        },
+        {
+          "available": 283,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "23"
+        },
+        {
+          "available": 71,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "24"
+        },
+        {
+          "available": 77,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "25"
+        },
+        {
+          "available": 403,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "27"
+        },
+        {
+          "available": 469,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "32"
+        },
+        {
+          "available": 1190,
+          "facet": "subject",
+          "sampled": 6,
+          "value": "33"
+        },
+        {
+          "available": 290,
+          "facet": "subject",
+          "sampled": 7,
+          "value": "34"
+        },
+        {
+          "available": 225,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "35"
+        },
+        {
+          "available": 710,
+          "facet": "subject",
+          "sampled": 6,
+          "value": "36"
+        },
+        {
+          "available": 297,
+          "facet": "subject",
+          "sampled": 7,
+          "value": "37"
+        },
+        {
+          "available": 1,
+          "facet": "subject",
+          "sampled": 1,
+          "value": "371503"
+        },
+        {
+          "available": 235,
+          "facet": "subject",
+          "sampled": 12,
+          "value": "38"
+        },
+        {
+          "available": 43,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "39"
+        },
+        {
+          "available": 83,
+          "facet": "subject",
+          "sampled": 6,
+          "value": "41"
+        },
+        {
+          "available": 116,
+          "facet": "subject",
+          "sampled": 4,
+          "value": "42"
+        },
+        {
+          "available": 71,
+          "facet": "subject",
+          "sampled": 4,
+          "value": "43"
+        },
+        {
+          "available": 13,
+          "facet": "subject",
+          "sampled": 4,
+          "value": "44"
+        },
+        {
+          "available": 98,
+          "facet": "subject",
+          "sampled": 4,
+          "value": "45"
+        },
+        {
+          "available": 96,
+          "facet": "subject",
+          "sampled": 5,
+          "value": "46"
+        }
+      ],
+      "target": 200
+    },
+    {
+      "apiKind": "registry-local-enumeration",
+      "catalogTotal": 13,
+      "catalogUrl": "https://open-data-dcp.r-k-cook.workers.dev/dcp/datasets",
+      "drops": [],
+      "duplicates": {
+        "groups": 0,
+        "recordsMerged": 0
+      },
+      "exhaustive": true,
+      "failures": [],
+      "gaps": [],
+      "harvestedAt": "2026-12-29T02:18:07.136Z",
+      "liveSearch": {
+        "available": false,
+        "bounded": false,
+        "paging": null,
+        "reason": "local-registry-not-live"
+      },
+      "metadataLicence": {
+        "rawId": "registry-per-dataset",
+        "rawLabel": "Per-dataset licence claims from the local dataset registry",
+        "url": "https://open-data-dcp.r-k-cook.workers.dev/"
+      },
+      "paging": {
+        "exhausted": true,
+        "mode": "registry-local",
+        "pages": 1,
+        "rewound": false
+      },
+      "records": 13,
+      "sampled": 13,
+      "source": "registry",
+      "stalenessDays": 0,
+      "status": "complete",
+      "strata": [
+        {
+          "available": 13,
+          "facet": "targeted",
+          "sampled": 13,
+          "value": "registry"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "ZIP (shapefile)"
+        },
+        {
+          "available": 7,
+          "facet": "format",
+          "sampled": 7,
+          "value": "nested"
+        },
+        {
+          "available": 1,
+          "facet": "format",
+          "sampled": 1,
+          "value": "rdf"
+        },
+        {
+          "available": 3,
+          "facet": "format",
+          "sampled": 3,
+          "value": "table"
+        },
+        {
+          "available": 12,
+          "facet": "licence-status",
+          "sampled": 12,
+          "value": "confirmed-open"
+        },
+        {
+          "available": 1,
+          "facet": "licence-status",
+          "sampled": 1,
+          "value": "ineligible"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Data.gov (US General Services Administration)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "DataCite"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Eurostat"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "GADM"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Government of Canada"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Natural Earth"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Office of the Federal Register (US National Archives)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "OpenAlex (OurResearch)"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Publications Office of the European Union"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Statistics Canada"
+        },
+        {
+          "available": 1,
+          "facet": "publisher",
+          "sampled": 1,
+          "value": "Wikidata (Wikimedia Foundation)"
+        },
+        {
+          "available": 2,
+          "facet": "publisher",
+          "sampled": 2,
+          "value": "World Bank"
+        },
+        {
+          "available": 1,
+          "facet": "theme",
+          "sampled": 1,
+          "value": "http://publications.europa.eu/resource/authority/data-theme/ECON"
+        },
+        {
+          "available": 2,
+          "facet": "theme",
+          "sampled": 2,
+          "value": "http://publications.europa.eu/resource/authority/data-theme/POP"
+        },
+        {
+          "available": 10,
+          "facet": "theme",
+          "sampled": 10,
+          "value": "none"
+        }
+      ],
+      "target": 13
+    }
+  ],
+  "totalRecords": 813
+}

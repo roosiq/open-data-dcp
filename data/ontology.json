@@ -1,0 +1,603 @@
+{
+  "id": "https://open-data-dcp.r-k-cook.workers.dev/dcp/ontology/v1",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "title": "Open Data Question Concepts",
+  "concepts": [
+    {
+      "id": "measure:name-count",
+      "type": "measure",
+      "prefLabels": [
+        { "value": "name count", "language": "en" },
+        { "value": "nombre de prénoms", "language": "fr" }
+      ],
+      "altLabels": [
+        {
+          "value": "NS Top Twenty Baby Names - 1920-Current",
+          "language": "en",
+          "evidence": {
+            "quote": "NS Top Twenty Baby Names - 1920-Current",
+            "sourcePath": "title",
+            "sourceUrl": "https://open.canada.ca/data/en/dataset/d4935570-ff39-d216-3500-c8d1de513dc2",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        {
+          "value": "most popular baby names",
+          "language": "en",
+          "evidence": {
+            "quote": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+            "sourcePath": "description",
+            "sourceUrl": "https://open.canada.ca/data/en/dataset/d4935570-ff39-d216-3500-c8d1de513dc2",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        {
+          "value": "baby names",
+          "language": "en",
+          "evidence": {
+            "quote": "baby names",
+            "sourcePath": "description",
+            "sourceUrl": "https://open.canada.ca/data/en/dataset/d4935570-ff39-d216-3500-c8d1de513dc2",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        {
+          "value": "first name",
+          "language": "en",
+          "evidence": {
+            "quote": "FIRST NAME",
+            "sourcePath": "columns[2].name",
+            "sourceUrl": "https://data.novascotia.ca/api/views/emf8-vmuy.json",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        {
+          "value": "first_name",
+          "language": "en",
+          "evidence": {
+            "quote": "first_name",
+            "sourcePath": "columns[2].fieldName",
+            "sourceUrl": "https://data.novascotia.ca/api/views/emf8-vmuy.json",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        { "value": "given name", "language": "en" },
+        { "value": "given names", "language": "en" },
+        { "value": "first names", "language": "en" },
+        { "value": "popular names", "language": "en" },
+        { "value": "girls names", "language": "en" },
+        { "value": "boys names", "language": "en" },
+        { "value": "given name count", "language": "en" },
+        { "value": "count of occurrences by given name", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Grounded in the verbatim Open Canada and Nova Scotia Open Data baby-names metadata: title 'NS Top Twenty Baby Names - 1920-Current', description 'Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia', and the FIRST NAME / first_name column."
+    },
+    {
+      "id": "measure:population",
+      "type": "measure",
+      "prefLabels": [
+        { "value": "population", "language": "en" },
+        { "value": "population", "language": "fr" },
+        { "value": "Bevölkerung", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "population total", "language": "en" },
+        { "value": "inhabitants", "language": "en" },
+        { "value": "population estimate", "language": "en" },
+        { "value": "population estimates", "language": "en" },
+        {
+          "value": "Population on 1 January",
+          "language": "en",
+          "evidence": {
+            "quote": "Population on 1 January (demo_gind)",
+            "sourcePath": "title",
+            "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=en",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        {
+          "value": "Population, total",
+          "language": "en",
+          "evidence": {
+            "quote": "Population, total",
+            "sourcePath": "title",
+            "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        { "value": "habitants", "language": "fr" },
+        { "value": "population totale", "language": "fr" },
+        { "value": "Einwohner", "language": "de" },
+        { "value": "Einwohnerzahl", "language": "de" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Covers total-population concepts from Eurostat demo_gind ('Population on 1 January'), World Bank ('Population, total'), and the existing registry. The reference date (annual series vs 1 January) is carried separately by period concepts."
+    },
+    {
+      "id": "measure:unemployment-rate",
+      "type": "measure",
+      "prefLabels": [
+        { "value": "unemployment rate", "language": "en" },
+        { "value": "taux de chômage", "language": "fr" },
+        { "value": "Arbeitslosenquote", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "jobless rate", "language": "en" },
+        { "value": "unemployment", "language": "en" },
+        { "value": "rate of unemployment", "language": "en" },
+        { "value": "unemployment rate percent", "language": "en" },
+        { "value": "unemployment rate (%)", "language": "en" },
+        { "value": "chômage", "language": "fr" },
+        { "value": "Arbeitslosigkeit", "language": "de" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["measure:quasi-jobless-households", "measure:unemployment-count"],
+      "externalMatches": [],
+      "evidenceNote": "Required synonym/contrast: 'jobless rate' is an altLabel of measure:unemployment-rate. measure:quasi-jobless-households is linked only as related, never as an altLabel or synonym."
+    },
+    {
+      "id": "measure:quasi-jobless-households",
+      "type": "measure",
+      "prefLabels": [
+        { "value": "quasi-jobless households", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "quasi jobless households", "language": "en" },
+        { "value": "quasi-jobless household rate", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["measure:unemployment-rate"],
+      "externalMatches": [],
+      "evidenceNote": "Distinct from unemployment rate: households with low work intensity are related but must never satisfy an unemployment-rate measure slot or be treated as a synonym of 'jobless rate'."
+    },
+    {
+      "id": "measure:unemployment-count",
+      "type": "measure",
+      "prefLabels": [
+        { "value": "unemployment count", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "number unemployed", "language": "en" },
+        { "value": "unemployed persons", "language": "en" },
+        { "value": "unemployment level", "language": "en" },
+        { "value": "unemployed count", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["measure:unemployment-rate"],
+      "externalMatches": [],
+      "evidenceNote": "Counts of unemployed people are related-but-distinct from the unemployment rate; they must not silently substitute for a rate question."
+    },
+    {
+      "id": "dimension:sex",
+      "type": "dimension",
+      "prefLabels": [
+        { "value": "sex", "language": "en" },
+        { "value": "sexe", "language": "fr" },
+        { "value": "Geschlecht", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "gender", "language": "en" },
+        { "value": "baby sex", "language": "en" },
+        { "value": "sex of baby", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": ["dimension:sex-girls", "dimension:sex-boys"],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Grounded in the Nova Scotia Open Data SEX column and the description wording 'for both male and female babies'. The dimension is a hierarchy with girls/female and boys/male children."
+    },
+    {
+      "id": "dimension:sex-girls",
+      "type": "dimension",
+      "prefLabels": [
+        { "value": "girls", "language": "en" },
+        { "value": "filles", "language": "fr" },
+        { "value": "Mädchen", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "girl", "language": "en" },
+        { "value": "female", "language": "en" },
+        { "value": "females", "language": "en" },
+        { "value": "female babies", "language": "en" },
+        { "value": "féminin", "language": "fr" },
+        { "value": "weiblich", "language": "de" }
+      ],
+      "broader": ["dimension:sex"],
+      "narrower": [],
+      "related": ["dimension:sex-boys"],
+      "externalMatches": [],
+      "evidenceNote": "Synonym for female babies in the Nova Scotia description ('both male and female babies') and for the question phrase 'girls' names'; mapped from the publisher's female wording without rewriting the source literal."
+    },
+    {
+      "id": "dimension:sex-boys",
+      "type": "dimension",
+      "prefLabels": [
+        { "value": "boys", "language": "en" },
+        { "value": "garçons", "language": "fr" },
+        { "value": "Jungen", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "boy", "language": "en" },
+        { "value": "male", "language": "en" },
+        { "value": "males", "language": "en" },
+        { "value": "male babies", "language": "en" },
+        { "value": "masculin", "language": "fr" },
+        { "value": "männlich", "language": "de" }
+      ],
+      "broader": ["dimension:sex"],
+      "narrower": [],
+      "related": ["dimension:sex-girls"],
+      "externalMatches": [],
+      "evidenceNote": "Synonym for male babies in the Nova Scotia description ('both male and female babies') and for the question phrase 'boys' names'."
+    },
+    {
+      "id": "unit:count",
+      "type": "unit",
+      "prefLabels": [
+        { "value": "count", "language": "en" },
+        { "value": "nombre", "language": "fr" }
+      ],
+      "altLabels": [
+        { "value": "number of occurrences", "language": "en" },
+        { "value": "occurrences", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["unit:persons"],
+      "externalMatches": [],
+      "evidenceNote": "Grounded in the Nova Scotia Open Data COUNT column for baby-name occurrences."
+    },
+    {
+      "id": "unit:persons",
+      "type": "unit",
+      "prefLabels": [
+        { "value": "persons", "language": "en" },
+        { "value": "people", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "person", "language": "en" },
+        { "value": "number of persons", "language": "en" },
+        { "value": "personnes", "language": "fr" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["unit:count"],
+      "externalMatches": [],
+      "evidenceNote": "Population counts use persons; Eurostat demo_gind and World Bank population columns declare persons/people."
+    },
+    {
+      "id": "unit:percent",
+      "type": "unit",
+      "prefLabels": [
+        { "value": "percent", "language": "en" },
+        { "value": "pour cent", "language": "fr" }
+      ],
+      "altLabels": [
+        { "value": "percentage", "language": "en" },
+        { "value": "%", "language": "en" },
+        { "value": "rate per 100", "language": "en" },
+        { "value": "Prozent", "language": "de" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Rates such as the unemployment rate are percentages; they are distinct from counts."
+    },
+    {
+      "id": "geography:ca-ns",
+      "type": "geography",
+      "prefLabels": [
+        {
+          "value": "Nova Scotia",
+          "language": "en",
+          "evidence": {
+            "quote": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+            "sourcePath": "description",
+            "sourceUrl": "https://open.canada.ca/data/en/dataset/d4935570-ff39-d216-3500-c8d1de513dc2",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        { "value": "Nouvelle-Écosse", "language": "fr" },
+        { "value": "Neuschottland", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "NS", "language": "en" },
+        { "value": "CA-NS", "language": "en" },
+        { "value": "Nouvelle Ecosse", "language": "fr" }
+      ],
+      "broader": ["geography:ca"],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "Canadian province; grounded in the Nova Scotia Open Data publisher metadata and geographic coverage. ISO 3166-2 code CA-NS."
+    },
+    {
+      "id": "geography:ca",
+      "type": "geography",
+      "prefLabels": [
+        { "value": "Canada", "language": "en" },
+        { "value": "Canada", "language": "fr" },
+        { "value": "Kanada", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "Canadian", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": ["geography:ca-ns"],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "ISO 3166-1 alpha-2 CA; parent of Nova Scotia (CA-NS). National questions require national-scope evidence, never state/province aggregation."
+    },
+    {
+      "id": "geography:us-ca",
+      "type": "geography",
+      "prefLabels": [
+        { "value": "California", "language": "en" },
+        { "value": "Californie", "language": "fr" },
+        { "value": "Kalifornien", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "US-CA", "language": "en" },
+        { "value": "Calif.", "language": "en" }
+      ],
+      "broader": ["geography:us"],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "US state; ISO 3166-2 code US-CA. Kept distinct from the whole-US geography."
+    },
+    {
+      "id": "geography:us",
+      "type": "geography",
+      "prefLabels": [
+        { "value": "United States", "language": "en" },
+        { "value": "États-Unis", "language": "fr" },
+        { "value": "Vereinigte Staaten", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "US", "language": "en" },
+        { "value": "USA", "language": "en" },
+        { "value": "U.S.", "language": "en" },
+        { "value": "United States of America", "language": "en" },
+        { "value": "whole US", "language": "en" },
+        { "value": "whole United States", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": ["geography:us-ca"],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "ISO 3166-1 alpha-2 US; national scope must not be relabelled from California state evidence."
+    },
+    {
+      "id": "geography:de",
+      "type": "geography",
+      "prefLabels": [
+        { "value": "Germany", "language": "en" },
+        { "value": "Allemagne", "language": "fr" },
+        { "value": "Deutschland", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "DE", "language": "en" },
+        { "value": "Deutschlands", "language": "de" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "ISO 3166-1 alpha-2 DE; Eurostat demo_gind uses the geo code DE for Germany."
+    },
+    {
+      "id": "geography:fr",
+      "type": "geography",
+      "prefLabels": [
+        { "value": "France", "language": "en" },
+        { "value": "France", "language": "fr" },
+        { "value": "Frankreich", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "FR", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "ISO 3166-1 alpha-2 FR; Eurostat demo_gind uses geo code FR."
+    },
+    {
+      "id": "period:year",
+      "type": "period",
+      "prefLabels": [
+        { "value": "year", "language": "en" },
+        { "value": "année", "language": "fr" },
+        { "value": "Jahr", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "calendar year", "language": "en" },
+        { "value": "years", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["period:fiscal-year"],
+      "externalMatches": [],
+      "evidenceNote": "Calendar-year period; grounded in the YEAR column and 'by year' wording of the Nova Scotia baby-names dataset."
+    },
+    {
+      "id": "period:annual",
+      "type": "period",
+      "prefLabels": [
+        { "value": "annual", "language": "en" },
+        { "value": "annuel", "language": "fr" },
+        { "value": "jährlich", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "annually", "language": "en" },
+        { "value": "yearly", "language": "en" },
+        { "value": "per year", "language": "en" },
+        { "value": "annual average", "language": "en" },
+        { "value": "annual estimate", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["period:january-1"],
+      "externalMatches": [],
+      "evidenceNote": "Annual-series/estimate wording ('Annual population...' in Eurostat demo_gind). Related-but-distinct from a 1 January point-in-time definition."
+    },
+    {
+      "id": "period:january-1",
+      "type": "period",
+      "prefLabels": [
+        { "value": "1 January", "language": "en" },
+        { "value": "1er janvier", "language": "fr" },
+        { "value": "1. Januar", "language": "de" }
+      ],
+      "altLabels": [
+        { "value": "January 1", "language": "en" },
+        { "value": "1st January", "language": "en" },
+        { "value": "Jan 1", "language": "en" },
+        { "value": "Jan. 1", "language": "en" },
+        { "value": "1 Januar", "language": "de" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["period:annual"],
+      "externalMatches": [],
+      "evidenceNote": "Point-in-time reference date grounded in Eurostat demo_gind 'Population on 1 January' and its indic_de = JAN definition."
+    },
+    {
+      "id": "period:fiscal-year",
+      "type": "period",
+      "prefLabels": [
+        { "value": "fiscal year", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "financial year", "language": "en" },
+        { "value": "fiscal-year", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["period:year"],
+      "externalMatches": [],
+      "evidenceNote": "Distinct from calendar year; never silently substitute a fiscal-year figure for a calendar-year question."
+    },
+    {
+      "id": "population:residents",
+      "type": "population",
+      "prefLabels": [
+        { "value": "residents", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "resident population", "language": "en" },
+        { "value": "de jure population", "language": "en" },
+        { "value": "usual residents", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["population:registered-voters", "population:total-population"],
+      "externalMatches": [],
+      "evidenceNote": "Population-covered concept for resident population; distinguishable from registered voters and other reference populations."
+    },
+    {
+      "id": "population:registered-voters",
+      "type": "population",
+      "prefLabels": [
+        { "value": "registered voters", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "registered voter population", "language": "en" },
+        { "value": "electorate", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["population:residents"],
+      "externalMatches": [],
+      "evidenceNote": "Population-covered concept for registered voters; never substitute for total residents."
+    },
+    {
+      "id": "population:total-population",
+      "type": "population",
+      "prefLabels": [
+        { "value": "total population", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "whole population", "language": "en" },
+        { "value": "entire population", "language": "en" },
+        { "value": "all residents", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": ["population:residents"],
+      "externalMatches": [],
+      "evidenceNote": "Population-covered concept for a complete resident population; distinct from voter or other sub-populations."
+    },
+    {
+      "id": "rowMeaning:name-rank",
+      "type": "rowMeaning",
+      "prefLabels": [
+        { "value": "name count by year", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "baby names by year", "language": "en" },
+        {
+          "value": "most popular baby names by year",
+          "language": "en",
+          "evidence": {
+            "quote": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+            "sourcePath": "description",
+            "sourceUrl": "https://open.canada.ca/data/en/dataset/d4935570-ff39-d216-3500-c8d1de513dc2",
+            "retrievedAt": "2026-12-29T02:02:41Z"
+          }
+        },
+        { "value": "one row per name, sex and year", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "What one row represents in the Nova Scotia baby-names distribution: a first-name count by year and sex, as described by the publisher."
+    },
+    {
+      "id": "rowMeaning:population-by-country-year",
+      "type": "rowMeaning",
+      "prefLabels": [
+        { "value": "population by country and year", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "one row per country and year", "language": "en" },
+        { "value": "population on 1 January by country", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "What one row represents in Eurostat demo_gind and World Bank population views: one country/year population value, as declared in the registry description."
+    },
+    {
+      "id": "rowMeaning:unemployment-rate-row",
+      "type": "rowMeaning",
+      "prefLabels": [
+        { "value": "unemployment rate observation", "language": "en" }
+      ],
+      "altLabels": [
+        { "value": "unemployment rate by period", "language": "en" },
+        { "value": "one row per period", "language": "en" }
+      ],
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "externalMatches": [],
+      "evidenceNote": "What one row represents for an unemployment-rate series: one rate observation for a period and geography, distinct from household work-intensity measures."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_nodes",
+      "description": "Search open-data metadata nodes with hybrid retrieval: BM25 lexical matching plus an independent sparse cosine over evidence-grounded ontology concept IDs, plus bounded typed graph expansion, fused with reciprocal rank fusion (k=60). Returns compact ranked hits and an opaque snapshot handle. Metadata only: never fetches source rows and never accepts URLs. Call get_node with a returned nodeId and snapshot.handle for full detail. If a later call returns snapshot-expired, call search_nodes again.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500,
+            "description": "Natural-language or concept query. Normalized with Unicode NFKC, case-folding, and non-alphanumeric splitting; no stemming or translation. Query text is sent only in this POST JSON body and is never logged, cached, placed in a URL, or stored in overlay metadata."
+          },
+          "filters": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "Optional conjunctive node filter. Values inside each array are alternatives. Applied before ranking. Omitted properties are unconstrained.",
+            "properties": {
+              "kinds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["concept", "dataset", "distribution", "field"]
+                },
+                "minItems": 1,
+                "maxItems": 4,
+                "uniqueItems": true,
+                "description": "Restrict to these node kinds."
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 64,
+                  "pattern": "^[a-z0-9][a-z0-9._-]*$"
+                },
+                "minItems": 1,
+                "maxItems": 20,
+                "uniqueItems": true,
+                "description": "Restrict to nodes from these configured catalog source IDs (for example data.gov, data.europa.eu, open.canada.ca, statcan, registry). Concept nodes have no catalog source and are excluded when this filter is present."
+              },
+              "conceptIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^(measure|dimension|unit|geography|period|population|rowMeaning):[a-z0-9-]+$"
+                },
+                "minItems": 1,
+                "maxItems": 20,
+                "uniqueItems": true,
+                "description": "Restrict to nodes having their own mapping to at least one of these concept IDs. Never satisfied by inherited dataset mappings on a distribution or by distribution mappings on a field."
+              },
+              "conceptTypes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["measure", "dimension", "unit", "geography", "period", "population", "rowMeaning"]
+                },
+                "minItems": 1,
+                "maxItems": 7,
+                "uniqueItems": true,
+                "description": "Restrict to nodes having at least one mapping of one of these concept types."
+              },
+              "mappingRelations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["same", "related", "unresolved", "not-applicable"]
+                },
+                "minItems": 1,
+                "maxItems": 4,
+                "uniqueItems": true,
+                "description": "Restrict to nodes having at least one mapping with one of these relations. Combined conjunctively with conceptIds and conceptTypes on the same node."
+              },
+              "licenceStatuses": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["confirmed-open", "unknown", "ineligible"]
+                },
+                "minItems": 1,
+                "maxItems": 3,
+                "uniqueItems": true,
+                "description": "Restrict to dataset or distribution nodes whose own licenceClaim.status is one of these values. Concept and field nodes have no own licence claim and are excluded when this filter is present."
+              },
+              "formats": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 32
+                },
+                "minItems": 1,
+                "maxItems": 20,
+                "uniqueItems": true,
+                "description": "Restrict to distribution nodes whose publisher-declared format matches one of these values under Unicode NFKC and case-folding. Nodes without a declared format are excluded."
+              },
+              "language": {
+                "type": "string",
+                "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+                "description": "Restrict to dataset, distribution, and field nodes whose declared metadata language matches this BCP 47 tag, or concept nodes whose preferred label exists in this language. Match is case-insensitive on the primary subtag and exact on later subtags."
+              }
+            }
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 10,
+            "description": "Maximum hits to return on this page. Rank is global within the ranked candidate set; the default is 10."
+          },
+          "cursor": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "description": "Opaque base64url cursor from a previous search_nodes page. Must be sent with the identical query, filters, and limit; otherwise the call fails with invalid-handle. Cursor expires with its snapshot/overlay."
+          }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_node",
+      "description": "Retrieve full detail for one node from the opaque snapshot handle returned by search_nodes: all typed direct inbound and outbound relationships, including ontology broader/narrower/related links, plus all declared and observed data mappings with provenance and explicit unresolved states. Includes field-level nodes and mappings when declared. Metadata only: never fetches source rows, accepts no URL, and performs no recursive traversal; call get_node again on returned nodeId values to traverse. Relationship lists are paged for high-degree nodes. If snapshot-expired is returned, call search_nodes again.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "nodeId": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 640,
+            "pattern": "^(concept|dataset|distribution|field):\\S+$",
+            "description": "Opaque stable node handle returned by search_nodes or get_node. Validated as untrusted input against the referenced snapshot/overlay; never an identifier to construct from a URL."
+          },
+          "snapshot": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 160,
+            "pattern": "^s1\\.[a-z0-9-]{1,64}(\\.[A-Za-z0-9_-]{22,64})?$",
+            "description": "Opaque snapshot handle from the snapshot.handle field of a search_nodes or get_node response. Combines the immutable indexed snapshot ID with an optional session metadata overlay ID. Not a URL."
+          },
+          "cursor": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "description": "Opaque base64url cursor from a previous get_node relationships.page.nextCursor. Must be sent with the identical nodeId and snapshot; otherwise the call fails with invalid-handle."
+          }
+        },
+        "required": ["nodeId", "snapshot"],
+        "additionalProperties": false
+      }
+    }
+  }
+]

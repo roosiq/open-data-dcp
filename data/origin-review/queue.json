@@ -1,0 +1,4593 @@
+{
+  "schemaVersion": 1,
+  "indexVersion": "v1",
+  "summary": {
+    "totalDatasetRecords": 813,
+    "totalDistributions": 2120,
+    "distributionsWithUrl": 2048,
+    "distributionsWithoutUrl": 72,
+    "uniqueHosts": 209,
+    "uniqueOrigins": 209,
+    "allowlistedOrigins": 38,
+    "approvedHostMatches": 37,
+    "unreviewedHosts": 172,
+    "matchedAllowlistOrigins": [
+      "https://appc.provincia.bz.it",
+      "https://astat.provincia.bz.it",
+      "https://astat.provinz.bz.it",
+      "https://data.chhs.ca.gov",
+      "https://data.cityofnewyork.us",
+      "https://data.ct.gov",
+      "https://data.nist.gov",
+      "https://data.novascotia.ca",
+      "https://data.ny.gov",
+      "https://dati.toscana.it",
+      "https://doc.statbel.fgov.be",
+      "https://donnees.montreal.ca",
+      "https://ec.europa.eu",
+      "https://geodata.scb.se",
+      "https://geoservices1.civis.bz.it",
+      "https://geoservices2.civis.bz.it",
+      "https://geoservices8.civis.bz.it",
+      "https://geoservizi.regione.liguria.it",
+      "https://irisapi.nso.gov.mt",
+      "https://naxos.getmap.gr",
+      "https://open.alberta.ca",
+      "https://open.canada.ca",
+      "https://openalex.org",
+      "https://opendata.comune.palermo.it",
+      "https://opendata.maryland.gov",
+      "https://share.scb.se",
+      "https://srvcarto.regione.liguria.it",
+      "https://ws.cso.ie",
+      "https://www.canada.ca",
+      "https://www.dati.gov.it",
+      "https://www.dati.lombardia.it",
+      "https://www.donneesquebec.ca",
+      "https://www.opendata.maggioli.cloud",
+      "https://www.provincia.bz.it",
+      "https://www.statcan.gc.ca",
+      "https://www.wikidata.org",
+      "https://www150.statcan.gc.ca"
+    ],
+    "unmatchedAllowlistOrigins": [
+      "https://api.worldbank.org"
+    ]
+  },
+  "records": [
+    {
+      "host": "www150.statcan.gc.ca",
+      "origins": [
+        "https://www150.statcan.gc.ca"
+      ],
+      "approvedOrigins": [
+        "https://www150.statcan.gc.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 275,
+      "datasetCount": 55,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Activity prior to unemployment, monthly, unadjusted for seasonality",
+        "Average usual hours and wages by selected characteristics, monthly, unadjusted for seasonality, last 5 months",
+        "Canadian passenger bus and urban transit industries, employment and compensation, by industry",
+        "Characteristics and median employment income of Canadian postsecondary graduates two years after graduation, by visible minority group, educational qualification and field of study (STEM and BHASE groupings)",
+        "Characteristics and median employment income of longitudinal cohorts of postsecondary graduates 2, 5 and 10 years after graduation, by educational qualification and field of study (STEM and BHASE groupings)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.novascotia.ca",
+      "origins": [
+        "https://data.novascotia.ca"
+      ],
+      "approvedOrigins": [
+        "https://data.novascotia.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 159,
+      "datasetCount": 42,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Age of Nominees at Time of Application",
+        "Asthma Crude Prevalence",
+        "Average Daily Counts at Adult and Youth Correctional Facilities",
+        "Chronic Obstructive Pulmonary Disease (COPD) Crude Prevalence",
+        "County Where Nominees Intend to Settle"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.donneesquebec.ca",
+      "origins": [
+        "https://www.donneesquebec.ca"
+      ],
+      "approvedOrigins": [
+        "https://www.donneesquebec.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 139,
+      "datasetCount": 27,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "2011 Quebec Deprivation Index",
+        "2016 Quebec Deprivation Index",
+        "Bacteriological quality of sites on the banks of the St. Lawrence River",
+        "Coyotes reports",
+        "Distribution areas of local populations of woodland caribou, forest ecotype, in Quebec"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "open.alberta.ca",
+      "origins": [
+        "https://open.alberta.ca"
+      ],
+      "approvedOrigins": [
+        "https://open.alberta.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 106,
+      "datasetCount": 41,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Aboriginal identity, housing suitability, condition of dwelling, number of persons per room, Indian status, area of residence, and age for the population in private households in Alberta and the Northern Alberta Development Council region (2011)",
+        "Alberta population estimates : data tables",
+        "Citizenship, immigrant status and period of immigration, age groups and sex for the population in private households of Canada, Alberta and Alberta economic regions (2011)",
+        "Employed labour force by industry (NAICS 2002), place of work status and sex for Alberta census subdivisions (2006)",
+        "Employment Insurance"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.canada.ca",
+      "origins": [
+        "https://www.canada.ca"
+      ],
+      "approvedOrigins": [
+        "https://www.canada.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 74,
+      "datasetCount": 5,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Air pollutant emissions",
+        "Extreme heat events",
+        "Human exposure to harmful substances",
+        "Nutrients in the St. Lawrence River",
+        "Temperature change in Canada"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.london.gov.uk",
+      "origins": [
+        "https://data.london.gov.uk"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 48,
+      "datasetCount": 8,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Country of Birth (Census 2011 Small Population Tables)",
+        "Country of Birth - Population Pyramid Tool",
+        "GLA Population Statistics User Group presentations",
+        "Modelled population backseries",
+        "Super Output Area Population (LSOA, MSOA), London"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "pasteur.epa.gov",
+      "origins": [
+        "https://pasteur.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 47,
+      "datasetCount": 17,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CMAQ and PCAPS predicted air quality impacts offshore emissions sources",
+        "Characterizing grassland fire activity in the Flint Hills region and air quality using satellite and ground based ambient data",
+        "Contribution of regional-scale fire events to ozone and PM2.5 air quality estimated by photochemical modeling approaches",
+        "Data for EPA’s Air QUAlity TimE Series Project (EQUATES) Version 1",
+        "Data for: Leveraging scientific community knowledge for air quality model chemistry parameterizations"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "idh-be.iowa.gov",
+      "origins": [
+        "https://idh-be.iowa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 46,
+      "datasetCount": 23,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Annual Population Estimates for State of Iowa, Cities and Counties",
+        "City Population in Iowa by County and Year",
+        "County Population in Iowa by Year",
+        "Iowa Benefit Appeal Outcomes - Lower Authority (Annual)",
+        "Iowa Local Area Unemployment & Job Openings Statistics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "idecyl.jcyl.es",
+      "origins": [
+        "https://idecyl.jcyl.es"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 45,
+      "datasetCount": 10,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Población CyL WMS",
+        "Población CyL: habitantes 2012",
+        "Población CyL: habitantes 2014",
+        "Población CyL: habitantes 2015",
+        "Población CyL: habitantes 2019"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "sedac.ciesin.columbia.edu",
+      "origins": [
+        "https://sedac.ciesin.columbia.edu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 41,
+      "datasetCount": 18,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Population Database of Mexico",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Raster Based GIS Coverage of Mexican Population",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Urban Place Time-Series Population of Mexico",
+        "Global Population Count Grid Time Series Estimates",
+        "Global Population Density Grid Time Series Estimates"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.statcan.gc.ca",
+      "origins": [
+        "https://www.statcan.gc.ca"
+      ],
+      "approvedOrigins": [
+        "https://www.statcan.gc.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 39,
+      "datasetCount": 39,
+      "sources": [
+        "open.canada.ca",
+        "registry"
+      ],
+      "sampleLabels": [
+        "Aboriginal identity, housing suitability, condition of dwelling, number of persons per room, Indian status, area of residence, and age for the population in private households in Alberta and the Northern Alberta Development Council region (2011)",
+        "Citizenship, immigrant status and period of immigration, age groups and sex for the population in private households of Canada, Alberta and Alberta economic regions (2011)",
+        "Employed labour force by industry (NAICS 2002), place of work status and sex for Alberta census subdivisions (2006)",
+        "Employment by NAICS 3 and 4 digit code for Alberta and Alberta census metropolitan areas (annual average) (1987-2013)",
+        "Employment by industry (NAICS 2 and 4 Digits) for Alberta and for Alberta's 14 regional economic indicator regions (annual average) (2006 - 2010)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.nist.gov",
+      "origins": [
+        "https://data.nist.gov"
+      ],
+      "approvedOrigins": [
+        "https://data.nist.gov"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 38,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "U.S. population data for human identification markers"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.opendata.maggioli.cloud",
+      "origins": [
+        "https://www.opendata.maggioli.cloud"
+      ],
+      "approvedOrigins": [
+        "https://www.opendata.maggioli.cloud"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 34,
+      "datasetCount": 34,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Comune Orbassano - Tassi Popolazione Residente",
+        "Comune di Albenga - Tassi Popolazione Residente",
+        "Comune di Albiate - Popolazione Residente",
+        "Comune di Albiate - Tassi Popolazione Residente",
+        "Comune di Altamura - Conteggio Popolazione"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.cityofnewyork.us",
+      "origins": [
+        "https://data.cityofnewyork.us"
+      ],
+      "approvedOrigins": [
+        "https://data.cityofnewyork.us"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 31,
+      "datasetCount": 8,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "2040 Population Projection Tables",
+        "Air Quality and Health Impacts",
+        "Directory Of Homeless Population By Year",
+        "Directory Of Unsheltered Street Homeless To General Population Ratio 2009",
+        "Directory Of Unsheltered Street Homeless To General Population Ratio 2012"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dati.toscana.it",
+      "origins": [
+        "https://dati.toscana.it"
+      ],
+      "approvedOrigins": [
+        "https://dati.toscana.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 30,
+      "datasetCount": 8,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Comune Calcinaia - Popolazione Residente",
+        "Comune di Bientina - Popolazione Residente",
+        "Comune di Buti- Popolazione Residente Fasce Età",
+        "Comune di Capannoli - Popolazione Residente",
+        "Comune di Chianni - Popolazione Residente"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geohub.oregon.gov",
+      "origins": [
+        "https://geohub.oregon.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 30,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Maintenance Area Carbon Monoxide",
+        "Air Quality Maintenance Area Ozone",
+        "Air Quality Maintenance Area Particulate Matter"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "doi.org",
+      "origins": [
+        "https://doi.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 27,
+      "datasetCount": 27,
+      "sources": [
+        "data.gov",
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Atmospheric deposition analysis generated by interpolation of model and observations (ADAGIO)",
+        "Climate Change Impacts on Air Quality and Human Health",
+        "Data for: Leveraging scientific community knowledge for air quality model chemistry parameterizations",
+        "Ecosystem Sites, Gaseous Nitrogen and Sulphur Species, Oil Sands Region",
+        "Exploratory Spatial Data Approach to Identify the Context of Unemployment-Crime Linkages in Virginia, 1995-2000"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.fr.ch",
+      "origins": [
+        "https://opendata.fr.ch"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 27,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Population dite légale par commune, dès 1980",
+        "Population résidante par commune, de 1900 à 2000",
+        "Population résidante, puis résidante permanente, dès 1900"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "diffusion.mffp.gouv.qc.ca",
+      "origins": [
+        "https://diffusion.mffp.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 26,
+      "datasetCount": 4,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Distribution areas of local populations of woodland caribou, forest ecotype, in Quebec",
+        "Invasive exotic aquatic fauna in Quebec",
+        "Original ecoforest map and current inventory results",
+        "Wood Production Intensification Area (AIPL)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "alpha-ons-geoportal.hub.arcgis.com",
+      "origins": [
+        "https://alpha-ons-geoportal.hub.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 20,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "2001 Output Area (Population Weighted Centroid)",
+        "2021 Output Area (Population Weighted Centroid)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "cartes.inspq.qc.ca",
+      "origins": [
+        "https://cartes.inspq.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 20,
+      "datasetCount": 6,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "2011 Quebec Deprivation Index",
+        "2016 Quebec Deprivation Index",
+        "Mapping the current and future distribution of Ixodes scapularis ticks in Quebec according to climate change",
+        "Quebec Deprivation Index 2021",
+        "Urban heat/freshness islands and surface temperature 2012"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "cmr.earthdata.nasa.gov",
+      "origins": [
+        "https://cmr.earthdata.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 18,
+      "datasetCount": 17,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Population Database of Mexico",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Raster Based GIS Coverage of Mexican Population",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Urban Place Time-Series Population of Mexico",
+        "Gridded Population of the World, Version 4 (GPWv4): Administrative Unit Center Points with Population Estimates"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ct.gov",
+      "origins": [
+        "https://data.ct.gov"
+      ],
+      "approvedOrigins": [
+        "https://data.ct.gov"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 18,
+      "datasetCount": 6,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Connecticut Town Population Projections, 2015-2025",
+        "Connecticut Town Population Projections, 2015-2040",
+        "Correctional Facility Daily Population Count By Facility",
+        "Historic Connecticut Unemployment Claims",
+        "Local Area Unemployment Statistics"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "donnees.montreal.ca",
+      "origins": [
+        "https://donnees.montreal.ca"
+      ],
+      "approvedOrigins": [
+        "https://donnees.montreal.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 18,
+      "datasetCount": 3,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Coyotes reports",
+        "Municipal elections - Electoral districts",
+        "Reporting of environmentally harmful events"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.maryland.gov",
+      "origins": [
+        "https://opendata.maryland.gov"
+      ],
+      "approvedOrigins": [
+        "https://opendata.maryland.gov"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 18,
+      "datasetCount": 6,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Maryland Historical and Projected Household Population,1970-2045",
+        "Maryland Historical and Projected Population by Jurisdiction",
+        "Maryland Resident Population Per Square Mile, 2010-2025",
+        "Maryland Veterans Unemployment Rate - 2009 to Present",
+        "Maryland and Jurisdictions Population Estimates 2020-2025"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "stqc380donopppdtce01.blob.core.windows.net",
+      "origins": [
+        "https://stqc380donopppdtce01.blob.core.windows.net"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 18,
+      "datasetCount": 3,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Bacteriological quality of sites on the banks of the St. Lawrence River",
+        "Monitoring of contaminants of emerging interest in surface water",
+        "Monitoring the quality of river and river water"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "search.earthdata.nasa.gov",
+      "origins": [
+        "https://search.earthdata.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 17,
+      "datasetCount": 17,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Population Database of Mexico",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Raster Based GIS Coverage of Mexican Population",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Urban Place Time-Series Population of Mexico",
+        "Gridded Population of the World, Version 4 (GPWv4): Administrative Unit Center Points with Population Estimates"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata-townofchapelhill.hub.arcgis.com",
+      "origins": [
+        "https://opendata-townofchapelhill.hub.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 16,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Local Air Quality",
+        "Local Air Quality CHPL 211297"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "ws.cso.ie",
+      "origins": [
+        "https://ws.cso.ie"
+      ],
+      "approvedOrigins": [
+        "https://ws.cso.ie"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 16,
+      "datasetCount": 4,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "FY104 - Components of Population Change 2016 to 2022",
+        "SIA88 - Population Decile Distribution",
+        "SIA89 - Population Decile Distribution",
+        "SIA94 - Population Decile Distribution"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ferndalemi.gov",
+      "origins": [
+        "https://data.ferndalemi.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 15,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Population Under 18",
+        "Population Under 5",
+        "Total Population"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "diffusion.mern.gouv.qc.ca",
+      "origins": [
+        "https://diffusion.mern.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 15,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Topographic maps on a scale of 1/100,000"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.dati.lombardia.it",
+      "origins": [
+        "https://www.dati.lombardia.it"
+      ],
+      "approvedOrigins": [
+        "https://www.dati.lombardia.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 15,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "CITTA METROPOLITANA MILANO - 2019 Popolazione residente popolazione e superficie legale al 31.12",
+        "CITTA METROPOLITANA MILANO - Popolazione residente al 31-12-2017 popolazione legale e superficie",
+        "CITTA METROPOLITANA MILANO - Popolazione residente al 31-12-2018 popolazione legale e superficie"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.geoportal.rlp.de",
+      "origins": [
+        "https://www.geoportal.rlp.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 14,
+      "datasetCount": 14,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Bevölkerungsstand 2023 - Bevölkerung 65 Jahre und älter, Anteil in % - OGC API Features",
+        "Bevölkerungsstand 2023 - Bevölkerung 65 Jahre und älter, Veränderung gegenüber 2003 in % - OGC API Features",
+        "Bevölkerungsstand 2023 - Bevölkerung 80 Jahre und älter, Veränderung gegenüber 2003 in % - OGC API Features",
+        "Bevölkerungsstand 2023 - Bevölkerung 80 Jahre und älter, Veränderung gegenüber 2013 in % - OGC API Features",
+        "Bevölkerungsstand 2023 - Bevölkerung unter 20 Jahre, Veränderung gegenüber 2003 in % - OGC API Features"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ny.gov",
+      "origins": [
+        "https://data.ny.gov"
+      ],
+      "approvedOrigins": [
+        "https://data.ny.gov"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 12,
+      "datasetCount": 4,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Local Area Unemployment Statistics (LAUS), Seasonally Adjusted Data: Beginning 1976",
+        "Unemployment Insurance Beneficiaries and Benefit Amounts Paid: Beginning 2001",
+        "Unemployment Insurance Initial Claims By Region By Month: Beginning 2003",
+        "Unemployment Insurance Initial Claims Statewide By Month: Beginning 1971"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.dresden.de",
+      "origins": [
+        "https://opendata.dresden.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 12,
+      "datasetCount": 12,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Einwohner - Bevölkerungsbewegung (MD1) 2006ff.: Dresden, Vorläufige natürliche Bevölkerungsbewegung, Eheschließungen, Scheidungen, Geborene, Gestorbene, Quartalszahlen",
+        "Einwohner Geborene (MD1.2.1) 2013 (OD_Bevölkerung) ab Stadtteil",
+        "Einwohner Geborene (MD1.2.1) 2015 (OD_Bevölkerung) ab Stadtteil",
+        "Einwohner Geborene (MD1.2.1) 2016 (OD_Bevölkerung) ab Stadtteil",
+        "Einwohner Geborene (MD1.2.1) 2018 (OD_Bevölkerung) ab Stadtteil"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "scholar.google.com",
+      "origins": [
+        "https://scholar.google.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 12,
+      "datasetCount": 12,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Population Database of Mexico",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Raster Based GIS Coverage of Mexican Population",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Urban Place Time-Series Population of Mexico",
+        "Global Population Count Grid Time Series Estimates",
+        "Global Population Density Grid Time Series Estimates"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data-donnees.az.ec.gc.ca",
+      "origins": [
+        "https://data-donnees.az.ec.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 11,
+      "datasetCount": 5,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Atmospheric deposition analysis generated by interpolation of model and observations (ADAGIO)",
+        "Ecosystem Sites, Gaseous Nitrogen and Sulphur Species, Oil Sands Region",
+        "Microbial and cyanobacterial communities in Lake of the Woods",
+        "North American Breeding Bird Survey: Population trends and annual indices, data-version 2025",
+        "Regional-scale ambient concentrations and dry and wet deposition for 27 particulate elements, Oil Sands Region"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data-donnees.ec.gc.ca",
+      "origins": [
+        "https://data-donnees.ec.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 5,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Canada's Air Pollutant Emissions Inventory",
+        "Ground-Level Ozone",
+        "Major Ions",
+        "Passive ammonia (NH3) monitoring in Canada",
+        "Snow, Oil Sands Region"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "hudgis-hud.opendata.arcgis.com",
+      "origins": [
+        "https://hudgis-hud.opendata.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "ZIP Code Population Weighted Centroids"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "irma.nps.gov",
+      "origins": [
+        "https://irma.nps.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Data From Station AK06, Bettles, Alaska, 2008-2015"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "mrnf.gouv.qc.ca",
+      "origins": [
+        "https://mrnf.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Original ecoforest map and current inventory results",
+        "Wood Production Intensification Area (AIPL)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.ruhr",
+      "origins": [
+        "https://opendata.ruhr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 7,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "2020_Bevölkerung_Geschlecht_Nation_RE",
+        "2021_Bevölkerung_Geschlecht_Nation_RE",
+        "2022_Bevölkerung_Geschlecht_Nation_RE",
+        "2023_Bevölkerung_Alter_Stadtteile_RE",
+        "2024_Bevölkerung_Geschlecht_Nation_RE"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.inspq.qc.ca",
+      "origins": [
+        "https://www.inspq.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 10,
+      "datasetCount": 6,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "2011 Quebec Deprivation Index",
+        "2016 Quebec Deprivation Index",
+        "Mapping the current and future distribution of Ixodes scapularis ticks in Quebec according to climate change",
+        "Quebec Deprivation Index 2021",
+        "Urban heat/freshness islands and surface temperature 2012"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "asdc.larc.nasa.gov",
+      "origins": [
+        "https://asdc.larc.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 9,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Low Cost Sensors AQ Pakistan Air Quality Initiative Data",
+        "NARSTO Pacific 2001 Air Quality Study (PAC2001) Golden Ears Gaseous and Particulate Matter (PM) Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.mo.gov",
+      "origins": [
+        "https://data.mo.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 9,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Missouri Monthly Unemployment Claims By Ethnicity",
+        "Missouri Monthly Unemployment Claims By Industry",
+        "Missourians Receiving Unemployment Benefits"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.data.va.gov",
+      "origins": [
+        "https://www.data.va.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 9,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Estimated U.S. Population 1776 to 2026",
+        "Veteran Population by State: FY2026"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geohub.saskatchewan.ca",
+      "origins": [
+        "https://geohub.saskatchewan.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 8,
+      "datasetCount": 8,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Historical Ambient Air Quality Raw - Buffalo Narrows",
+        "Historical Ambient Air Quality Raw - Estevan",
+        "Historical Ambient Air Quality Raw - Regina",
+        "Historical Ambient Air Quality Raw - Saskatoon",
+        "Historical Ambient Air Quality Raw - Swift Current"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "gnb.socrata.com",
+      "origins": [
+        "https://gnb.socrata.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 8,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "NB Top 20 Popular Baby Names 1980-2018"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.dc.gov",
+      "origins": [
+        "https://opendata.dc.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 8,
+      "datasetCount": 4,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality History",
+        "Air Quality Purple Air Sensors",
+        "Population and Employment Forecasts",
+        "Report on Air Quality Trends in the District of Columbia"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.opendata76.fr",
+      "origins": [
+        "https://www.opendata76.fr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 8,
+      "datasetCount": 4,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Carte_projection_population_2040_par_UTAS76",
+        "Carte_projection_population_2050_par_UTAS76",
+        "Carte_projection_population_2060_par_UTAS76",
+        "Cartes_projection_population_CD76_UTAS_2020a2060"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.chhs.ca.gov",
+      "origins": [
+        "https://data.chhs.ca.gov"
+      ],
+      "approvedOrigins": [
+        "https://data.chhs.ca.gov"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 7,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "California Population Estimates by Age/Race_Ethnicity/Sex at local health jurisdiction level",
+        "Most Popular Baby Names"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geo.environnement.gouv.qc.ca",
+      "origins": [
+        "https://geo.environnement.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 7,
+      "datasetCount": 3,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Bacteriological quality of sites on the banks of the St. Lawrence River",
+        "Monitoring the quality of river and river water",
+        "Occurrence of species in a precarious situation"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoegl.msp.gouv.qc.ca",
+      "origins": [
+        "https://geoegl.msp.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 7,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "History of civil security events - Archives"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.comune.palermo.it",
+      "origins": [
+        "https://opendata.comune.palermo.it"
+      ],
+      "approvedOrigins": [
+        "https://opendata.comune.palermo.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 7,
+      "datasetCount": 6,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "MOVIMENTO E CALCOLO DELLA POPOLAZIONE RESIDENTE 2009 - 2010",
+        "POPOLAZIONE RESIDENTE AI CENSIMENTI 1861 - 2011",
+        "POPOLAZIONE RESIDENTE AI CENSIMENTI 1981 - 2011",
+        "XIV CENSIMENTO GENERALE DELLA POPOLAZIONE-ISTRUZIONE",
+        "XIV CENSIMENTO GENERALE DELLA POPOLAZIONE-POPOLAZIONE RESIDENTE ATTIVA"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "service.pdok.nl",
+      "origins": [
+        "https://service.pdok.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 7,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "CBS Bevolkingskernen 2021 WFS",
+        "Population Distribution (INSPIRE geharmoniseerd) ATOM",
+        "Population Distribution NL"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "agriculture.canada.ca",
+      "origins": [
+        "https://agriculture.canada.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Agri-Environmental Indicators (AEI)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "ckan.openig.org",
+      "origins": [
+        "https://ckan.openig.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Distribution fine de la population Région Occitanie (2018)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "maps2.dcgis.dc.gov",
+      "origins": [
+        "https://maps2.dcgis.dc.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality History",
+        "Air Quality Purple Air Sensors",
+        "Population and Employment Forecasts"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "naxos.getmap.gr",
+      "origins": [
+        "https://naxos.getmap.gr"
+      ],
+      "approvedOrigins": [
+        "https://naxos.getmap.gr"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 6,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Δείκτης ανεργίας (Οικονομικά Ενεργοί/ Πληθυσμό)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "numerique.brocaslesforges.fr",
+      "origins": [
+        "https://numerique.brocaslesforges.fr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "ALLOCATIONS - Population_couverte_APL",
+        "ALLOCATIONS - Population_couverte_RSA_et_RPC",
+        "POPULATION - Diplomes"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.cbs.nl",
+      "origins": [
+        "https://opendata.cbs.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Population dynamics; month and year",
+        "Population; key figures",
+        "Population; key figures, 1950-2022"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "openmaps.gov.bc.ca",
+      "origins": [
+        "https://openmaps.gov.bc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "BC Environmental Monitoring Locations",
+        "Environmental Monitoring Data System (EnMoDS) Spatial Sampling Location Groups"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "publish.data.ca.gov",
+      "origins": [
+        "https://publish.data.ca.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 5,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Civilian Unemployment Rate for US and California",
+        "Labor Force Participation Rate: US and California, Seasonally Adjusted",
+        "Local Area Unemployment Statistics (LAUS)",
+        "Local Area Unemployment Statistics (LAUS), Annual Average",
+        "Unemployment Rate by Age Groups"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.earthdata.nasa.gov",
+      "origins": [
+        "https://www.earthdata.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 5,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Population Database of Mexico",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Raster Based GIS Coverage of Mexican Population",
+        "Georeferenced Population Datasets of Mexico (GEO-MEX): Urban Place Time-Series Population of Mexico",
+        "Millennium Ecosystem Assessment: MA Population",
+        "NARSTO Pacific 2001 Air Quality Study (PAC2001) Golden Ears Gaseous and Particulate Matter (PM) Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.ssa.gov",
+      "origins": [
+        "https://www.ssa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 6,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Baby Names from Social Security Card Applications - National Data",
+        "Baby Names from Social Security Card Applications - State and District of Columbia Data",
+        "Baby Names from Social Security Card Applications - Territory Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "catalogue.data.gov.bc.ca",
+      "origins": [
+        "https://catalogue.data.gov.bc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 3,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Air Quality and Climate Monitoring: Verified Hourly Air Quality and Meteorological Data",
+        "BC Environmental Monitoring Locations",
+        "Environmental Monitoring Data System (EnMoDS) Spatial Sampling Location Groups"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data-seattlecitygis.opendata.arcgis.com",
+      "origins": [
+        "https://data-seattlecitygis.opendata.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "2010 Census Tract Seattle - Population Statistics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dipcas.opendatasoft.com",
+      "origins": [
+        "https://dipcas.opendatasoft.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Núcleos de población"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "docs.google.com",
+      "origins": [
+        "https://docs.google.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "PICC Popolazione Studio Coorte Prospettica",
+        "POPOLAZIONE SCOLASTICA a.s. 2018/2019",
+        "POPOLAZIONE SCOLASTICA a.s. 2021 - 2022"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "open-geography-portalx-ons.hub.arcgis.com",
+      "origins": [
+        "https://open-geography-portalx-ons.hub.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Enumeration Districts (1971) EW Population Weighted Centroids"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.camden.gov.uk",
+      "origins": [
+        "https://opendata.camden.gov.uk"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Camden Demographics - Population Segmentation Supplementary Analysis 2015",
+        "Camden Population Segmentation by Ward, 2012",
+        "What Is The Population Guide"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services2.arcgis.com",
+      "origins": [
+        "https://services2.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 5,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Local Air Quality",
+        "Local Air Quality CHPL 211297",
+        "Population Under 18",
+        "Population Under 5",
+        "Total Population"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.epa.gov",
+      "origins": [
+        "https://www.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 5,
+      "datasetCount": 5,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality System (AQS)",
+        "Regional Air Quality Data",
+        "Sensitivity of Air Quality to Vehicle Ammonia Emissions in the United States",
+        "Web page with Air Quality System (AQS) ambient observation files",
+        "Web page with links to air quality and emissions data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "arcg.is",
+      "origins": [
+        "https://arcg.is"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 4,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Bacteriological quality of sites on the banks of the St. Lawrence River",
+        "Invasive exotic aquatic fauna in Quebec",
+        "Monitoring of contaminants of emerging interest in surface water",
+        "Monitoring the quality of river and river water"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "datosabiertos.diputacionalicante.es",
+      "origins": [
+        "https://datosabiertos.diputacionalicante.es"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Núcleos de población"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geos.sazp.sk",
+      "origins": [
+        "https://geos.sazp.sk"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Počet obyvateľov v pred- a poproduktívnom veku a index starnutia obyvateľstva [Atlas krajiny Slovenskej republiky]"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "maps-cartes.ec.gc.ca",
+      "origins": [
+        "https://maps-cartes.ec.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Canada's conserved areas – Interactive map"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "sdi.eea.europa.eu",
+      "origins": [
+        "https://sdi.eea.europa.eu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "LandScan Global Population Database 2008 adjusted to the LEAC grid",
+        "LandScan Global Population Database 2012"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services.arcgis.com",
+      "origins": [
+        "https://services.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 4,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "2010 Census Tract Seattle - Population Statistics",
+        "5.13 Unemployment Rate (summary)",
+        "Air Quality Flags Program, U.S., 2017, EPA/OAR/OAQPS/OID",
+        "ZIP Code Population Weighted Centroids"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "share.scb.se",
+      "origins": [
+        "https://share.scb.se"
+      ],
+      "approvedOrigins": [
+        "https://share.scb.se"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 4,
+      "datasetCount": 4,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "PD.Befolkningsfördelning.5årsklasser",
+        "PD.Befolkningsfördelning.5årsklasser.Atom",
+        "PD.Befolkningsfördelning.Kön.Atom",
+        "PD.Befolkningsfördelning.Totalbefolkning.Atom"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.bfs.admin.ch",
+      "origins": [
+        "https://www.bfs.admin.ch"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Bevölkerung",
+        "Szenarien zur Bevölkerungsentwicklung der Schweiz 2025-2055 - Bevölkerungswachstum und Bevölkerungsindikatoren nach Szenario-Variante"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.data.corsica",
+      "origins": [
+        "https://www.data.corsica"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 4,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Exposition Populations Corse 2016"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.provincia.bz.it",
+      "origins": [
+        "https://www.provincia.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://www.provincia.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 4,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)",
+        "Popolazione ufficiale"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "api.pdok.nl",
+      "origins": [
+        "https://api.pdok.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "CBS Bevolkingskernen 2011 OGC API Features",
+        "CBS Bevolkingskernen 2021 OGC API Features",
+        "Population Distribution NL"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "appc.provincia.bz.it",
+      "origins": [
+        "https://appc.provincia.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://appc.provincia.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Servizi OGC PC Popolazione"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "aqs.epa.gov",
+      "origins": [
+        "https://aqs.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality System (AQS) ambient observations: 2007 PM2.5",
+        "Air Quality System (AQS) ambient observations: 2008 PM2.5",
+        "Air Quality System (AQS) ambient observations: Lead"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.austintexas.gov",
+      "origins": [
+        "https://data.austintexas.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "COA Population by Age and Sex"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.cityofchicago.org",
+      "origins": [
+        "https://data.cityofchicago.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Population by 2010 Census Block"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.kingcounty.gov",
+      "origins": [
+        "https://data.kingcounty.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Unincorporated King County Population, 2000 - 2010"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ornldaac.earthdata.nasa.gov",
+      "origins": [
+        "https://data.ornldaac.earthdata.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "ISLSCP II Global Population of the World"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.wa.gov",
+      "origins": [
+        "https://data.wa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Washington State Population Forecast and Components of Change"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "doc.statbel.fgov.be",
+      "origins": [
+        "https://doc.statbel.fgov.be"
+      ],
+      "approvedOrigins": [
+        "https://doc.statbel.fgov.be"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Bevölkerungsaussichten 1976 - 2000 (Das Königreich)",
+        "Bevölkerungsaussichten 1976 - 2000 (Region Brüssel-Hauptstadt)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dq-prd-bucket1.s3.ca-central-1.amazonaws.com",
+      "origins": [
+        "https://dq-prd-bucket1.s3.ca-central-1.amazonaws.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Quebec Deprivation Index 2021",
+        "Urban heat/freshness islands, temperature differences and urban heat island intensity index 2013-2014"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "experience.arcgis.com",
+      "origins": [
+        "https://experience.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov",
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Application of current weather conditions",
+        "Current Weather Conditions App",
+        "Low Cost Sensors AQ Pakistan Air Quality Initiative Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "files.ontario.ca",
+      "origins": [
+        "https://files.ontario.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Air Quality Alerts"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geodata.scb.se",
+      "origins": [
+        "https://geodata.scb.se"
+      ],
+      "approvedOrigins": [
+        "https://geodata.scb.se"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "PD.Befolkningsfördelning.5årsklasser"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geomap.reteunitaria.piemonte.it",
+      "origins": [
+        "https://geomap.reteunitaria.piemonte.it"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Dati statistici - Circoscrizioni - Popolazione residente",
+        "Dati statistici - Zone Statistiche - Popolazione residente"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoservices2.civis.bz.it",
+      "origins": [
+        "https://geoservices2.civis.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://geoservices2.civis.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Servizi OGC PC Popolazione"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "github.com",
+      "origins": [
+        "https://github.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu",
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)",
+        "Low Cost Sensors AQ Pakistan Air Quality Initiative Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "indicators-map.canada.ca",
+      "origins": [
+        "https://indicators-map.canada.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Canada's conserved areas – Interactive map"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.cityofathens.gr",
+      "origins": [
+        "https://opendata.cityofathens.gr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "WiFi Πληθυσμιακή Συγκέντρωση — Θέατρο Κολωνού",
+        "WiFi Πληθυσμιακή Συγκέντρωση — Πλατεία Κυπρίων Εθνομαρτύρων",
+        "WiFi Πληθυσμιακή Συγκέντρωση — Πλατεία Ρώμης"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.levoca.sk",
+      "origins": [
+        "https://opendata.levoca.sk"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "OE04_Evidencia obyvateľov"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services8.arcgis.com",
+      "origins": [
+        "https://services8.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 3,
+      "datasetCount": 3,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Maintenance Area Carbon Monoxide",
+        "Air Quality Maintenance Area Ozone",
+        "Air Quality Maintenance Area Particulate Matter"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "acdisc.gesdisc.eosdis.nasa.gov",
+      "origins": [
+        "https://acdisc.gesdisc.eosdis.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "astat.provincia.bz.it",
+      "origins": [
+        "https://astat.provincia.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://astat.provincia.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Popolazione ufficiale"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "astat.provinz.bz.it",
+      "origins": [
+        "https://astat.provinz.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://astat.provinz.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Popolazione ufficiale"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "beta.sedac.ciesin.columbia.edu",
+      "origins": [
+        "https://beta.sedac.ciesin.columbia.edu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Gridded Population of the World, Version 4 (GPWv4): Population Count Adjusted to Match 2015 Revision of UN WPP Country Totals",
+        "Gridded Population of the World, Version 4 (GPWv4): Population Density"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "catalog.data.gov",
+      "origins": [
+        "https://catalog.data.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Data.gov catalog (US federal, state, local, tribal)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "ckan.datenplattform.heidelberg.de",
+      "origins": [
+        "https://ckan.datenplattform.heidelberg.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Statistisches Jahrbuch Heidelberg_Kapitel Bevölkerung"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "coms.api.gov.bc.ca",
+      "origins": [
+        "https://coms.api.gov.bc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Environmental Monitoring Data System (EnMoDS) Spatial Sampling Location Groups"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dam-api.bfs.admin.ch",
+      "origins": [
+        "https://dam-api.bfs.admin.ch"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Bevölkerung"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.cnra.ca.gov",
+      "origins": [
+        "https://data.cnra.ca.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Waterfowl Breeding Population - California - 1992-2022"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.europa.eu",
+      "origins": [
+        "https://data.europa.eu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "data.europa.eu catalog (EU and national portals)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ok.gov",
+      "origins": [
+        "https://data.ok.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Monitor Compliance"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.ontario.ca",
+      "origins": [
+        "https://data.ontario.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Air Quality Alerts"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.worldbank.org",
+      "origins": [
+        "https://data.worldbank.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "GDP per capita (current US$)",
+        "Population, total"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dataworks.siouxfalls.gov",
+      "origins": [
+        "https://dataworks.siouxfalls.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Metrics - Total Population",
+        "Metrics - Unemployment Rate"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "datos.alcobendas.org",
+      "origins": [
+        "https://datos.alcobendas.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Población actual"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "donnees.ec.gc.ca",
+      "origins": [
+        "https://donnees.ec.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Snow, Oil Sands Region"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "ec.europa.eu",
+      "origins": [
+        "https://ec.europa.eu"
+      ],
+      "approvedOrigins": [
+        "https://ec.europa.eu"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu",
+        "registry"
+      ],
+      "sampleLabels": [
+        "Population Distribution NL",
+        "Population on 1 January (demo_gind)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "forum.earthdata.nasa.gov",
+      "origins": [
+        "https://forum.earthdata.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Puget Sound porpoise population - Estimates of harbor porpoise population size in the main basin of Puget Sound",
+        "Rapid Population Collapse of a Key Marine Predator in the Northern Antarctic Peninsula - Antarctic Fur Seal Population Dynamics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geodata.cbs.nl",
+      "origins": [
+        "https://geodata.cbs.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Population Distribution NL"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoportal.gov.mb.ca",
+      "origins": [
+        "https://geoportal.gov.mb.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Application of current weather conditions",
+        "Current Weather Conditions App"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoservices1.civis.bz.it",
+      "origins": [
+        "https://geoservices1.civis.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://geoservices1.civis.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Popolazione ufficiale"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoservices8.civis.bz.it",
+      "origins": [
+        "https://geoservices8.civis.bz.it"
+      ],
+      "approvedOrigins": [
+        "https://geoservices8.civis.bz.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "INSPIRE - Distribuzione della popolazione (Population distribution — demography)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoservizi.regione.liguria.it",
+      "origins": [
+        "https://geoservizi.regione.liguria.it"
+      ],
+      "approvedOrigins": [
+        "https://geoservizi.regione.liguria.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "gis.siouxfalls.gov",
+      "origins": [
+        "https://gis.siouxfalls.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Metrics - Total Population",
+        "Metrics - Unemployment Rate"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "haleconnect.com",
+      "origins": [
+        "https://haleconnect.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "PD.Total_and_Maltese_population-Locality_LAU2"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "irisapi.nso.gov.mt",
+      "origins": [
+        "https://irisapi.nso.gov.mt"
+      ],
+      "approvedOrigins": [
+        "https://irisapi.nso.gov.mt"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Population and employment (Annual)",
+        "Population and employment (Quarterly)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "louisville-metro-opendata-lojic.hub.arcgis.com",
+      "origins": [
+        "https://louisville-metro-opendata-lojic.hub.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Louisville Metro KY - APCD Air Quality Index Data",
+        "Louisville Metro KY - Local Air Quality API"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "open.canada.ca",
+      "origins": [
+        "https://open.canada.ca"
+      ],
+      "approvedOrigins": [
+        "https://open.canada.ca"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Open Government catalogue (open.canada.ca)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "open.yukon.ca",
+      "origins": [
+        "https://open.yukon.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Plans and Reports - Arctic Grayling Population Assessments"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "oui.doleta.gov",
+      "origins": [
+        "https://oui.doleta.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Comparison of State Unemployment Insurance (UI) Laws",
+        "Income Expense Analysis, Unemployment Compensation Fund, Clearing Account (ETA-8415)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "publications.msss.gouv.qc.ca",
+      "origins": [
+        "https://publications.msss.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "M02 map files of installations and establishments"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "origins": [
+        "https://raw.githubusercontent.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "popolazione"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services-eu1.arcgis.com",
+      "origins": [
+        "https://services-eu1.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "2001 Output Area (Population Weighted Centroid)",
+        "2021 Output Area (Population Weighted Centroid)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services1.arcgis.com",
+      "origins": [
+        "https://services1.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu",
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Enumeration Districts (1971) EW Population Weighted Centroids",
+        "Louisville Metro KY - APCD Air Quality Index Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services3.arcgis.com",
+      "origins": [
+        "https://services3.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Monitoring of contaminants of emerging interest in surface water",
+        "RSQAQ - Hourly Air Quality Index (real time)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "servicesmatriciels.mern.gouv.qc.ca",
+      "origins": [
+        "https://servicesmatriciels.mern.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Topographic maps on a scale of 1/100,000"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.arcgis.com",
+      "origins": [
+        "https://www.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.europa.eu",
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Population Weighted Centroids Guidance",
+        "ZIP Code Population Weighted Centroids"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.bls.gov",
+      "origins": [
+        "https://www.bls.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "County Unemployment Rates",
+        "Local Area Unemployment Statistics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.fisheries.noaa.gov",
+      "origins": [
+        "https://www.fisheries.noaa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Puget Sound porpoise population - Estimates of harbor porpoise population size in the main basin of Puget Sound",
+        "Rapid Population Collapse of a Key Marine Predator in the Northern Antarctic Peninsula - Antarctic Fur Seal Population Dynamics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.foretouverte.gouv.qc.ca",
+      "origins": [
+        "https://www.foretouverte.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 2,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Original ecoforest map and current inventory results",
+        "Wood Production Intensification Area (AIPL)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.pxweb.bfs.admin.ch",
+      "origins": [
+        "https://www.pxweb.bfs.admin.ch"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 2,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Szenarien zur Bevölkerungsentwicklung der Schweiz 2025-2055 - Bevölkerungswachstum und Bevölkerungsindikatoren nach Szenario-Variante"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "acdisc.gsfc.nasa.gov",
+      "origins": [
+        "https://acdisc.gsfc.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "api.datacite.org",
+      "origins": [
+        "https://api.datacite.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Research datasets (DataCite DOIs)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "api.eia.gov",
+      "origins": [
+        "https://api.eia.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "State Energy Data System (SEDS) : Population Application Programming Interface (API)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "api.smartdatanet.it",
+      "origins": [
+        "https://api.smartdatanet.it"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "StaTÒmetro - Andamento della popolazione scolastica"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "api.transparency.treasury.gov",
+      "origins": [
+        "https://api.transparency.treasury.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Unemployment Trust Funds Quarterly Yields"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "beta.ciesin.columbia.edu",
+      "origins": [
+        "https://beta.ciesin.columbia.edu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Gridded Population of the World, Version 4 (GPWv4): Administrative Unit Center Points with Population Estimates"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "car.gsfc.nasa.gov",
+      "origins": [
+        "https://car.gsfc.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "carte-indicateurs.canada.ca",
+      "origins": [
+        "https://carte-indicateurs.canada.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Canada's conserved areas – Interactive map"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "cdn-contenu.quebec.ca",
+      "origins": [
+        "https://cdn-contenu.quebec.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Original ecoforest map and current inventory results"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "crd-data-donnees-rdc.ec.gc.ca",
+      "origins": [
+        "https://crd-data-donnees-rdc.ec.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Ground-based remote sensing observations of total column mixing ratios of carbon dioxide, methane and carbon monoxide collected in the Greater Toronto Area from 2019 to 2024"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "daac.ornl.gov",
+      "origins": [
+        "https://daac.ornl.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "ISLSCP II Global Population of the World"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.gov.gr",
+      "origins": [
+        "https://data.gov.gr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Δείκτης ανεργίας (Οικονομικά Ενεργοί/ Πληθυσμό)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.tempe.gov",
+      "origins": [
+        "https://data.tempe.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "5.13 Unemployment Rate (summary)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "data.usgs.gov",
+      "origins": [
+        "https://data.usgs.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Select Population Infrastructure Attributes: Population Density from U.S. Block-Level Population Density Rasters for 1990"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "disc.gsfc.nasa.gov",
+      "origins": [
+        "https://disc.gsfc.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "docs.airnowapi.org",
+      "origins": [
+        "https://docs.airnowapi.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "AirNow Real Time Air Quality REST API"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "docserver.gesdisc.eosdis.nasa.gov",
+      "origins": [
+        "https://docserver.gesdisc.eosdis.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CAR Discover AQ Air Quality L1 V1 (CAR_DISCOVERAQ_L1C)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "donnees-data.asc-csa.gc.ca",
+      "origins": [
+        "https://donnees-data.asc-csa.gc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Measurements of Pollution in the Troposphere - MOPITT"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "drive.google.com",
+      "origins": [
+        "https://drive.google.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Data for EPA’s Air QUAlity TimE Series Project (EQUATES) Version 1"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "dx.doi.org",
+      "origins": [
+        "https://dx.doi.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Additional benefits of federal air quality rules: model estimates of controllable biogenic secondary organic aerosol"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "epa.maps.arcgis.com",
+      "origins": [
+        "https://epa.maps.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Flags Program, U.S., 2017, EPA/OAR/OAQPS/OID"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "gaftp.epa.gov",
+      "origins": [
+        "https://gaftp.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "EnviroAtlas - 2010 Dasymetric Population for the Conterminous United States v3"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geodienste.hamburg.de",
+      "origins": [
+        "https://geodienste.hamburg.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "WMS Bevölkerungsprognosen in Hamburg"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "geoservices.zuid-holland.nl",
+      "origins": [
+        "https://geoservices.zuid-holland.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Metrex Population Europe 1km Grid - Eurostat 2021"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "gispub.epa.gov",
+      "origins": [
+        "https://gispub.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "2012 and 2013 Air Quality Fused Surface for the Conterminous U.S. Map Service"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "goo.gl",
+      "origins": [
+        "https://goo.gl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "POPOLAZIONE SCOLASTICA a.s. 2014/2015"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "mapas.ideex.es",
+      "origins": [
+        "https://mapas.ideex.es"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Servicio Web de Mapas de Población. IDEEX"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "minorityhealth.hhs.gov",
+      "origins": [
+        "https://minorityhealth.hhs.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "HHS Office of Minority Health Population Profiles"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "monitor.ioer.de",
+      "origins": [
+        "https://monitor.ioer.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "WMS Einwohnerzahl"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "naciscdn.org",
+      "origins": [
+        "https://naciscdn.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Natural Earth — Admin 0 countries (110m)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "nastat.navarra.es",
+      "origins": [
+        "https://nastat.navarra.es"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Biztanle erroldatuak"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "openalex.org",
+      "origins": [
+        "https://openalex.org"
+      ],
+      "approvedOrigins": [
+        "https://openalex.org"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Scholarly works (OpenAlex)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "opendata.zuid-holland.nl",
+      "origins": [
+        "https://opendata.zuid-holland.nl"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Metrex Population Europe 1km Grid - Eurostat 2021"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "pakairquality.com",
+      "origins": [
+        "https://pakairquality.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Low Cost Sensors AQ Pakistan Air Quality Initiative Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "services-mddelcc.maps.arcgis.com",
+      "origins": [
+        "https://services-mddelcc.maps.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Occurrence of species in a precarious situation"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "servicescarto.mrnf.gouv.qc.ca",
+      "origins": [
+        "https://servicescarto.mrnf.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Wood Production Intensification Area (AIPL)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "sites.uab.edu",
+      "origins": [
+        "https://sites.uab.edu"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "US Provisional General Population Life Table (2020)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "srvcarto.regione.liguria.it",
+      "origins": [
+        "https://srvcarto.regione.liguria.it"
+      ],
+      "approvedOrigins": [
+        "https://srvcarto.regione.liguria.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Carta dei Popolamenti Forestali sc. 1:25000 - ed. 2006"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "stat.nbb.be",
+      "origins": [
+        "https://stat.nbb.be"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Durchschnittliche Bevölkerung"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "storymaps.arcgis.com",
+      "origins": [
+        "https://storymaps.arcgis.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Report on Air Quality Trends in the District of Columbia"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "terra.nasa.gov",
+      "origins": [
+        "https://terra.nasa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Measurements of Pollution in the Troposphere - MOPITT"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "transparency.treasury.gov",
+      "origins": [
+        "https://transparency.treasury.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Title XII Advance Activities Schedule"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "vgo-telechargement.portailcartographique.gouv.qc.ca",
+      "origins": [
+        "https://vgo-telechargement.portailcartographique.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Topographic maps on a scale of 1/100,000"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "vgo.portailcartographique.gouv.qc.ca",
+      "origins": [
+        "https://vgo.portailcartographique.gouv.qc.ca"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "open.canada.ca"
+      ],
+      "sampleLabels": [
+        "Topographic maps on a scale of 1/100,000"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.airnow.gov",
+      "origins": [
+        "https://www.airnow.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Flags Program, U.S., 2017, EPA/OAR/OAQPS/OID"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.berlin.de",
+      "origins": [
+        "https://www.berlin.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Gender Datenreport Berlin 2021 - Bevölkerung"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.comune.sassari.it",
+      "origins": [
+        "https://www.comune.sassari.it"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Popolazione Residente 2018 per sezione di censimento"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.dati.gov.it",
+      "origins": [
+        "https://www.dati.gov.it"
+      ],
+      "approvedOrigins": [
+        "https://www.dati.gov.it"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "StatisticaCittadiniPerStatoAnagrafico"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.eia.gov",
+      "origins": [
+        "https://www.eia.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "State Energy Data System (SEDS) : Population Application Programming Interface (API)"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.ers.usda.gov",
+      "origins": [
+        "https://www.ers.usda.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "County-level Data Sets"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.federalregister.gov",
+      "origins": [
+        "https://www.federalregister.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Federal Register documents"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.frontiersin.org",
+      "origins": [
+        "https://www.frontiersin.org"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Rapid Population Collapse of a Key Marine Predator in the Northern Antarctic Peninsula - Antarctic Fur Seal Population Dynamics"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.geoportal.hessen.de",
+      "origins": [
+        "https://www.geoportal.hessen.de"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Hessenatlas_Bevoelkerung - Bevoelkerung_insgesamt_Regierungsbezirke"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.github.com",
+      "origins": [
+        "https://www.github.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Data for: Leveraging scientific community knowledge for air quality model chemistry parameterizations"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.ideandalucia.es",
+      "origins": [
+        "https://www.ideandalucia.es"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "Nucleos de población"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.insee.fr",
+      "origins": [
+        "https://www.insee.fr"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "goult-population"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.iqair.com",
+      "origins": [
+        "https://www.iqair.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Low Cost Sensors AQ Pakistan Air Quality Initiative Data"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.npms.phmsa.dot.gov",
+      "origins": [
+        "https://www.npms.phmsa.dot.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Metadata for High Population Areas"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.regulations.gov",
+      "origins": [
+        "https://www.regulations.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "CMAQ and PCAPS predicted air quality impacts offshore emissions sources"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.scb.se",
+      "origins": [
+        "https://www.scb.se"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.europa.eu"
+      ],
+      "sampleLabels": [
+        "PD.Befolkningsfördelning.5årsklasser"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.sciencedirect.com",
+      "origins": [
+        "https://www.sciencedirect.com"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Southern toad population projections"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.srs.fs.usda.gov",
+      "origins": [
+        "https://www.srs.fs.usda.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Southern toad population projections"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.webapps.nwfsc.noaa.gov",
+      "origins": [
+        "https://www.webapps.nwfsc.noaa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Puget Sound porpoise population - Estimates of harbor porpoise population size in the main basin of Puget Sound"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www.wikidata.org",
+      "origins": [
+        "https://www.wikidata.org"
+      ],
+      "approvedOrigins": [
+        "https://www.wikidata.org"
+      ],
+      "currentlyApproved": true,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "registry"
+      ],
+      "sampleLabels": [
+        "Wikidata statements (RDF triples)"
+      ],
+      "status": "allowlisted",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    },
+    {
+      "host": "www3.epa.gov",
+      "origins": [
+        "https://www3.epa.gov"
+      ],
+      "approvedOrigins": [],
+      "currentlyApproved": false,
+      "distributionCount": 1,
+      "datasetCount": 1,
+      "sources": [
+        "data.gov"
+      ],
+      "sampleLabels": [
+        "Air Quality Flags Program, U.S., 2017, EPA/OAR/OAQPS/OID"
+      ],
+      "status": "unreviewed",
+      "reviewer": "",
+      "reviewedAt": "",
+      "evidence": []
+    }
+  ],
+  "source": {
+    "manifest": "public/index/v1/manifest.json",
+    "manifestSha256": "4aa9dba3708f880e20982ee5996106358201008aa743cf209d591a4826f0672c",
+    "publisherOrigins": "data/publisher-origins.json",
+    "publisherOriginsSha256": "d22e67787934c35f8ee187622aa52fd065ed497481954fc9edf216492649c89b",
+    "shards": {
+      "shards/data-gov-0001.json": {
+        "bytes": 1048287,
+        "sha256": "d7440e0d82afea0a964c239ad3ab7e9c700ab00c43537495bf8427449e489666"
+      },
+      "shards/data-gov-0002.json": {
+        "bytes": 758761,
+        "sha256": "701be89a83dd337068e5da599270e7e8f432e15da12854ea472468de4c4c83e3"
+      },
+      "shards/data-europa-eu-0001.json": {
+        "bytes": 1041946,
+        "sha256": "3758bf9c5f0021712c99ce67abb736851016d6337e6c20705340e9f7769eb1ea"
+      },
+      "shards/data-europa-eu-0002.json": {
+        "bytes": 660235,
+        "sha256": "79192fb27336a27e9eb5943738ad3b5fb9743049a8932d8cd3a417d5da419f73"
+      },
+      "shards/open-canada-ca-0001.json": {
+        "bytes": 1004983,
+        "sha256": "82ac1b4a29df7cbf31a7e3b86b5edcf327cc93c25f8560ee00d7babf0a859f78"
+      },
+      "shards/open-canada-ca-0002.json": {
+        "bytes": 1047499,
+        "sha256": "a183a6a437865ecb112c4df8ce810c91502cbc0478191055e03d9c1eb1253d32"
+      },
+      "shards/open-canada-ca-0003.json": {
+        "bytes": 993266,
+        "sha256": "7b1a4ad58c20da740d4cb4649f5f2d8641dc92cc0b7ca77d16ca24624d9dd572"
+      },
+      "shards/statcan-0001.json": {
+        "bytes": 585972,
+        "sha256": "1e03e289936a38dea032934103d22a418b0bcd91f794c1ff2580c028f6d6a3d8"
+      },
+      "shards/registry-0001.json": {
+        "bytes": 79943,
+        "sha256": "99614b318be0d3fddb3df0bbaa58848570115f0d8109511d8979166429e13aa9"
+      }
+    }
+  }
+}

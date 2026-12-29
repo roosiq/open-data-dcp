@@ -1,0 +1,24 @@
+{
+  "name": "open-data-dcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open Data DCP 0.1 — a semantic layer and conversational front door for open data (DCAT 3 + views of rows).",
+  "scripts": {
+    "start": "node server/origin.mjs",
+    "dev": "node scripts/wrangler-local.mjs dev --local --port ${PORT:-8787}",
+    "build:nodes": "node scripts/build-nodes.mjs",
+    "check:nodes": "node scripts/build-nodes.mjs --check",
+    "harvest": "node scripts/harvest-index.mjs",
+    "harvest:check": "node scripts/harvest-index.mjs --check",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.mjs",
+    "dry-run": "node scripts/wrangler-local.mjs deploy --dry-run"
+  },
+  "dependencies": {
+    "undici": "^7.24.8"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

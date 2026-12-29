@@ -1,0 +1,201 @@
+{
+  "version": "1",
+  "updatedAt": "2026-12-28",
+  "licences": [
+    {
+      "normalizedId": "ns-oglns",
+      "url": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "commercial": true,
+      "shareAlike": false,
+      "credit": "Contains information licensed under the Open Government Licence – Nova Scotia",
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "ids": [
+        "ns-oglns",
+        "OGL_NOVA_SCOTIA",
+        "OGL-Nova-Scotia",
+        "ns-ogl",
+        "ogl-ns"
+      ],
+      "labels": [
+        "Open Government Licence – Nova Scotia",
+        "Open Government Licence - Nova Scotia",
+        "Nova Scotia Open Government Licence",
+        "OGL_NOVA_SCOTIA"
+      ],
+      "urls": [
+        "https://support.novascotia.ca/services/open-data-portal-licence",
+        "https://novascotia.ca/opendata/licence.asp"
+      ]
+    },
+    {
+      "normalizedId": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial": true,
+      "shareAlike": false,
+      "credit": "Contains information licensed under CC BY 4.0",
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "ids": [
+        "CC-BY-4.0",
+        "cc-by-4.0",
+        "CC BY 4.0",
+        "cc_by_4",
+        "eurostat-cc-by-4.0",
+        "eurostat_cc_by_4"
+      ],
+      "labels": [
+        "Creative Commons Attribution 4.0 International",
+        "Creative Commons Attribution 4.0",
+        "CC BY 4.0"
+      ],
+      "urls": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://spdx.org/licenses/CC-BY-4.0"
+      ],
+      "publisherEvidence": {
+        "eurostat": {
+          "evidenceUrl": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice",
+          "credit": "Eurostat, CC BY 4.0"
+        },
+        "data.europa.eu": {
+          "evidenceUrl": "https://data.europa.eu/en/terms",
+          "credit": "data.europa.eu, CC BY 4.0"
+        },
+        "world bank": {
+          "evidenceUrl": "https://data.worldbank.org/terms-of-use",
+          "credit": "World Bank, CC BY 4.0"
+        }
+      }
+    },
+    {
+      "normalizedId": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercial": true,
+      "shareAlike": false,
+      "credit": "Dedicated to the public domain under CC0 1.0",
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ids": [
+        "CC0-1.0",
+        "cc0-1.0",
+        "CC0",
+        "cc0"
+      ],
+      "labels": [
+        "Creative Commons Zero 1.0",
+        "CC0 1.0 Universal"
+      ],
+      "urls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/",
+        "https://spdx.org/licenses/CC0-1.0"
+      ]
+    },
+    {
+      "normalizedId": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial": true,
+      "shareAlike": true,
+      "credit": "Contains information licensed under CC BY-SA 4.0 (share-alike applies)",
+      "evidenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "ids": [
+        "CC-BY-SA-4.0",
+        "cc-by-sa-4.0",
+        "CC BY-SA 4.0"
+      ],
+      "labels": [
+        "Creative Commons Attribution ShareAlike 4.0 International",
+        "Creative Commons Attribution-ShareAlike 4.0",
+        "CC BY-SA 4.0"
+      ],
+      "urls": [
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://spdx.org/licenses/CC-BY-SA-4.0"
+      ]
+    },
+    {
+      "normalizedId": "OGL-Canada-2.0",
+      "url": "https://open.canada.ca/en/open-government-licence-canada",
+      "commercial": true,
+      "shareAlike": false,
+      "credit": "Contains information licensed under the Open Government Licence – Canada",
+      "evidenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "ids": [
+        "OGL-Canada-2.0",
+        "ca-ogl-lgo",
+        "OGL_CANADA",
+        "ogl-canada"
+      ],
+      "labels": [
+        "Open Government Licence – Canada",
+        "Open Government Licence - Canada"
+      ],
+      "urls": [
+        "https://open.canada.ca/en/open-government-licence-canada"
+      ]
+    },
+    {
+      "normalizedId": "gadm-non-commercial",
+      "url": "https://gadm.org/license.html",
+      "commercial": false,
+      "shareAlike": false,
+      "credit": "GADM data may not be used for commercial purposes.",
+      "evidenceUrl": "https://gadm.org/license.html",
+      "reason": "GADM terms prohibit commercial use",
+      "ids": [
+        "gadm",
+        "GADM",
+        "gadm-non-commercial",
+        "gadm-nc"
+      ],
+      "labels": [
+        "GADM License",
+        "GADM licence",
+        "GADM non-commercial license"
+      ],
+      "urls": [
+        "https://gadm.org/license.html"
+      ]
+    },
+    {
+      "normalizedId": "CC-BY-NC-4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "commercial": false,
+      "shareAlike": false,
+      "evidenceUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "reason": "NonCommercial terms prohibit commercial reuse",
+      "ids": [
+        "CC-BY-NC-4.0",
+        "cc-by-nc-4.0",
+        "CC BY-NC 4.0"
+      ],
+      "labels": [
+        "Creative Commons Attribution NonCommercial 4.0 International",
+        "CC BY-NC 4.0"
+      ],
+      "urls": [
+        "https://creativecommons.org/licenses/by-nc/4.0/",
+        "https://spdx.org/licenses/CC-BY-NC-4.0"
+      ]
+    },
+    {
+      "normalizedId": "CC-BY-ND-4.0",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "commercial": false,
+      "shareAlike": false,
+      "noDerivatives": true,
+      "evidenceUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "reason": "NoDerivatives terms do not permit derived data reuse",
+      "ids": [
+        "CC-BY-ND-4.0",
+        "cc-by-nd-4.0",
+        "CC BY-ND 4.0"
+      ],
+      "labels": [
+        "Creative Commons Attribution NoDerivatives 4.0 International",
+        "CC BY-ND 4.0"
+      ],
+      "urls": [
+        "https://creativecommons.org/licenses/by-nd/4.0/",
+        "https://spdx.org/licenses/CC-BY-ND-4.0"
+      ]
+    }
+  ]
+}

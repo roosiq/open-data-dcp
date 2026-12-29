@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.ryancook.name/schemas/licence-evidence/v1.schema.json",
+  "title": "Reviewed licence evidence set v1",
+  "description": "Strict, fail-closed rights evidence. Empty evidence is valid and grants no access.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "evidence"],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "oneOf": [
+        {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,9})?(?:Z|[+-]\\d{2}:\\d{2})$"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "host": {
+      "type": "string",
+      "description": "Exact lowercase hostname: no scheme, port, path, or wildcard.",
+      "pattern": "^(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*$"
+    },
+    "scope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "assetKey"],
+          "properties": {
+            "type": { "const": "asset" },
+            "assetKey": { "$ref": "#/$defs/nonEmptyString" },
+            "datasetKey": { "$ref": "#/$defs/nonEmptyString" },
+            "publisher": { "$ref": "#/$defs/nonEmptyString" },
+            "publisherId": { "$ref": "#/$defs/nonEmptyString" },
+            "host": { "$ref": "#/$defs/host" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "publisher"],
+          "properties": {
+            "type": { "const": "publisher" },
+            "publisher": { "$ref": "#/$defs/nonEmptyString" },
+            "publisherId": { "$ref": "#/$defs/nonEmptyString" },
+            "host": { "$ref": "#/$defs/host" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "host"],
+          "properties": {
+            "type": { "const": "host" },
+            "host": { "$ref": "#/$defs/host" },
+            "publisher": { "$ref": "#/$defs/nonEmptyString" },
+            "publisherId": { "$ref": "#/$defs/nonEmptyString" }
+          }
+        }
+      ]
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commercialUse", "redistribution", "modification"],
+      "properties": {
+        "commercialUse": { "type": "boolean" },
+        "redistribution": { "type": "boolean" },
+        "modification": { "type": "boolean" },
+        "attribution": { "type": "boolean" },
+        "shareAlike": { "type": "boolean" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "licenceId",
+        "status",
+        "scope",
+        "evidenceUrl",
+        "retrievedAt",
+        "permissions",
+        "reviewer",
+        "ruleId"
+      ],
+      "properties": {
+        "evidenceId": { "$ref": "#/$defs/nonEmptyString" },
+        "licenceId": { "$ref": "#/$defs/nonEmptyString" },
+        "status": {
+          "enum": ["confirmed-open", "denied"]
+        },
+        "scope": { "$ref": "#/$defs/scope" },
+        "evidenceUrl": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "evidenceQuote": { "$ref": "#/$defs/nonEmptyString" },
+        "evidenceHash": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,9})?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "permissions": { "$ref": "#/$defs/permissions" },
+        "reviewer": { "$ref": "#/$defs/nonEmptyString" },
+        "ruleId": { "$ref": "#/$defs/nonEmptyString" }
+      },
+      "anyOf": [
+        { "required": ["evidenceQuote"] },
+        { "required": ["evidenceHash"] }
+      ],
+      "allOf": [
+        {
+          "if": {
+            "required": ["status"],
+            "properties": { "status": { "const": "confirmed-open" } }
+          },
+          "then": {
+            "properties": {
+              "licenceId": {
+                "not": {
+                  "pattern": "(^|[^A-Za-z])([Nn][Cc]|[Nn][Dd])([^A-Za-z]|$)|[Nn]on-?[Cc]ommercial|[Nn]o-?[Dd]erivatives"
+                }
+              },
+              "permissions": {
+                "properties": {
+                  "commercialUse": { "const": true },
+                  "redistribution": { "const": true },
+                  "modification": { "const": true }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

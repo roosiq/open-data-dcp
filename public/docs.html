@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Data DCP — documentation</title>
+  <meta name="description" content="Open Data DCP: a small open protocol for describing public datasets, querying table views and returning sourced answers with receipts.">
+  <meta name="theme-color" content="#0a100d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open Data DCP — documentation">
+  <meta property="og:description" content="Specification, quickstart, API overview and verification model for the Open Data DCP reference implementation.">
+  <meta property="og:url" content="https://data.ryancook.name/docs.html">
+  <meta property="og:image" content="https://data.ryancook.name/brand/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/docs.css">
+</head>
+<body class="docs-body">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar docs-top">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Open Data home">
+        <span class="brand-mark" aria-hidden="true"><img src="/brand/mark.svg" width="34" height="34" alt=""></span>
+        <span class="brand-text"><strong>Open Data</strong><span class="brand-sub">DCP 0.1 · docs</span></span>
+      </a>
+      <nav class="topnav" aria-label="Documentation links">
+        <a href="/">Open app</a>
+        <a href="/spec.md" target="_blank" rel="noopener">Full spec</a>
+        <a href="/dcp/openapi.json" target="_blank" rel="noopener">OpenAPI</a>
+        <a href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap docs-page" id="main">
+    <div class="docs-layout">
+      <aside class="docs-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <nav>
+          <a href="#plain-words">In plain words</a>
+          <a href="#what">What DCP does</a>
+          <a href="#quickstart">Quickstart</a>
+          <a href="#protocol">Protocol at a glance</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#verification">Verification model</a>
+          <a href="#coverage">Coverage and limits</a>
+          <a href="#repository">Repository map</a>
+          <a href="#open-source">Open source</a>
+        </nav>
+      </aside>
+
+      <article class="docs-main">
+        <header>
+          <p class="eyebrow">Protocol documentation</p>
+          <h1>Open Data DCP</h1>
+          <p class="muted">Version 0.1 · DCAT 3 JSON-LD · table views · receipts and replay</p>
+          <div class="plain-words" id="plain-words">
+            <strong>In plain words</strong>
+            <p>DCP is a small open protocol for describing public datasets, finding the right one by meaning, querying a table of rows, and getting a receipt that says where the data came from, what licence applies, and how the result was produced. This repository contains the specification, a reference implementation, and a verification pipeline. It does not keep a permanent copy of publisher rows.</p>
+          </div>
+        </header>
+
+        <section class="docs-section" id="what">
+          <h2>What DCP does</h2>
+          <p>A dataset is a <strong>DCAT 3 JSON-LD record</strong>. It carries the usual catalogue fields — title, description, publisher, licence, landing page — plus one or more <strong>views</strong>. A view is a named table behind a query service. A query asks for columns, filters, order and a limit; the response returns rows and a <strong>receipt</strong> (licence, credit, source, time) that can be replayed.</p>
+          <ul>
+            <li><strong>Ask</strong> translates a plain-language question into a supported plan over matching sources, or returns an explicit non-answer.</li>
+            <li><strong>Discover</strong> searches a metadata graph of concepts, datasets, distributions and fields without reading rows.</li>
+            <li><strong>Explore</strong> previews rows, builds queries, accepts a small SQL subset, and exposes verified connectors through the same query engine.</li>
+            <li><strong>Verify</strong> records licence evidence and origin review before any content read, profiles schemas, and publishes metadata-only connector profiles.</li>
+          </ul>
+        </section>
+
+        <section class="docs-section" id="quickstart">
+          <h2>Quickstart</h2>
+          <p>Requirements: Node.js 24 or later. The reference origin serves the app, the static site and the API from one process.</p>
+          <div class="docs-code"><pre><code>git clone https://github.com/roosiq/open-data-dcp.git
+cd open-data-dcp
+npm install
+npm test
+
+# Run the reference origin (port 8817)
+node server/origin.mjs
+# open http://127.0.0.1:8817/</code></pre></div>
+          <p class="muted">For a Cloudflare Workers local run, install Wrangler separately and use <code>npm run dev</code>. The checked-in metadata index lives under <code>public/index/v1/</code>; <code>npm run harvest:check</code> validates it without network access.</p>
+        </section>
+
+        <section class="docs-section" id="protocol">
+          <h2>Protocol at a glance</h2>
+          <table class="docs-table">
+            <thead><tr><th>Endpoint</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><code>GET /dcp/datasets</code></td><td>List the 13 registered sources plus verified connector summaries.</td></tr>
+              <tr><td><code>GET /dcp/datasets/{id}</code></td><td>DCAT 3 JSON-LD description for a source or verified connector.</td></tr>
+              <tr><td><code>POST /dcp/query</code></td><td>Query a view with columns, declared filters, order, limit and cursor; returns rows and a receipt.</td></tr>
+              <tr><td><code>POST /dcp/sql</code></td><td>Run a small SQL <code>SELECT</code> statement over a view; translated to the same DCP query.</td></tr>
+              <tr><td><code>GET /dcp/q/{token}</code></td><td>Replay a canonical query result from its replay token.</td></tr>
+              <tr><td><code>POST /dcp/questions</code></td><td>Ask a plain-language question; returns an evidence-backed answer or explicit refusal.</td></tr>
+              <tr><td><code>POST /dcp/search_nodes</code></td><td>Hybrid metadata search over the node graph.</td></tr>
+              <tr><td><code>POST /dcp/get_node</code></td><td>Inspect one node and its direct relationships and mappings.</td></tr>
+              <tr><td><code>GET /dcp/assets</code></td><td>List published verified asset profiles (metadata only).</td></tr>
+              <tr><td><code>GET /dcp/assets/manifest</code></td><td>Aggregate registry counts and disposition totals.</td></tr>
+              <tr><td><code>GET /dcp/openapi.json</code></td><td>OpenAPI 3.1 description of the HTTP API.</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Errors are RFC 9457 problem documents. Schema shapes are Frictionless Table Schema for table views; the full spec is at <a href="/spec.md">/spec.md</a>.</p>
+        </section>
+
+        <section class="docs-section" id="architecture">
+          <h2>Architecture</h2>
+          <figure class="docs-figure">
+            <img src="/brand/architecture.svg" width="1200" height="640" alt="Five stages: publishers, semantic layer, verification, runtime, and checked answer. Metadata and evidence flow between them; publisher rows are fetched on demand.">
+            <figcaption>DCP 0.1 reference flow: metadata and evidence are durable; publisher rows stay with the publisher and are fetched only for an eligible request.</figcaption>
+          </figure>
+          <p>The static index contains publisher metadata and mappings, never rows. The verification ledger records rights, origin, reachability, schema and disposition evidence. Active connectors are published as metadata-only profiles with a verification expiry; the runtime reads fresh rows from the publisher when a query or answer needs them.</p>
+        </section>
+
+        <section class="docs-section" id="verification">
+          <h2>Verification model</h2>
+          <ol>
+            <li><strong>Inventory:</strong> every distribution in the index gets a stable ID; duplicate fetch URLs are deduplicated while provenance stays attached to each distribution.</li>
+            <li><strong>Rights and origin gate:</strong> exact-asset licence evidence and a reviewed exact origin are required before any content read. Catalogue metadata alone cannot add an origin.</li>
+            <li><strong>Reachability:</strong> HEAD-first probes record availability and content type; per-host pacing is enforced and publisher <code>Crawl-Delay</code> is honored.</li>
+            <li><strong>Content profile:</strong> eligible CSV/TSV, JSON/NDJSON and GeoJSON resources pass bounded parsing, schema inference and checksum profiling.</li>
+            <li><strong>Registry:</strong> published profiles are metadata only; active profiles carry adapter, canonical URL, observed fields, licence evidence and expiry.</li>
+            <li><strong>Runtime query:</strong> only active, unexpired, eligible profiles can be queried; a failed or expired profile returns a clear problem without contacting the publisher.</li>
+          </ol>
+        </section>
+
+        <section class="docs-section" id="coverage">
+          <h2>Coverage and limits</h2>
+          <p>Coverage counts are served live so this page does not go stale. You can read the current totals from <a href="/dcp/assets/manifest">/dcp/assets/manifest</a> and the source list from <a href="/dcp/datasets">/dcp/datasets</a>; the live app shows them on its <a href="/">Overview</a>.</p>
+          <div class="docs-callout">
+            <strong>Explicit non-claims</strong>
+            <p>The index is a sample of each external portal, not each complete catalogue. Missing from the index is not proof that a dataset does not exist. A metadata-only record is not a connected source. The natural-language Ask planner currently answers from the core semantic mappings; verified connectors are queryable through Explore, <code>/dcp/assets</code>, <code>/dcp/query</code> and <code>/dcp/sql</code>.</p>
+          </div>
+        </section>
+
+        <section class="docs-section" id="repository">
+          <h2>Repository map</h2>
+          <table class="docs-table">
+            <thead><tr><th>Path</th><th>What lives there</th></tr></thead>
+            <tbody>
+              <tr><td><code>src/</code></td><td>Worker entry, DCAT/OpenAPI generation, query engine, SQL translator, adapters, question planner, node graph and verification modules.</td></tr>
+              <tr><td><code>src/assets/</code></td><td>Inventory, rights resolver, probes, bounded readers, schema profiler, registry, runtime and publication pipeline.</td></tr>
+              <tr><td><code>public/</code></td><td>Hosted UI, docs page, brand assets, public spec, metadata index and verified profile shards.</td></tr>
+              <tr><td><code>scripts/</code></td><td>Harvest, graph build, asset verification, publication and browser verification utilities.</td></tr>
+              <tr><td><code>data/</code></td><td>Ontology, licence rules, reviewed evidence, origin allowlist and verification state.</td></tr>
+              <tr><td><code>test/</code></td><td>Node test suites for safety, adapters, questions, graph tools and asset verification.</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="docs-section" id="open-source">
+          <h2>Open source</h2>
+          <p>Code is released under the MIT License. Documentation and specification text are available under CC BY 4.0 unless noted otherwise in a file. Contributions are welcome: read <a href="https://github.com/roosiq/open-data-dcp/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and report security issues privately through the repository’s security policy rather than a public issue.</p>
+          <div class="docs-footer-nav">
+            <a href="https://github.com/roosiq/open-data-dcp">GitHub repository</a>
+            <a href="/spec.md">Full specification</a>
+            <a href="/dcp/openapi.json">OpenAPI</a>
+            <a href="/">Open the app</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Open Data DCP · DCP 0.1 · MIT code · CC BY 4.0 docs</span>
+      <nav class="footer-links" aria-label="Project links">
+        <a href="/">App</a>
+        <a href="/docs.html">Docs</a>
+        <a href="https://github.com/roosiq/open-data-dcp">GitHub</a>
+        <a href="/spec.md">Spec</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

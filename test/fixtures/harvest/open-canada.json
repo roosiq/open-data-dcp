@@ -1,0 +1,111 @@
+{
+  "result": {
+    "count": 3,
+    "results": [
+      {
+        "id": "d4935570-ff39-d216-3500-c8d1de513dc2",
+        "name": "d4935570-ff39-d216-3500-c8d1de513dc2",
+        "title": "NS Top Twenty Baby Names - 1920-Current",
+        "title_translated": {
+          "en": "NS Top Twenty Baby Names - 1920-Current",
+          "fr": "Les vingt prénoms les plus populaires en Nouvelle-Écosse - 1920 à aujourd'hui"
+        },
+        "notes": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+        "notes_translated": {
+          "en": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+          "fr": "Vingt prénoms de bébés les plus populaires, par année, pour les garçons et les filles, en Nouvelle-Écosse"
+        },
+        "keywords": { "en": ["names", "baby names"], "fr": ["noms", "prénoms"] },
+        "license_id": "ns-oglns",
+        "license_title": "Open Government Licence – Nova Scotia",
+        "license_url": "https://novascotia.ca/opendata/licence.asp",
+        "metadata_modified": "2026-04-17T15:32:53.915246",
+        "topic_category": ["society"],
+        "subject": ["society_and_culture"],
+        "geographic_region": ["Nova Scotia"],
+        "organization": {
+          "name": "ns-ne",
+          "title": "Government of Nova Scotia | Gouvernement de la Nouvelle-Écosse"
+        },
+        "resources": [
+          {
+            "id": "232d5b43-b667-4b95-bbb7-a395b5285378",
+            "name": "Nova Scotia original metadata (https://data.novascotia.ca)",
+            "format": "HTML",
+            "url": "https://data.novascotia.ca/datasets/emf8-vmuy",
+            "license_id": null
+          },
+          {
+            "id": "e8da221d-a441-4af1-a23f-6ac42c3f3988",
+            "name": "NS Top Twenty Baby Names - 1920-Current (CSV)",
+            "format": "CSV",
+            "url": "https://data.novascotia.ca/api/views/emf8-vmuy/rows.csv?accessType=DOWNLOAD",
+            "_socrata": {
+              "id": "emf8-vmuy",
+              "name": "NS Top Twenty Baby Names - 1920-Current",
+              "description": "Twenty most popular baby names, by year, for both male and female babies, for Nova Scotia",
+              "columns": [
+                { "fieldName": "year", "name": "YEAR", "dataTypeName": "number", "description": "" },
+                { "fieldName": "sex", "name": "SEX", "dataTypeName": "text", "description": "" },
+                { "fieldName": "first_name", "name": "FIRST NAME", "dataTypeName": "text", "description": "" },
+                { "fieldName": "count", "name": "COUNT", "dataTypeName": "number", "description": "" }
+              ],
+              "license": {
+                "name": "Nova Scotia Open Government Licence",
+                "termsLink": "http://novascotia.ca/opendata/licence.asp"
+              },
+              "licenseId": "OGL_NOVA_SCOTIA",
+              "viewLastModified": 1771860997,
+              "rowsUpdatedAt": 1771861000
+            }
+          }
+        ]
+      },
+      {
+        "id": "labour-force-0001",
+        "name": "labour-force-0001",
+        "title": "Labour force and unemployment rate",
+        "title_translated": { "en": "Labour force and unemployment rate", "fr": "Population active et taux de chômage" },
+        "notes": "Monthly unemployment rate and labour force estimates for Canada.",
+        "notes_translated": { "en": "Monthly unemployment rate and labour force estimates for Canada.", "fr": "Taux de chômage mensuel et estimations de la population active pour le Canada." },
+        "keywords": { "en": ["unemployment rate", "labour force"], "fr": ["taux de chômage", "population active"] },
+        "license_id": "ca-ogl-lgo",
+        "license_title": "Open Government Licence – Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "metadata_modified": "2026-05-01T10:00:00Z",
+        "topic_category": ["society"],
+        "organization": { "name": "statcan", "title": "Statistics Canada" },
+        "resources": [
+          {
+            "id": "res-unemployment-csv",
+            "name": "Unemployment rate CSV",
+            "format": "CSV",
+            "mimetype": "text/csv",
+            "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100287-eng.zip"
+          }
+        ]
+      },
+      {
+        "id": "air-quality-0001",
+        "name": "air-quality-0001",
+        "title": "Air quality observations",
+        "notes": "Air quality index measurements by station.",
+        "keywords": { "en": ["air quality", "air quality index"] },
+        "license_id": "ca-ogl-lgo",
+        "license_title": "Open Government Licence – Canada",
+        "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+        "metadata_modified": "2026-03-01T10:00:00Z",
+        "organization": { "name": "ec", "title": "Environment and Climate Change Canada" },
+        "resources": [
+          {
+            "id": "res-air-csv",
+            "name": "Air quality CSV",
+            "format": "CSV",
+            "mimetype": "text/csv",
+            "url": "https://data.ec.gc.ca/air-quality.csv"
+          }
+        ]
+      }
+    ]
+  }
+}

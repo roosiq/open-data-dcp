@@ -1,0 +1,88 @@
+{
+  "result": {
+    "count": 2,
+    "results": [
+      {
+        "id": "demo_gind",
+        "identifier": "demo_gind",
+        "title": {
+          "en": "Population on 1 January",
+          "fr": "Population au 1er janvier",
+          "de": "Bevölkerung am 1. Januar"
+        },
+        "description": {
+          "en": "Population on 1 January by country.",
+          "fr": "Population au 1er janvier par pays.",
+          "de": "Bevölkerung am 1. Januar nach Land."
+        },
+        "keywords": [
+          { "id": "population", "label": "population", "language": "en" },
+          { "id": "demographie", "label": "démographie", "language": "fr" }
+        ],
+        "publisher": { "name": "Eurostat" },
+        "catalog": { "id": "estat", "title": { "en": "Eurostat" } },
+        "country": { "label": "Europe", "id": "EUROPE" },
+        "modified": "2026-11-26T00:00:00Z",
+        "landing_page": "https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=en",
+        "language": [{ "id": "en", "label": "English" }],
+        "translation_meta": {
+          "details": {
+            "en": { "machine_translated": false, "original_language": "en" },
+            "fr": { "machine_translated": false, "original_language": "en" },
+            "de": { "machine_translated": false, "original_language": "en" }
+          }
+        },
+        "distributions": [
+          {
+            "id": "demo_gind-csv",
+            "title": { "en": "Population on 1 January CSV", "fr": "Population au 1er janvier CSV" },
+            "description": { "en": "Population on 1 January CSV download." },
+            "license": {
+              "id": "CC_BY_4_0",
+              "label": "Creative Commons Attribution 4.0 International",
+              "resource": "http://spdx.org/licenses/CC-BY-4.0"
+            },
+            "access_url": ["https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=en"],
+            "download_url": ["https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/demo_gind?format=SDMX-CSV"],
+            "format": { "id": "CSV", "label": "CSV" },
+            "media_type": "text/csv",
+            "modified": "2026-11-26T00:00:00Z",
+            "byte_size": 2048
+          }
+        ]
+      },
+      {
+        "id": "unemployment-taux",
+        "identifier": "unemployment-taux",
+        "title": { "en": "Unemployment rate", "fr": "Taux de chômage" },
+        "description": { "en": "Unemployment rate by country in Europe.", "fr": "Taux de chômage par pays en Europe." },
+        "keywords": [{ "id": "unemployment", "label": "unemployment rate", "language": "en" }],
+        "publisher": { "name": "Example National Statistics Office" },
+        "catalog": { "id": "example", "title": { "en": "Example catalog" } },
+        "country": { "label": "Germany", "id": "de" },
+        "modified": "2026-10-01T00:00:00Z",
+        "landing_page": "https://data.europa.eu/data/datasets/unemployment-taux",
+        "translation_meta": {
+          "details": {
+            "en": { "machine_translated": false, "original_language": "en" },
+            "fr": { "machine_translated": false, "original_language": "en" }
+          }
+        },
+        "distributions": [
+          {
+            "id": "unemployment-csv",
+            "title": { "en": "Unemployment rate CSV", "fr": "Taux de chômage CSV" },
+            "license": {
+              "id": "CC_BY_4_0",
+              "label": "Creative Commons Attribution 4.0 International",
+              "resource": "http://spdx.org/licenses/CC-BY-4.0"
+            },
+            "download_url": ["https://data.example.eu/unemployment.csv"],
+            "format": { "id": "CSV", "label": "CSV" },
+            "media_type": "text/csv"
+          }
+        ]
+      }
+    ]
+  }
+}

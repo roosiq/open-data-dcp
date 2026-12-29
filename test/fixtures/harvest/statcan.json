@@ -1,0 +1,41 @@
+[
+  {
+    "productId": 17100005,
+    "cansimId": "17-10-0005-01",
+    "cubeTitleEn": "Population estimates, quarterly",
+    "cubeTitleFr": "Estimations de la population, trimestrielles",
+    "subjectCode": ["17"],
+    "surveyCode": ["3601"],
+    "frequencyCode": 7,
+    "archived": "0",
+    "issueDate": "2026-09-28T08:30:00Z",
+    "cubeStartDate": "1946-01-01T05:00:00Z",
+    "cubeEndDate": "2026-07-01T04:00:00Z"
+  },
+  {
+    "productId": 14100384,
+    "cansimId": "14-10-0384-01",
+    "cubeTitleEn": "Labour force characteristics, monthly, seasonally adjusted and trend-cycle",
+    "cubeTitleFr": "Caractéristiques de la population active, mensuelles, désaisonnalisées et tendance-cycle",
+    "subjectCode": ["14"],
+    "surveyCode": ["3701"],
+    "frequencyCode": 6,
+    "archived": "0",
+    "issueDate": "2026-10-10T08:30:00Z",
+    "cubeStartDate": "1976-01-01T05:00:00Z",
+    "cubeEndDate": "2026-09-01T04:00:00Z"
+  },
+  {
+    "productId": 38100001,
+    "cansimId": "38-10-0001-01",
+    "cubeTitleEn": "Air quality measurements",
+    "cubeTitleFr": "Mesures de la qualité de l'air",
+    "subjectCode": ["38"],
+    "surveyCode": ["5001"],
+    "frequencyCode": 9,
+    "archived": "0",
+    "issueDate": "2026-06-01T08:30:00Z",
+    "cubeStartDate": "2000-01-01T05:00:00Z",
+    "cubeEndDate": "2025-12-01T05:00:00Z"
+  }
+]

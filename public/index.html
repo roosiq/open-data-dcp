@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Data — one way to ask</title>
+  <meta name="description" content="A semantic layer and conversational front door for public data. Ask a plain-language question, search the metadata graph, or query verified open sources — with a receipt behind every answer.">
+  <meta name="theme-color" content="#0a100d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open Data — one way to ask">
+  <meta property="og:description" content="Ask public data where it lives. A semantic layer and conversational analytics interface for open datasets, with sources, licences and replay links.">
+  <meta property="og:url" content="https://data.ryancook.name/">
+  <meta property="og:image" content="https://data.ryancook.name/brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-view="overview">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Open Data home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="/brand/mark.svg" width="34" height="34" alt="">
+        </span>
+        <span class="brand-text"><strong>Open Data</strong><span class="brand-sub">DCP 0.1 · one way to ask</span></span>
+      </a>
+      <nav class="modes" aria-label="Workspace">
+        <button type="button" class="navmode" data-view="overview" aria-current="page">Overview</button>
+        <button type="button" class="navmode" data-view="ask">Ask</button>
+        <button type="button" class="navmode" data-view="discover">Discover</button>
+        <button type="button" class="navmode" data-view="explore">Explore</button>
+      </nav>
+      <nav class="topnav" aria-label="Project resources">
+        <a href="/docs.html">Docs</a>
+        <a href="/spec.md" target="_blank" rel="noopener">Spec</a>
+        <a href="/dcp/openapi.json" target="_blank" rel="noopener">OpenAPI</a>
+        <a href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+
+    <!-- Overview: the public front door ------------------------------------- -->
+    <section class="view overview-view" id="view-overview" aria-labelledby="overview-title">
+      <div class="overview-hero">
+        <img class="hero-contours" src="/brand/contours.svg" alt="" aria-hidden="true">
+        <div class="overview-copy">
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Open standard · DCP 0.1</p>
+          <h1 id="overview-title">Ask public data<br><em>where it lives.</em></h1>
+          <p class="lede overview-lede">Open Data is a semantic layer and conversational front door for public datasets. Ask a plain-language question, inspect the metadata graph, or query verified sources directly — with a source and receipt behind every answer.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn primary" data-goto="ask">Ask a question</button>
+            <a class="btn ghost" href="/docs.html">Read the protocol</a>
+            <a class="btn ghost" href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">View source</a>
+          </div>
+          <div class="overview-meta" aria-label="Project properties">
+            <span>No paid services</span>
+            <span>Publisher-hosted data</span>
+            <span>Open source reference implementation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-strip" aria-label="Live catalog coverage">
+        <div class="stat"><strong id="stat-records">—</strong><span>indexed records</span></div>
+        <div class="stat"><strong id="stat-distributions">—</strong><span>distributions indexed</span></div>
+        <div class="stat"><strong id="stat-sources">—</strong><span>registered sources</span></div>
+        <div class="stat"><strong id="stat-verified">—</strong><span>verified connectors</span></div>
+      </div>
+
+      <div class="mode-grid" aria-label="Ways to use Open Data">
+        <article class="mode-card">
+          <span class="card-num">01</span>
+          <h2>Ask</h2>
+          <p>Plain words in. A sourced table, the filters and calculation behind it — or a clear refusal when the data cannot answer.</p>
+          <button type="button" class="linkbtn" data-goto="ask">Open the question box →</button>
+        </article>
+        <article class="mode-card">
+          <span class="card-num">02</span>
+          <h2>Discover</h2>
+          <p>Search concepts, datasets, distributions and fields across a metadata graph built from publisher records — never rows.</p>
+          <button type="button" class="linkbtn" data-goto="discover">Search the graph →</button>
+        </article>
+        <article class="mode-card">
+          <span class="card-num">03</span>
+          <h2>Explore</h2>
+          <p>Preview rows, build a query, run SQL or inspect the registered sources and active verified connectors directly.</p>
+          <button type="button" class="linkbtn" data-goto="explore">Browse sources →</button>
+        </article>
+      </div>
+
+      <section class="trust-band" aria-labelledby="trust-title">
+        <h2 id="trust-title">Built to be checked.</h2>
+        <div class="trust-grid">
+          <div class="trust-item">
+            <h3>Rights first</h3>
+            <p>Unknown or unconfirmed licences stop before any publisher row read. Origin review stays separate from catalogue metadata.</p>
+          </div>
+          <div class="trust-item">
+            <h3>Evidence attached</h3>
+            <p>Answers carry the publisher, resource, retrieval time, filters, calculation, licence terms and a replay link.</p>
+          </div>
+          <div class="trust-item">
+            <h3>Coverage is explicit</h3>
+            <p>Indexed metadata, verified connectors, live searches and queryable sources are reported as separate facts.</p>
+          </div>
+          <div class="trust-item">
+            <h3>No data warehouse</h3>
+            <p>Rows stay with the publisher and are read on demand under bounded limits; durable artefacts keep metadata and evidence only.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="quickstart-band" aria-labelledby="quickstart-title">
+        <div>
+          <p class="eyebrow">For builders</p>
+          <h2 id="quickstart-title">One protocol.<br>Any open source.</h2>
+          <p>DCP describes datasets with DCAT 3 JSON-LD, queries table views, and returns a receipt with a reusable replay token. The specification, reference implementation and verification pipeline are open source.</p>
+          <div class="quickstart-links">
+            <a href="/docs.html">Quickstart</a>
+            <a href="/spec.md" target="_blank" rel="noopener">Specification</a>
+            <a href="/dcp/openapi.json" target="_blank" rel="noopener">OpenAPI</a>
+            <a href="/dcp/assets/manifest" target="_blank" rel="noopener">Asset manifest</a>
+            <a href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <pre><code>curl -s https://data.ryancook.name/dcp/datasets
+curl -s https://data.ryancook.name/dcp/assets/manifest
+
+# Ask a question (POST)
+curl -s https://data.ryancook.name/dcp/questions \
+  -H 'content-type: application/json' \
+  -d '{"question":"What was the population of Germany on 1 January 2023?"}'</code></pre>
+      </section>
+    </section>
+
+    <!-- Ask: conversational front door ------------------------------------- -->
+    <section class="view ask-view" id="view-ask" aria-labelledby="ask-title" hidden>
+      <div class="ask-hero">
+        <p class="eyebrow">Open data, answered</p>
+        <h1 id="ask-title">Ask the data a question.</h1>
+        <p class="lede">Plain words in, checked numbers out. We find the fitting public dataset, read the publisher's own file, and show the licence, filters and calculation behind every answer — or say plainly why none can be given.</p>
+      </div>
+
+      <form class="composer" id="ask-form" autocomplete="off" novalidate>
+        <label class="sr-only" for="ask-input">Ask a question about open data</label>
+        <div class="composer-row">
+          <input id="ask-input" type="text" maxlength="500" autocomplete="off" spellcheck="false" enterkeyhint="send" placeholder="e.g. What was the population of Germany on 1 January 2023?">
+          <button type="submit" class="btn primary ask-submit" id="ask-submit">Ask</button>
+        </div>
+        <div class="examples" id="ask-examples">
+          <span class="examples-label">Try a real question:</span>
+          <button type="button" class="example-btn" data-example="What were the five most popular girls' names in Nova Scotia in 2024?" title="What were the five most popular girls' names in Nova Scotia in 2024?">Girls' names in Nova Scotia, 2024</button>
+          <button type="button" class="example-btn" data-example="What was the population of Germany on 1 January 2023?" title="What was the population of Germany on 1 January 2023?">Germany's population, 1 January 2023</button>
+        </div>
+        <p class="composer-note">We send each question to the service to answer it. Your conversation history stays in this tab.</p>
+      </form>
+
+      <div class="thread-head" id="thread-head" hidden>
+        <div>
+          <h2 class="thread-title">This conversation</h2>
+          <p class="hint">Follow-ups keep the measure, place and period you've set. Session only — nothing is stored.</p>
+        </div>
+        <button type="button" class="btn ghost small" id="start-over">Start over</button>
+      </div>
+      <div id="thread" class="thread"></div>
+      <div id="ask-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    </section>
+
+    <!-- Discover: direct node search and detail ---------------------------- -->
+    <section class="view discover-view" id="view-discover" aria-labelledby="discover-title" hidden>
+      <div class="section-head">
+        <p class="eyebrow">Discovery</p>
+        <h1 id="discover-title">Look inside the metadata graph.</h1>
+        <p class="lede">Datasets, files, columns and concepts are nodes. Search them by meaning, open one, and follow every direct link in both directions — metadata only, never rows.</p>
+      </div>
+
+      <form class="node-search" id="node-search-form" autocomplete="off" novalidate>
+        <div class="node-search-row">
+          <label class="sr-only" for="node-query">Search metadata nodes</label>
+          <input id="node-query" type="search" maxlength="500" autocomplete="off" placeholder="Search nodes — jobless rate, population, baby names…">
+          <button type="submit" class="btn primary" id="node-search-btn">Search</button>
+        </div>
+        <div class="node-search-options">
+          <fieldset class="kind-filters">
+            <legend>Kinds</legend>
+            <label class="check"><input type="checkbox" name="kind" value="concept"> Concepts</label>
+            <label class="check"><input type="checkbox" name="kind" value="dataset"> Datasets</label>
+            <label class="check"><input type="checkbox" name="kind" value="distribution"> Distributions</label>
+            <label class="check"><input type="checkbox" name="kind" value="field"> Fields</label>
+          </fieldset>
+          <label class="inline-field" for="node-limit">Results
+            <select id="node-limit">
+              <option value="10" selected>10</option>
+              <option value="25">25</option>
+              <option value="50">50</option>
+            </select>
+          </label>
+        </div>
+        <p class="composer-note">Search text is posted to the node tool only; it is not placed in a URL or saved.</p>
+      </form>
+
+      <div id="node-status" class="status-area" role="status" aria-live="polite"></div>
+      <div id="node-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+      <div class="discover-grid">
+        <div class="discover-col">
+          <div class="result-head" id="node-results-head" hidden>
+            <h2 class="col-title">Nodes</h2>
+            <div id="node-results-meta" class="result-meta"></div>
+          </div>
+          <div id="node-results-placeholder" class="placeholder">
+            <p>Search for a concept, dataset, distribution or field. Each hit shows why it matched; open one to inspect its mappings and links.</p>
+          </div>
+          <ol id="node-results" class="node-list"></ol>
+          <div class="pager" id="node-more" hidden>
+            <button type="button" class="btn ghost small" id="node-more-btn">Load more results</button>
+          </div>
+          <section class="source-block" id="node-sources" aria-live="off"></section>
+          <details class="coverage" id="coverage-block">
+            <summary>What's indexed — coverage and gaps</summary>
+            <div id="coverage-body"><p class="hint">Loading coverage…</p></div>
+          </details>
+        </div>
+        <div class="discover-col detail-col">
+          <div id="node-detail" class="node-detail">
+            <div class="placeholder">
+              <p>Pick a node to see its full metadata, all seven mapping types, and every direct inbound and outbound relationship. Linked nodes open in place.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore: the original catalog browser, query builder and SQL -------- -->
+    <section class="view layout" id="view-explore" aria-labelledby="explore-title" hidden>
+      <aside class="sidebar" aria-label="Data sources">
+        <div class="searchbox">
+          <label for="search">Search data sources</label>
+          <input id="search" type="search" placeholder="gdp, population, works, wikidata…" autocomplete="off">
+        </div>
+        <div class="list-meta" id="list-meta" role="status" aria-live="polite">Loading…</div>
+        <ul class="dataset-list" id="dataset-list"></ul>
+      </aside>
+
+      <div class="content" id="content">
+        <div class="explore-intro" id="explore-intro">
+          <p class="eyebrow">Catalog browser</p>
+          <h1 id="explore-title">Browse the data sources directly.</h1>
+          <p class="lede">Pick a registered data source on the left to preview rows, build a query, write SQL, or open a resource. Every result comes with a receipt: source, time, licence, credit and a link you can share.</p>
+          <p class="explore-links">Looking for a plain-language answer? <button type="button" class="linkbtn" data-goto="ask">Ask a question</button> · or <button type="button" class="linkbtn" data-goto="discover">search the metadata graph</button>.</p>
+        </div>
+
+        <article class="panel" id="panel" hidden>
+          <header class="panel-head">
+            <div class="panel-title">
+              <p class="eyebrow" id="ds-eyebrow"></p>
+              <h2 id="ds-title"></h2>
+              <p class="lede" id="ds-desc"></p>
+            </div>
+            <div class="chips" id="ds-badges"></div>
+          </header>
+          <dl class="meta" id="ds-meta"></dl>
+
+          <div id="excluded-note" class="note bad" hidden></div>
+
+          <div class="tabs" role="tablist" aria-label="Data source tabs">
+            <button type="button" class="tab" id="tab-btn-preview" role="tab" aria-selected="true" aria-controls="tab-preview">Preview</button>
+            <button type="button" class="tab" id="tab-btn-query" role="tab" aria-selected="false" aria-controls="tab-query">Query builder</button>
+            <button type="button" class="tab" id="tab-btn-sql" role="tab" aria-selected="false" aria-controls="tab-sql">Custom query</button>
+            <button type="button" class="tab" id="tab-btn-open" role="tab" aria-selected="false" aria-controls="tab-open">Open URL</button>
+            <button type="button" class="tab" id="tab-btn-json" role="tab" aria-selected="false" aria-controls="tab-json">DCAT JSON-LD</button>
+          </div>
+
+          <div id="tab-preview" role="tabpanel" aria-labelledby="tab-btn-preview">
+            <p class="hint" id="preview-note">The first rows of this view, fetched with the same <code>/dcp/query</code> endpoint the API uses (limit 10).</p>
+            <section class="block" id="preview-block">
+              <div class="result-head">
+                <h3>Data preview</h3>
+                <div id="preview-meta" class="result-meta"></div>
+              </div>
+              <div id="preview-result"></div>
+            </section>
+            <div class="run-row">
+              <button type="button" class="btn" id="preview-to-builder">Open in query builder</button>
+            </div>
+          </div>
+
+          <div id="tab-query" role="tabpanel" aria-labelledby="tab-btn-query" hidden>
+            <div id="view-block" hidden>
+              <div class="views-bar" id="view-bar"></div>
+              <section class="block">
+                <h3>Columns <span class="hint" id="shape-hint"></span></h3>
+                <div id="columns" class="columns"></div>
+              </section>
+              <section class="block">
+                <h3>Filters <span class="hint">only the operations each column declares</span></h3>
+                <div id="filters" class="filters"></div>
+                <button type="button" class="btn ghost" id="add-filter">+ Add filter</button>
+              </section>
+              <section class="block">
+                <div class="run-row">
+                  <label class="inline-field" for="limit">Rows <input id="limit" type="number" min="1" value="100" inputmode="numeric"></label>
+                  <label class="check"><input type="checkbox" id="req-commercial" checked> Require commercial use</label>
+                  <button type="button" class="btn primary" id="run">Run query</button>
+                  <button type="button" class="btn ghost" id="example-btn">Load example</button>
+                  <button type="button" class="btn ghost" id="copy-request">Copy request</button>
+                </div>
+                <details class="req-details" id="req-details">
+                  <summary>Request JSON</summary>
+                  <pre id="request-json"></pre>
+                </details>
+              </section>
+            </div>
+            <div id="bulk-block" class="block" hidden></div>
+            <section class="block" id="result-block" hidden>
+              <div class="result-head">
+                <h3>Result</h3>
+                <div id="result-meta" class="result-meta"></div>
+              </div>
+              <div id="result"></div>
+            </section>
+          </div>
+
+          <div id="tab-sql" role="tabpanel" aria-labelledby="tab-btn-sql" hidden>
+            <p class="hint">A small SQL subset over the selected view — converted on the Worker into a normal DCP query. Supported: <code>SELECT cols</code>, <code>FROM view</code>, <code>WHERE</code> (=, !=, &lt;, &gt;, IN, BETWEEN, LIKE, AND), <code>ORDER BY</code>, <code>LIMIT</code>, <code>OFFSET</code>.</p>
+            <label class="sr-only" for="sql-input">Custom SQL query</label>
+            <textarea id="sql-input" class="sql-input" rows="6" spellcheck="false" autocomplete="off" placeholder="SELECT * FROM dataset#view WHERE year BETWEEN 2010 AND 2023 LIMIT 100"></textarea>
+            <div class="run-row">
+              <button type="button" class="btn primary" id="run-sql">Run custom query</button>
+              <button type="button" class="btn ghost" id="sql-example">Reset example</button>
+              <button type="button" class="btn ghost" id="copy-sql">Copy SQL</button>
+              <span class="hint" id="sql-hint"></span>
+            </div>
+            <details class="req-details">
+              <summary>Translated DCP query</summary>
+              <pre id="sql-translated"></pre>
+            </details>
+            <section class="block" id="sql-result-block" hidden>
+              <div class="result-head">
+                <h3>Result</h3>
+                <div id="sql-result-meta" class="result-meta"></div>
+              </div>
+              <div id="sql-result"></div>
+            </section>
+          </div>
+
+          <div id="tab-open" role="tabpanel" aria-labelledby="tab-btn-open" hidden>
+            <p class="hint">Fetch a resource URL from a catalog record — take a row from a <code>resources</code> or <code>distributions</code> view — and read it as rows. CSV, TSV, JSON and GeoJSON up to 12 MB.</p>
+            <label class="sr-only" for="open-url">Resource URL</label>
+            <input id="open-url" type="url" placeholder="https://…/data.csv" autocomplete="off">
+            <div class="run-row">
+              <label class="inline-field" for="open-limit">Rows <input id="open-limit" type="number" min="1" max="500" value="25" inputmode="numeric"></label>
+              <button type="button" class="btn primary" id="run-open">Open resource</button>
+            </div>
+            <section class="block" id="open-result-block" hidden>
+              <div class="result-head">
+                <h3>Resource rows</h3>
+                <div id="open-result-meta" class="result-meta"></div>
+              </div>
+              <div id="open-result"></div>
+            </section>
+          </div>
+
+          <div id="tab-json" role="tabpanel" aria-labelledby="tab-btn-json" hidden>
+            <p class="hint">The DCAT 3 JSON-LD record served by <code>/dcp/datasets/{id}</code> for this source. Views are <code>dcat:Distribution</code> entries; the five <code>dcp:</code> terms are the only additions.</p>
+            <pre class="code" id="jsonld"></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Open Data DCP · DCP 0.1 · DCAT 3 · open standards · no paid services</span>
+      <nav class="footer-links" aria-label="Project links">
+        <a href="/docs.html">Docs</a>
+        <a href="https://github.com/roosiq/open-data-dcp" target="_blank" rel="noopener">GitHub</a>
+        <a href="/dcp/catalog" target="_blank" rel="noopener">Catalog JSON-LD</a>
+        <a href="/dcp/openapi.json" target="_blank" rel="noopener">OpenAPI</a>
+        <a href="/spec.md" target="_blank" rel="noopener">Spec</a>
+        <a href="/dcp" target="_blank" rel="noopener">/dcp</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+  <script type="module" src="/questions.js"></script>
+</body>
+</html>

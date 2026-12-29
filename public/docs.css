@@ -1,0 +1,64 @@
+/* Docs page for Open Data DCP — shares the Signal Atlas tokens from style.css. */
+.docs-top .topbar-inner { justify-content: space-between; }
+.docs-top .brand { pointer-events: auto; }
+.docs-page { padding: 30px 0 72px; }
+.docs-layout {
+  display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 46px; align-items: start;
+  max-width: 1140px; margin: 0 auto;
+}
+.docs-toc { position: sticky; top: 86px; display: flex; flex-direction: column; gap: 10px; }
+.docs-toc h2 {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--muted); font-weight: 700;
+}
+.docs-toc nav { display: flex; flex-direction: column; gap: 2px; border-left: 1px solid var(--line); }
+.docs-toc a {
+  display: block; padding: 5px 0 5px 12px; margin-left: -1px;
+  border-left: 2px solid transparent; text-decoration: none;
+  color: var(--muted); font-size: 13px; line-height: 1.3;
+}
+.docs-toc a:hover { color: var(--ink); border-left-color: var(--accent); }
+.docs-main { min-width: 0; display: flex; flex-direction: column; gap: 30px; }
+.docs-main > header { display: flex; flex-direction: column; gap: 12px; padding-bottom: 8px; }
+.docs-main h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(38px, 5vw, 58px); letter-spacing: -0.03em; line-height: 1.02; }
+.docs-main h2 { font-family: var(--serif); font-weight: 600; font-size: 29px; letter-spacing: -0.02em; line-height: 1.12; }
+.docs-main h3 { font-size: 12px; letter-spacing: .08em; margin-top: 4px; }
+.docs-main p { max-width: 72ch; color: var(--ink); font-size: 14.5px; line-height: 1.65; }
+.docs-main p.muted, .docs-main .muted { color: var(--muted); }
+.docs-main a { color: var(--accent-ink); text-underline-offset: 2px; }
+.docs-main ul, .docs-main ol { margin: 6px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; max-width: 72ch; }
+.docs-main li { font-size: 14.5px; line-height: 1.55; }
+.docs-section { display: flex; flex-direction: column; gap: 12px; padding-top: 26px; border-top: 1px solid var(--line); scroll-margin-top: 86px; }
+.docs-section:first-of-type { padding-top: 0; border-top: 0; }
+.plain-words {
+  border-left: 2px solid var(--accent); padding: 12px 14px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.plain-words strong { font-family: var(--mono); font-size: 10.5px; letter-spacing: .09em; text-transform: uppercase; color: var(--accent-ink); }
+.plain-words p { font-size: 14.5px; color: var(--ink); }
+.docs-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+.docs-table th, .docs-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.docs-table th { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.docs-table td code { white-space: normal; }
+.docs-code { border: 1px solid var(--line); border-radius: 12px; overflow: auto; background: var(--code-bg); }
+.docs-code pre { margin: 0; border: 0; border-radius: 0; max-height: none; padding: 15px 16px; background: transparent; }
+.docs-figure { margin: 4px 0 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel); }
+.docs-figure img { width: 100%; height: auto; display: block; }
+.docs-figure figcaption { padding: 9px 12px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); }
+.docs-callout { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--panel); }
+.docs-callout strong { display: block; margin-bottom: 4px; }
+.docs-footer-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; }
+@media (max-width: 900px) {
+  .docs-layout { grid-template-columns: 1fr; gap: 22px; }
+  .docs-toc { position: static; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+  .docs-toc nav { flex-direction: row; flex-wrap: wrap; gap: 4px 10px; border-left: 0; }
+  .docs-toc a { border-left: 0; padding: 4px 6px; background: var(--chip); border-radius: 6px; }
+}
+@media (max-width: 700px) {
+  .docs-page { padding-top: 18px; }
+  .docs-table { display: block; overflow-x: auto; }
+  .docs-main h2 { font-size: 25px; }
+  .docs-top .topbar-inner { height: auto; min-height: 58px; flex-wrap: wrap; padding: 8px 0; }
+  .docs-top .topnav { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+}

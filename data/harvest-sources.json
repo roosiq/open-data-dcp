@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "indexVersion": "v1",
+  "seed": "v1-2026-12-28",
+  "sample": {
+    "targetPerPortal": 200,
+    "maxPerSource": 3000,
+    "shardRecords": 500,
+    "shardBytes": 1048576,
+    "lookupBytes": 524288,
+    "maxPostingsPerKey": 200,
+    "maxShardsPerQuery": 8,
+    "maxDistributionsPerRecord": 20,
+    "timeoutMs": 20000,
+    "strata": ["targeted", "theme", "format", "publisher", "recency", "language", "geography"]
+  },
+  "sources": [
+    {
+      "order": 1,
+      "source": "data.gov",
+      "apiKind": "datagov-search-cursor-after",
+      "catalogUrl": "https://catalog.data.gov/",
+      "tool": "cursor-after",
+      "paging": {
+        "mode": "cursor-after",
+        "cursorParam": "after",
+        "perPage": 50,
+        "maxPages": 3,
+        "rewind": false
+      },
+      "enabled": true,
+      "target": 200,
+      "maxRecords": 3000,
+      "timeoutMs": 20000,
+      "stalenessDays": 7,
+      "metadataLicence": {
+        "rawId": "us-gov-work",
+        "rawLabel": "US Government work / public domain catalog metadata",
+        "url": "https://www.usa.gov/government-copyright"
+      },
+      "liveSearch": { "available": true, "paging": "cursor-after", "bounded": true },
+      "queries": [
+        {
+          "id": "baby-names-ca",
+          "label": "California most popular baby names",
+          "query": "baby names california",
+          "target": 1,
+          "perPage": 10,
+          "maxPages": 1,
+          "fetchFactor": 2,
+          "requiredSlugs": ["most-popular-baby-names"]
+        },
+        {
+          "id": "ssa-baby-names",
+          "label": "SSA baby names",
+          "query": "SSA baby names",
+          "target": 3,
+          "perPage": 10,
+          "maxPages": 1,
+          "fetchFactor": 2,
+          "requiredSlugs": [
+            "baby-names-from-social-security-card-applications-territory-data",
+            "baby-names-from-social-security-card-applications-national-data",
+            "baby-names-from-social-security-card-applications-state-and-district-of-columbia-data"
+          ]
+        },
+        {
+          "id": "unemployment",
+          "label": "Unemployment",
+          "query": "unemployment",
+          "target": 60,
+          "perPage": 50,
+          "maxPages": 2,
+          "fetchFactor": 1.3
+        },
+        {
+          "id": "air-quality",
+          "label": "Air quality",
+          "query": "air quality",
+          "target": 60,
+          "perPage": 50,
+          "maxPages": 2,
+          "fetchFactor": 1.3
+        },
+        {
+          "id": "jobless",
+          "label": "Jobless",
+          "query": "jobless",
+          "target": 1,
+          "perPage": 10,
+          "maxPages": 1,
+          "fetchFactor": 2
+        },
+        {
+          "id": "population",
+          "label": "Population",
+          "query": "population",
+          "target": 75,
+          "perPage": 50,
+          "maxPages": 2,
+          "fetchFactor": 1.3
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "source": "data.europa.eu",
+      "apiKind": "eu-hub-search-page-limit",
+      "catalogUrl": "https://data.europa.eu/",
+      "tool": "eu-page-limit",
+      "paging": {
+        "mode": "eu-page-limit",
+        "pageParam": "page",
+        "limitParam": "limit",
+        "limit": 50,
+        "maxPages": 5,
+        "rewind": false
+      },
+      "enabled": true,
+      "target": 200,
+      "maxRecords": 3000,
+      "timeoutMs": 20000,
+      "stalenessDays": 7,
+      "metadataLicence": {
+        "rawId": "eu-portal-metadata",
+        "rawLabel": "data.europa.eu catalog metadata",
+        "url": "https://data.europa.eu/en/terms-and-conditions"
+      },
+      "liveSearch": { "available": true, "paging": "eu-page-limit", "bounded": true },
+      "queries": [
+        {
+          "id": "europe-population",
+          "label": "Europe population",
+          "query": "population",
+          "target": 200,
+          "limit": 50,
+          "maxPages": 5,
+          "fetchFactor": 1.2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "source": "open.canada.ca",
+      "apiKind": "ckan-package-search-start-rows",
+      "catalogUrl": "https://open.canada.ca/data/en/dataset",
+      "tool": "ckan-start-rows",
+      "paging": {
+        "mode": "ckan-start-rows",
+        "startParam": "start",
+        "rowsParam": "rows",
+        "rows": 100,
+        "maxPages": 2,
+        "rewind": false
+      },
+      "enabled": true,
+      "target": 200,
+      "maxRecords": 3000,
+      "timeoutMs": 20000,
+      "stalenessDays": 7,
+      "metadataLicence": {
+        "rawId": "ca-ogl-lgo",
+        "rawLabel": "Open Government Licence – Canada",
+        "url": "https://open.canada.ca/en/open-government-licence-canada"
+      },
+      "liveSearch": { "available": true, "paging": "ckan-start-rows", "bounded": true },
+      "socrataMetadata": {
+        "enabled": true,
+        "viewIds": ["emf8-vmuy"],
+        "timeoutMs": 15000
+      },
+      "queries": [
+        {
+          "id": "baby-names-canada",
+          "label": "Canada Nova Scotia baby names",
+          "query": "NS Top Twenty Baby Names",
+          "target": 5,
+          "rows": 10,
+          "maxPages": 1,
+          "fetchFactor": 2,
+          "requiredIds": ["d4935570-ff39-d216-3500-c8d1de513dc2"]
+        },
+        {
+          "id": "unemployment",
+          "label": "Unemployment",
+          "query": "unemployment",
+          "target": 75,
+          "rows": 100,
+          "maxPages": 1,
+          "fetchFactor": 1.2
+        },
+        {
+          "id": "air-quality",
+          "label": "Air quality",
+          "query": "air quality",
+          "target": 60,
+          "rows": 100,
+          "maxPages": 1,
+          "fetchFactor": 1.2
+        },
+        {
+          "id": "population",
+          "label": "Population",
+          "query": "population",
+          "target": 60,
+          "rows": 100,
+          "maxPages": 1,
+          "fetchFactor": 1.2
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "source": "statcan",
+      "apiKind": "statcan-wds-offline-full-snapshot",
+      "catalogUrl": "https://www150.statcan.gc.ca/t1/wds/rest/getAllCubesListLite",
+      "tool": "statcan-offline-full-snapshot",
+      "snapshotUrl": "https://www150.statcan.gc.ca/t1/wds/rest/getAllCubesListLite",
+      "paging": {
+        "mode": "offline-full-snapshot",
+        "maxPages": 1,
+        "rewind": false
+      },
+      "enabled": true,
+      "target": 200,
+      "maxRecords": 3000,
+      "timeoutMs": 20000,
+      "stalenessDays": 7,
+      "metadataLicence": {
+        "rawId": "statcan-open-licence",
+        "rawLabel": "Statistics Canada Open Licence",
+        "url": "https://www.statcan.gc.ca/en/reference/licence"
+      },
+      "liveSearch": {
+        "available": false,
+        "paging": null,
+        "bounded": false,
+        "reason": "no-bounded-live-endpoint"
+      },
+      "queries": [
+        {
+          "id": "statcan-population",
+          "label": "Population cubes",
+          "titleContains": ["population", "demographic"],
+          "target": 20
+        },
+        {
+          "id": "statcan-unemployment",
+          "label": "Unemployment cubes",
+          "titleContains": ["unemployment", "employment", "labour force", "labor force"],
+          "target": 20
+        },
+        {
+          "id": "statcan-air-quality",
+          "label": "Air quality cubes",
+          "titleContains": ["air quality", "air pollutant", "ozone", "particulate"],
+          "target": 10
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "source": "registry",
+      "apiKind": "registry-local-enumeration",
+      "catalogUrl": "https://open-data-dcp.r-k-cook.workers.dev/dcp/datasets",
+      "tool": "registry-local",
+      "paging": {
+        "mode": "registry-local",
+        "maxPages": 1,
+        "rewind": false
+      },
+      "enabled": true,
+      "exhaustive": true,
+      "target": null,
+      "maxRecords": 3000,
+      "timeoutMs": 0,
+      "stalenessDays": 0,
+      "metadataLicence": {
+        "rawId": "registry-per-dataset",
+        "rawLabel": "Per-dataset licence claims from the local dataset registry",
+        "url": "https://open-data-dcp.r-k-cook.workers.dev/"
+      },
+      "liveSearch": {
+        "available": false,
+        "paging": null,
+        "bounded": false,
+        "reason": "local-registry-not-live"
+      },
+      "queries": []
+    }
+  ]
+}

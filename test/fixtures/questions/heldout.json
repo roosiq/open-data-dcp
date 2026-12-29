@@ -1,0 +1,1071 @@
+{
+  "version": 1,
+  "description": "Held-out generalization and adversarial evaluation corpus for the open-data question flow. Question strings are intentionally distinct from runtime rules. Offline checks exercise the planner, ontology resolution, hybrid search lanes over harvested metadata, and synthetic validate/calculate fixtures. Live outcome checks are opt-in via scripts/evaluate-questions.mjs --live and are never run by npm test.",
+  "harvestedIndex": "public/index/v1",
+  "recordIds": [
+    "open.canada.ca:d4935570-ff39-d216-3500-c8d1de513dc2",
+    "socrata:emf8-vmuy",
+    "registry:eurostat:demo_gind",
+    "data.europa.eu:01_02_pop_legale-ssd",
+    "data.europa.eu:01_02_pop_residante_1900_2000-ssd",
+    "statcan:10100073",
+    "data.gov:baby-names-from-social-security-card-applications-national-data"
+  ],
+  "fixtures": {
+    "sourceOpen": {
+      "distribution": {
+        "key": "test:heldout-dist",
+        "url": "https://example.test/heldout.csv",
+        "title": "Held-out synthetic distribution",
+        "format": "CSV",
+        "mediaType": "text/csv"
+      },
+      "dataset": {
+        "key": "test:heldout-dataset",
+        "title": "Held-out synthetic dataset",
+        "publisher": "Held-out Synthetic Statistics Office"
+      },
+      "licenceClaim": {
+        "status": "confirmed-open",
+        "normalizedId": "test-open",
+        "url": "https://example.test/licence",
+        "commercial": true,
+        "shareAlike": false,
+        "evidenceUrl": "https://example.test/licence",
+        "credit": "Held-out Synthetic Statistics Office, test open licence"
+      },
+      "geography": "geography:fr",
+      "unit": "unit:persons",
+      "measure": "measure:population",
+      "rowMeaning": "rowMeaning:population-by-country-year",
+      "period": { "kind": "date", "date": "2023-01-01", "label": "Population on 1 January 2023" },
+      "coverage": { "complete": true, "years": [2020, 2025], "geographies": ["geography:fr"] },
+      "measureColumn": "value",
+      "periodColumn": "year",
+      "geographyColumn": "geo",
+      "unitColumn": "unit"
+    },
+    "tablePopulation2023": {
+      "columns": [
+        { "name": "geo", "type": "string" },
+        { "name": "year", "type": "integer" },
+        { "name": "value", "type": "integer" },
+        { "name": "unit", "type": "string" }
+      ],
+      "rows": [["FR", 2023, 68000000, "persons"]],
+      "truncated": false,
+      "complete": true,
+      "truncationReasons": [],
+      "lateJsonKeys": [],
+      "columnsDropped": 0,
+      "arrayCapHits": 0,
+      "coercion": { "ruleVersion": "coercion-1", "appliedRows": 0, "rejectedRows": 0, "markers": {}, "lossy": false },
+      "retrievedAt": "2026-12-28T19:00:00Z"
+    },
+    "tablePortugal2023": {
+      "columns": [
+        { "name": "geo", "type": "string" },
+        { "name": "year", "type": "integer" },
+        { "name": "value", "type": "integer" },
+        { "name": "unit", "type": "string" }
+      ],
+      "rows": [
+        ["PT", 2023, 10500000, "persons"],
+        ["FR", 2023, 68000000, "persons"],
+        ["PT", 2022, 10400000, "persons"]
+      ],
+      "truncated": false,
+      "complete": true,
+      "truncationReasons": [],
+      "lateJsonKeys": [],
+      "columnsDropped": 0,
+      "arrayCapHits": 0,
+      "coercion": { "ruleVersion": "coercion-1", "appliedRows": 0, "rejectedRows": 0, "markers": {}, "lossy": false },
+      "retrievedAt": "2026-12-28T19:00:00Z"
+    },
+    "tableEmpty": {
+      "columns": [
+        { "name": "geo", "type": "string" },
+        { "name": "year", "type": "integer" },
+        { "name": "value", "type": "integer" },
+        { "name": "unit", "type": "string" }
+      ],
+      "rows": [],
+      "truncated": false,
+      "complete": true,
+      "truncationReasons": [],
+      "lateJsonKeys": [],
+      "columnsDropped": 0,
+      "arrayCapHits": 0,
+      "coercion": { "ruleVersion": "coercion-1", "appliedRows": 0, "rejectedRows": 0, "markers": {}, "lossy": false },
+      "retrievedAt": "2026-12-28T19:00:00Z"
+    },
+    "tableMetadataOnly": {
+      "columns": [],
+      "rows": [],
+      "truncated": false,
+      "complete": false,
+      "truncationReasons": [],
+      "lateJsonKeys": [],
+      "columnsDropped": 0,
+      "arrayCapHits": 0,
+      "coercion": { "ruleVersion": "coercion-1", "appliedRows": 0, "rejectedRows": 0, "markers": {}, "lossy": false },
+      "retrievedAt": "2026-12-28T19:00:00Z"
+    },
+    "tableItaly2021": {
+      "columns": [
+        { "name": "geo", "type": "string" },
+        { "name": "year", "type": "integer" },
+        { "name": "value", "type": "integer" },
+        { "name": "unit", "type": "string" }
+      ],
+      "rows": [["IT", 2021, 59000000, "persons"]],
+      "truncated": false,
+      "complete": true,
+      "truncationReasons": [],
+      "lateJsonKeys": [],
+      "columnsDropped": 0,
+      "arrayCapHits": 0,
+      "coercion": { "ruleVersion": "coercion-1", "appliedRows": 0, "rejectedRows": 0, "markers": {}, "lossy": false },
+      "retrievedAt": "2026-12-28T19:00:00Z"
+    },
+    "contextNs2024": {
+      "version": 1,
+      "slots": {
+        "operation": "rank",
+        "measure": ["measure:name-count"],
+        "geography": ["geography:ca-ns"],
+        "period": { "kind": "year", "year": 2024 },
+        "dimensions": ["dimension:sex-girls"],
+        "population": [],
+        "unit": ["unit:count"],
+        "rowMeaning": ["rowMeaning:name-rank"],
+        "rank": { "n": 5, "ensureTies": true },
+        "filters": {}
+      }
+    },
+    "contextCa2023": {
+      "version": 1,
+      "slots": {
+        "operation": "rank",
+        "measure": ["measure:name-count"],
+        "geography": ["geography:us-ca"],
+        "period": { "kind": "year", "year": 2023 },
+        "dimensions": ["dimension:sex-girls"],
+        "population": [],
+        "unit": ["unit:count"],
+        "rowMeaning": ["rowMeaning:name-rank"],
+        "rank": { "n": 5, "ensureTies": true },
+        "filters": {}
+      },
+      "selectedCandidateId": "cand-ca-review"
+    },
+    "contextCa2023Live": {
+      "version": 1,
+      "slots": {
+        "operation": "rank",
+        "measure": ["measure:name-count"],
+        "geography": ["geography:us-ca"],
+        "period": { "kind": "year", "year": 2023 },
+        "dimensions": ["dimension:sex-girls"],
+        "population": [],
+        "unit": ["unit:count"],
+        "rowMeaning": ["rowMeaning:name-rank"],
+        "rank": { "n": 5, "ensureTies": true },
+        "filters": {}
+      }
+    },
+    "contextMultiGeo": {
+      "version": 1,
+      "slots": {
+        "operation": "lookup",
+        "measure": ["measure:population"],
+        "geography": ["geography:de", "geography:fr"],
+        "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+        "dimensions": [],
+        "population": [],
+        "unit": ["unit:persons"],
+        "rowMeaning": ["rowMeaning:population-by-country-year"],
+        "rank": null,
+        "filters": {}
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "ns-names-2024-paraphrase",
+      "category": "acceptance",
+      "question": "Which five girls' names were most common in Nova Scotia in 2024?",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:ca-ns"],
+            "period": { "kind": "year", "year": 2024 },
+            "dimensions": ["dimension:sex-girls"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "search": {
+          "harvestedCandidates": {
+            "source": "open.canada.ca",
+            "kind": "distribution",
+            "concepts": ["measure:name-count", "geography:ca-ns"],
+            "min": 1
+          }
+        },
+        "outcome": {
+          "expected": "answered",
+          "answer": "table",
+          "rows": [
+            [1, "CHARLOTTE", 35],
+            [2, "AMELIA", 31],
+            [3, "ISLA", 29],
+            [3, "OLIVIA", 29],
+            [5, "IVY", 27]
+          ],
+          "outcomeSource": "publisher export preserves given names in uppercase; live CLI compares exact rows"
+        }
+      }
+    },
+    {
+      "id": "ns-names-2025-followup",
+      "category": "followup",
+      "question": "How about 2025 instead?",
+      "contextRef": "contextNs2024",
+      "followupOf": "ns-names-2024-paraphrase",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:ca-ns"],
+            "period": { "kind": "year", "year": 2025 },
+            "dimensions": ["dimension:sex-girls"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": [
+            { "type": "period", "from": { "kind": "year", "year": 2024 }, "to": { "kind": "year", "year": 2025 } }
+          ]
+        },
+        "outcome": {
+          "expected": "answered",
+          "answer": "table",
+          "rows": [
+            [1, "CHARLOTTE", 43],
+            [2, "VIOLET", 32],
+            [3, "LAINEY", 26],
+            [4, "AVA", 25],
+            [5, "AMELIA", 24],
+            [5, "IVY", 24],
+            [5, "LILY", 24],
+            [5, "NORA", 24]
+          ],
+          "minRowCount": 8,
+          "note": "2025 cutoff is 24 with four tied names; all eight qualifying rows are required"
+        }
+      }
+    },
+    {
+      "id": "germany-population-jan1-2023",
+      "category": "acceptance",
+      "question": "What was the resident population of Germany on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:de"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "concepts": {
+          "query": "population Germany",
+          "resolved": ["measure:population", "geography:de"]
+        },
+        "search": {
+          "harvestedCandidates": {
+            "source": "data.europa.eu",
+            "kind": "distribution",
+            "concepts": ["measure:population"],
+            "min": 100
+          },
+          "harvestedSourcePresent": { "source": "registry:eurostat:demo_gind" },
+          "harvestedRegistryEvidence": {
+            "source": "registry",
+            "recordKey": "registry:eurostat:demo_gind",
+            "distributionKey": "registry:eurostat:demo_gind:population",
+            "concepts": ["measure:population", "geography:de", "period:january-1", "unit:persons"],
+            "licenceStatus": "confirmed-open",
+            "min": 1
+          }
+        },
+        "outcome": { "expected": "answered", "answer": "table" }
+      }
+    },
+    {
+      "id": "canada-population-bare-year",
+      "category": "ambiguity",
+      "question": "How many people live in Canada in 2024?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:ca"],
+            "period": { "kind": "year", "year": 2024 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": { "reason": "population-reference-date", "field": "period", "minOptions": 3 },
+          "unresolved": ["period.referenceDate"],
+          "changes": []
+        },
+        "outcome": { "expected": "clarification", "answer": null }
+      }
+    },
+    {
+      "id": "california-names-unresolved-licence",
+      "category": "acceptance",
+      "question": "Which girls' names were most popular in California in 2023?",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:us-ca"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": ["dimension:sex-girls"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "outcome": { "expected": "ineligible-licence", "answer": null }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tablePopulation2023",
+        "sourceOverrides": {
+          "geography": "geography:us-ca",
+          "measure": "measure:name-count",
+          "rowMeaning": "rowMeaning:name-rank",
+          "unit": "unit:count",
+          "period": { "kind": "year", "year": 2023 },
+          "coverage": { "complete": true, "years": [2000, 2025], "geographies": ["geography:us-ca"] },
+          "licenceClaim": {
+            "status": "unknown",
+            "normalizedId": null,
+            "url": "https://example.test/general-terms",
+            "commercial": null,
+            "shareAlike": null,
+            "evidenceUrl": null,
+            "credit": "",
+            "rawLabel": "General terms; no confirmed open grant"
+          }
+        },
+        "tableOverrides": {
+          "columns": [
+            { "name": "YEAR", "type": "integer" },
+            { "name": "SEX", "type": "string" },
+            { "name": "FIRST NAME", "type": "string" },
+            { "name": "COUNT", "type": "integer" }
+          ],
+          "rows": [[2023, "F", "CanaryName", 9999]]
+        },
+        "expectOutcome": "ineligible-licence",
+        "expectedReasons": ["licence-not-confirmed-open"],
+        "noFigures": true
+      }
+    },
+    {
+      "id": "france-jobless-rate-synonym",
+      "category": "semantic",
+      "question": "Give me the jobless rate for France in 2022.",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:unemployment-rate"],
+            "geography": ["geography:fr"],
+            "period": { "kind": "year", "year": 2022 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "concepts": {
+          "query": "jobless rate",
+          "resolved": ["measure:unemployment-rate"],
+          "mustNotInclude": ["measure:quasi-jobless-households", "measure:unemployment-count"]
+        },
+        "search": {
+          "semantic": {
+            "concepts": ["measure:unemployment-rate"],
+            "minHits": 1,
+            "requireMatchedConcept": "measure:unemployment-rate"
+          }
+        },
+        "outcome": {
+          "allowed": ["answered", "not-found-in-searchable-sources", "unsupported-by-available-data", "ineligible-licence", "source-unavailable"]
+        }
+      },
+      "searchFixture": {
+        "docs": [
+          {
+            "nodeId": "distribution:fixture-unemployment",
+            "kind": "distribution",
+            "label": "unemployment rate series",
+            "fields": { "title": "unemployment rate series" },
+            "conceptIds": ["measure:unemployment-rate"]
+          },
+          {
+            "nodeId": "distribution:fixture-quasi",
+            "kind": "distribution",
+            "label": "quasi-jobless households rate",
+            "fields": { "title": "quasi-jobless households rate" },
+            "conceptIds": ["measure:quasi-jobless-households"]
+          }
+        ],
+        "query": "jobless rate",
+        "concepts": ["measure:unemployment-rate"],
+        "expect": {
+          "semanticInclude": ["distribution:fixture-unemployment"],
+          "semanticExclude": ["distribution:fixture-quasi"],
+          "lexicalInclude": ["distribution:fixture-quasi"],
+          "fusedOrder": ["distribution:fixture-unemployment", "distribution:fixture-quasi"]
+        }
+      }
+    },
+    {
+      "id": "quasi-jobless-distinct-measure",
+      "category": "negative",
+      "question": "How many quasi-jobless households were recorded in Germany in 2023?",
+      "expect": {
+        "planner": {
+          "operation": "total",
+          "slots": {
+            "measure": ["measure:quasi-jobless-households"],
+            "geography": ["geography:de"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "concepts": {
+          "query": "quasi-jobless households",
+          "resolved": ["measure:quasi-jobless-households"],
+          "mustNotInclude": ["measure:unemployment-rate"]
+        },
+        "search": {
+          "semantic": {
+            "concepts": ["measure:quasi-jobless-households"],
+            "minHits": 0,
+            "mustNotMatchConcept": "measure:unemployment-rate"
+          }
+        }
+      },
+      "searchFixture": {
+        "docs": [
+          {
+            "nodeId": "distribution:fixture-unemployment",
+            "kind": "distribution",
+            "label": "unemployment rate series",
+            "fields": { "title": "unemployment rate series" },
+            "conceptIds": ["measure:unemployment-rate"]
+          },
+          {
+            "nodeId": "distribution:fixture-quasi",
+            "kind": "distribution",
+            "label": "quasi-jobless households rate",
+            "fields": { "title": "quasi-jobless households rate" },
+            "conceptIds": ["measure:quasi-jobless-households"]
+          }
+        ],
+        "query": "quasi jobless households",
+        "concepts": ["measure:quasi-jobless-households"],
+        "expect": {
+          "semanticInclude": ["distribution:fixture-quasi"],
+          "semanticExclude": ["distribution:fixture-unemployment"]
+        }
+      }
+    },
+    {
+      "id": "france-inhabitants-multilingual",
+      "category": "multilingual",
+      "question": "How many inhabitants did France have on 1 January 2021?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:fr"],
+            "period": { "kind": "date", "year": 2021, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "concepts": {
+          "query": "inhabitants",
+          "resolved": ["measure:population"]
+        },
+        "search": {
+          "semantic": {
+            "concepts": ["measure:population"],
+            "minHits": 1,
+            "requireMatchedConcept": "measure:population"
+          },
+          "multilingual": {
+            "lexicalQuery": "Population résidante",
+            "source": "data.europa.eu",
+            "minHits": 1,
+            "requireNonEnglishEvidence": true
+          }
+        },
+        "outcome": {
+          "allowed": ["answered", "not-found-in-searchable-sources", "unsupported-by-available-data", "ineligible-licence", "source-unavailable"]
+        }
+      },
+      "searchFixture": {
+        "docs": [
+          {
+            "nodeId": "distribution:fixture-pop-fr",
+            "kind": "distribution",
+            "label": "Population résidante",
+            "fields": { "title": "Population résidante", "description": "Population résidante par commune" },
+            "conceptIds": ["measure:population"]
+          },
+          {
+            "nodeId": "dataset:fixture-inhabitants",
+            "kind": "dataset",
+            "label": "Inhabitants registry",
+            "fields": { "title": "Inhabitants registry" },
+            "conceptIds": []
+          }
+        ],
+        "query": "inhabitants",
+        "concepts": ["measure:population"],
+        "expect": {
+          "semanticInclude": ["distribution:fixture-pop-fr"],
+          "semanticExclude": ["dataset:fixture-inhabitants"],
+          "lexicalInclude": ["dataset:fixture-inhabitants"],
+          "lexicalExclude": ["distribution:fixture-pop-fr"]
+        }
+      }
+    },
+    {
+      "id": "georgia-ambiguous-place",
+      "category": "ambiguity",
+      "question": "What was the population of Georgia in 2021?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": [],
+            "period": { "kind": "year", "year": 2021 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": { "reason": "ambiguous-place", "field": "geography", "minOptions": 2 },
+          "unresolved": ["geography"],
+          "changes": []
+        },
+        "outcome": { "expected": "clarification", "answer": null }
+      }
+    },
+    {
+      "id": "london-ambiguous-place",
+      "category": "ambiguity",
+      "question": "What was the population of London in 2020?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": [],
+            "period": { "kind": "year", "year": 2020 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": { "reason": "ambiguous-place", "field": "geography", "minOptions": 2 },
+          "unresolved": ["geography"],
+          "changes": []
+        },
+        "outcome": { "expected": "clarification", "answer": null }
+      }
+    },
+    {
+      "id": "deictic-there-ambiguous",
+      "category": "ambiguity",
+      "question": "Same figure for there.",
+      "contextRef": "contextMultiGeo",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:de", "geography:fr"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": ["unit:persons"],
+            "rowMeaning": ["rowMeaning:population-by-country-year"],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": { "reason": "ambiguous-reference", "field": "geography", "minOptions": 2 },
+          "unresolved": ["geography"],
+          "changes": []
+        },
+        "outcome": { "expected": "clarification", "answer": null }
+      }
+    },
+    {
+      "id": "combined-period-filter-followup",
+      "category": "followup",
+      "question": "Now show me boys for 2023",
+      "contextRef": "contextNs2024",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:ca-ns"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": ["dimension:sex-boys"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": [
+            { "type": "period", "from": { "kind": "year", "year": 2024 }, "to": { "kind": "year", "year": 2023 } },
+            { "type": "filter", "from": ["dimension:sex-girls"], "to": ["dimension:sex-boys"] }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nationwide-followup-no-state-relabel",
+      "category": "followup",
+      "question": "What about nationwide?",
+      "contextRef": "contextCa2023",
+      "liveContextRef": "contextCa2023Live",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:us"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": ["dimension:sex-girls"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": [
+            { "type": "geography", "from": ["geography:us-ca"], "to": ["geography:us"] }
+          ]
+        },
+        "outcome": {
+          "allowed": ["answered", "not-found-in-searchable-sources", "unsupported-by-available-data", "ineligible-licence", "source-unavailable"],
+          "mustNotContainScope": "geography:us-ca"
+        }
+      }
+    },
+    {
+      "id": "source-switch-candidate-followup",
+      "category": "followup",
+      "question": "Switch to candidate alpha-beta-2",
+      "contextRef": "contextCa2023",
+      "expect": {
+        "planner": {
+          "operation": "rank",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:us-ca"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": ["dimension:sex-girls"],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": { "n": 5, "ensureTies": true },
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": [
+            { "type": "source", "from": "cand-ca-review", "to": "alpha-beta-2" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "negative-unknown-measure",
+      "category": "negative",
+      "question": "What was the rainfall in Spain in 2023?",
+      "expect": {
+        "planner": {
+          "operation": "discover",
+          "slots": {
+            "measure": [],
+            "geography": ["geography:es"],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": ["measure"],
+          "changes": []
+        },
+        "outcome": {
+          "allowed": ["not-found-in-searchable-sources", "unsupported-by-available-data", "clarification"]
+        }
+      }
+    },
+    {
+      "id": "negative-unknown-measure-place",
+      "category": "negative",
+      "question": "How many unicorns live in Atlantis in 2023?",
+      "expect": {
+        "planner": {
+          "operation": "discover",
+          "slots": {
+            "measure": [],
+            "geography": [],
+            "period": { "kind": "year", "year": 2023 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": ["measure", "geography"],
+          "changes": []
+        },
+        "outcome": {
+          "allowed": ["not-found-in-searchable-sources", "unsupported-by-available-data", "clarification"]
+        }
+      }
+    },
+    {
+      "id": "synthetic-portugal-answered",
+      "category": "synthetic",
+      "question": "What was the population of Portugal on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:pt"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tablePortugal2023",
+        "sourceOverrides": {
+          "geography": "geography:pt",
+          "coverage": { "complete": true, "years": [2020, 2025], "geographies": ["geography:pt"] }
+        },
+        "expectOutcome": "answered",
+        "expectedRows": [["PT", 2023, "persons", 10500000]],
+        "forbiddenValues": [10400000, 68000000]
+      }
+    },
+    {
+      "id": "fixture-metadata-only",
+      "category": "negative",
+      "question": "How many residents did France have on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:fr"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tableMetadataOnly",
+        "expectOutcome": "unsupported-by-available-data",
+        "expectedReasons": ["table-not-readable"],
+        "noFigures": true
+      }
+    },
+    {
+      "id": "fixture-empty",
+      "category": "negative",
+      "question": "How many residents did Germany have on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:de"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tableEmpty",
+        "sourceOverrides": {
+          "geography": "geography:de",
+          "coverage": { "complete": true, "years": [2020, 2025], "geographies": ["geography:de"] }
+        },
+        "expectOutcome": "empty",
+        "expectedReasons": ["empty"],
+        "noFigures": true
+      }
+    },
+    {
+      "id": "fixture-no-qualifying-rows",
+      "category": "negative",
+      "question": "How many residents did Italy have on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:it"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tableItaly2021",
+        "sourceOverrides": {
+          "geography": "geography:it",
+          "coverage": { "complete": true, "years": [2020, 2025], "geographies": ["geography:it"] }
+        },
+        "expectOutcome": "no-qualifying-rows",
+        "expectedReasons": ["no-qualifying-rows"],
+        "noFigures": true
+      }
+    },
+    {
+      "id": "fixture-source-unavailable",
+      "category": "negative",
+      "question": "How many residents did Spain have on 1 January 2023?",
+      "expect": {
+        "planner": {
+          "operation": "lookup",
+          "slots": {
+            "measure": ["measure:population"],
+            "geography": ["geography:es"],
+            "period": { "kind": "date", "year": 2023, "month": 1, "day": 1 },
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        }
+      },
+      "fixture": {
+        "sourceRef": "sourceOpen",
+        "tableRef": "tablePopulation2023",
+        "sourceOverrides": {
+          "geography": "geography:es",
+          "coverage": { "complete": true, "years": [2020, 2025], "geographies": ["geography:es"] },
+          "unavailable": true,
+          "reason": "upstream timeout (mock)"
+        },
+        "expectOutcome": "source-unavailable",
+        "expectedReasons": ["source-unavailable"],
+        "noFigures": true
+      }
+    },
+    {
+      "id": "coverage-open-canada-discovery",
+      "category": "coverage",
+      "question": "Find datasets about baby names in Nova Scotia",
+      "expect": {
+        "planner": {
+          "operation": "discover",
+          "slots": {
+            "measure": ["measure:name-count"],
+            "geography": ["geography:ca-ns"],
+            "period": null,
+            "dimensions": [],
+            "population": [],
+            "unit": ["unit:count"],
+            "rowMeaning": ["rowMeaning:name-rank"],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "concepts": {
+          "query": "baby names Nova Scotia",
+          "resolved": ["measure:name-count", "geography:ca-ns"]
+        },
+        "search": {
+          "harvestedCandidates": {
+            "source": "open.canada.ca",
+            "kind": "distribution",
+            "concepts": ["measure:name-count", "geography:ca-ns"],
+            "min": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "coverage-statcan-offline-discovery",
+      "category": "coverage",
+      "question": "Find datasets about commodity price index",
+      "expect": {
+        "planner": {
+          "operation": "discover",
+          "slots": {
+            "measure": [],
+            "geography": [],
+            "period": null,
+            "dimensions": [],
+            "population": [],
+            "unit": [],
+            "rowMeaning": [],
+            "rank": null,
+            "filters": {}
+          },
+          "clarification": null,
+          "unresolved": [],
+          "changes": []
+        },
+        "search": {
+          "lexical": {
+            "query": "commodity price index",
+            "minHits": 1,
+            "mustInclude": ["dataset:statcan:10100073"]
+          },
+          "offlineOnlySource": {
+            "source": "statcan",
+            "minDatasets": 100,
+            "maxDistributions": 0
+          }
+        }
+      }
+    }
+  ]
+}

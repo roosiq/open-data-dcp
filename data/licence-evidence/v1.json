@@ -1,0 +1,3681 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T18:58:28Z",
+  "evidence": [
+    {
+      "evidenceId": "cand-v1-0001",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:03712020-6100-45b5-ac61-9239de6b6dd3:239da713-5b19-4b39-8544-5de4cf9a1d2c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0002",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:03712020-6100-45b5-ac61-9239de6b6dd3:838e5e27-30c3-4d69-a89d-af62965a2465"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0003",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:06929c37-8fb4-42ab-b266-73e7ed667a52:3e538db6-d37d-4ad9-812c-31a626fc1725"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0004",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:06929c37-8fb4-42ab-b266-73e7ed667a52:5e429f82-27b2-48f7-a47b-27e869871494"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0005",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:06929c37-8fb4-42ab-b266-73e7ed667a52:8c08d5e8-dd5f-4bd8-8765-07f5187542ba"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0006",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:06929c37-8fb4-42ab-b266-73e7ed667a52:df64d332-0f36-4467-9bd9-220ad3bfe389"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0007",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:0b0779f0-24b9-4a82-b079-c1e604a308b9~~1:099bb1a0-ec10-4cfe-8557-756ae26704b0"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0008",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:0b0779f0-24b9-4a82-b079-c1e604a308b9~~1:660e374d-93b7-4a7e-aa94-c7dfd23fc380"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0009",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:0b0779f0-24b9-4a82-b079-c1e604a308b9~~1:9fcfe050-78de-4576-861c-534af92f55b8"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0010",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:0b0779f0-24b9-4a82-b079-c1e604a308b9~~1:ebef2a44-97b0-4cf2-97d5-b95755956594"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0011",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:27042fa1-12eb-49b3-a4b9-66deec48a2a4:da0d49f4-7ba3-473b-9675-8a7e7d0d2193"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0012",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:30b8cca7-02bd-4793-a696-d5a2e75fd03f:3cbf982d-0c0c-4a7b-9679-be6a957ed7ac"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0013",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:36fdb83c-3b9f-4167-931d-796360f03813:2f016c25-ef1f-47c4-8060-3fcf173b4315"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0014",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:36fdb83c-3b9f-4167-931d-796360f03813:3f07e88d-e437-4505-a16f-ccbbde62d22c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0015",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:36fdb83c-3b9f-4167-931d-796360f03813:44fe9472-e33e-4bc6-86ab-5c9903bd1505"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0016",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:36fdb83c-3b9f-4167-931d-796360f03813:6daa8de0-8a8e-40c1-aa98-ac956919743d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0017",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:525b9719-1639-4f4a-99f3-9e5d39e813d7:5615128a-3a1b-45f4-a08e-2f2fb3c46bcf"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0018",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:7567faa4-f034-49aa-a99c-539b7ab47d30:8fa34b0a-1176-4abe-891e-1c2eb3de97f0"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0019",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:97daa073-6493-4345-a956-fbb3141b3273:2295f57b-2dec-4407-b6f5-fb927f17a180"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0020",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:aae66794-135c-4d03-8d50-26ca3cb58af2:434326ab-4522-436e-b9bb-0a2556f99a9b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0021",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:arsls-picc-popolazione-studio-coorte-prospettica:19da1e02-6487-4302-bc42-dd010831a128"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0022",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:19b476fe-e5a6-474e-b31b-a3225f7a5057"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0023",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:40b804b2-e605-4933-9f0f-d77cb4ad442f"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0024",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:7236d99f-a8d9-4efd-b86b-9af791b0e05c"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0025",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:7f143d80-7050-4a7c-914a-92a650e8be15"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0026",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:8c5a044a-1936-4b18-a950-00962ea1ef1e"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0027",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:assapcbz-population~~1:97158928-618a-472f-b428-514fd5d0dba5"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0028",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-a145-comune-di-albenga-tassi-popolazione-residente:2e6a1c5c-5e52-4eb0-a27b-70f772590487"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0029",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-a159-comune-di-albiate-popolazione-residente:23788ebe-71c7-4437-b63f-144e90e108c7"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0030",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-a159-comune-di-albiate-tassi-popolazione-residente:74c65583-6f01-4d79-9fe6-f77b349abefa"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0031",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-a459-comune-di-arzignano-tassi-popolazione-residente:7119cdc1-d477-4ac3-a020-56098a94091e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0032",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-a802-comune-di-bernareggio-tassi-popolazione-residente:92812466-6a98-4b95-bc65-aaf7ff1bd67e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0033",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-c895-comune-di-cologno-monzese-popolazione-residente:a87f534d-fc95-489b-9072-e337cc4bdf44"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0034",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-d013-comune-di-cormano-tassi-popolazione-residente:effaf1f7-a13b-414e-a529-b5de37ac0f5f"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0035",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-d607-comune-di-fiorano-modenese-popolazione-residente:a67a8470-352e-4de9-a595-de501c2f1d7c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0036",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-d634-comune-di-flero-popolazione-residente:c140f637-df68-446c-9e3d-1629416cafc7"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0037",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-d634-comune-di-flero-tassi-popolazione-residente:0c856a54-8f64-4c37-9258-d2c337cb0c4d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0038",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-e496-comune-di-laveno-mombello-censimento-popolazione:e1e75f24-970f-4fbd-98fb-60b1bfea8068"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0039",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-f503-comune-di-montefiorino-popolazione-residente:38b87251-2b2d-4f87-903e-a70a40dcb30e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0040",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c-g087-comune-orbassano-tassi-popolazione-residente:5aab230c-1390-4d87-9089-cd102fd09a43"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0041",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_a225-comune-di-altamura-conteggio-popolazione:cdce3d7b-4b0a-4cbd-8e22-100c9f6772e2"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0042",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_a674comunedibaronissiconteggiopopolazione:216df0c7-e1cd-49f8-a614-c2d9b1f6b9a2"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0043",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_a825-comune-di-besnate-conteggio-popolazione:0b3c4940-289b-4da1-94a1-89da6cffb3f7"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0044",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_b292-comune-di-bussero-conteggio-popolazione:65f74850-5489-4924-b68b-813695a5e7c9"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0045",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_b297-comune-di-bussoleno-conteggio-popolazione:6c222242-1b38-4a85-9ab6-f39def61aa69"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0046",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_c986-comune-di-corbetta-conteggio-popolazione:feebdf3c-4173-493f-92f5-d35988509409"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0047",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_d024-comune-di-tarquinia-conteggio-popolazione:bed1b82b-da36-4aae-833f-0dfe5b2f4f0b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0048",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_d789-comune-di-frattamaggiore-conteggio-popolazione:0cb28cda-1c89-4ba7-ade2-316ca01b7a76"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0049",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e047-popolazione:eebc1053-febe-4174-8eca-17acb7f5449b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0050",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e171-comune-di-grezzana-conteggio-popolazione:024de651-97fe-4da4-ac77-aa8eebcedf8b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0051",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e379-comune-di-ivrea-conteggio-popolazione:d03ddc00-122b-4c34-8972-c10308acb612"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0052",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e506-popolazione-scolastica-2022:48096c0d-9543-4676-bc23-30637e4a0dea"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0053",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e506-popolazione-scolastica-2022:aedbddab-6ec6-4bdc-96ce-d7879a7a54ce"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0054",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e506-popolazione-scolastica-a-s-2014-2015:e7dac4bf-2e38-4c89-a69b-d317b228f617"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0055",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e506-popolazione-scolastica-a-s-2018-2019:50022d67-645a-4f49-9f2c-5716c48976bf"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0056",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e506-popolazione-scolastica-a-s-2018-2019:aad5cb43-12dc-469e-bd28-24e1b15de963"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0057",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e630-popolazione:3a9b113a-8a1c-45fc-ab4c-9c97f18a5454"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0058",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e671-comune-di-longare-conteggio-popolazione:cb974986-bb9d-4b35-9dd3-4e729b77d24a"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0059",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_e734-comune-di-luino-conteggio-popolazione:02fb1336-6732-4cf8-bfd9-bf0cacd309cd"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0060",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_f611-comune-di-monterotondo-conteggio-popolazione:60010490-c2cf-4aba-b032-c87117529958"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0061",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_f712-comune-di-morbegno-conteggio-popolazione:1ceb4307-5dfd-4ffb-bc0a-a5bd90359c81"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0062",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g230-comune-di-pagani-conteggio-popolazione:27d36f85-886d-48c5-8ffd-0482a5e22f86"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0063",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-177:e4bdb23b-28e6-405c-a4fa-1301a5ffcc1d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0064",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-17:822afaf1-d1de-4888-8889-4b150149a640"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0065",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-180:ea685f61-5629-4c6a-af39-d3945df431f6"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0066",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-24:d31f722d-1168-46c5-a583-01c9c2dbc82c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0067",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-24:d4a5d3a8-6cc6-4db9-adda-2162aef70bd0"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0068",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-321:56f816a8-3056-4cf7-b824-fd23ada7312b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0069",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g273-d-861:8445500e-4924-4af4-93ae-6e0839f0cb19"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0070",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_g488-comune-di-peschiera-borromeo-conteggio-popolazione:6d360a92-afa5-4125-91da-1e2a5c3218ce"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0071",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i056-89449beac41811c7314334da377af2ba909fa2a2b321cafe5bd4bf39f5cc9955:943ca466-4104-477c-b961-a3cf2ad9850c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0072",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i330-comune-di-santeramo-in-colle-conteggio-popolazione:18ad00ac-ecf3-4f25-9c6f-4450ee9467f6"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0073",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i452_popolazione-residente-2018-per-sezione-di-censimento:c9082e59-6f5b-41eb-9a3a-847fdfecaa26"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0074",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i628comunediseriatemovimentoanagraficofebbraio2025:19ea30ef-28c9-4510-b4fc-350f539d1fbd"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0075",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i628comunediseriatemovimentoanagraficogennaio2025:68deee0d-5870-4d75-85e3-166fb9a2c176"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0076",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_i628comunediseriatemovimentoanagraficomarzo2025:a6248a78-891b-4a2b-9884-f46c2c6cc59d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0077",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:c_l434-comune-di-triuggio-conteggio-popolazione:df40a000-768b-430a-a92b-6aae53ae8efd"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0078",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-3nm6-h9ee:18ff3c2f-b3d4-4bb5-abaa-702d228aec7f"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0079",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-3nm6-h9ee:1fae641c-4a02-4ca8-8687-269889c2a5e9"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0080",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-3nm6-h9ee:aef25e9f-6d2f-41f8-a53b-55c2abc197a5"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0081",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-3nm6-h9ee:d14397a8-7fb1-4a4e-968b-8cbe7f4910aa"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0082",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-3nm6-h9ee:fc306d0c-bf00-47bf-8b00-46ebf8707e3f"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0083",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-jfm8-jiu4:25a73fa0-a3f2-42a0-97d4-7ebf578e8556"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0084",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-jfm8-jiu4:4df5c987-fb50-4979-a33d-052f929eb5ac"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0085",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-jfm8-jiu4:a839bcdc-9acb-44a9-a4a2-690e1a6de1fc"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0086",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-jfm8-jiu4:d2731926-712e-45d2-b2b5-d2c4ec87cfb1"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0087",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-jfm8-jiu4:d2b75dae-df6d-4f4c-839e-ea513003da67"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0088",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-r594-x5vy:32689798-1e3c-45d2-9b61-0a479ebeb97e"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0089",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-r594-x5vy:37eaa6ab-ab08-4ab1-87b2-8dc9b44e879f"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0090",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-r594-x5vy:3c4c7ebe-5d2c-402e-ad09-a3305a4cbd21"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0091",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-r594-x5vy:9b6345b8-08b7-4f44-81f7-f038308c7602"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0092",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:cmmi-r594-x5vy:de3affef-4c65-4bfb-a066-8c29c12bc0b1"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0093",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:0c92ef22-05d3-461e-936f-0bb545322168"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0094",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:3f100dfd-e667-4b53-b8ea-67a6a7aec058"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0095",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:4b54ec34-8cea-4c69-a591-28e33b93b676"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0096",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:506c2232-b206-4ba4-9283-3ce7c6f56b1c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0097",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:80e2edd8-e94a-4f47-8800-ac545e00a845"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0098",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:91930693-3b78-488c-addc-6a3b228aeec5"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0099",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:a9c9423f-772a-4aa8-bd64-de897b2096c5"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0100",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunecalcinaiapopolazioneresidente:dcd9627c-4f4f-4de4-86cd-f82540864110"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0101",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedibientinapopolazioneresidente:36071b9a-ac35-4dd6-b8e2-e81aa8f46c39"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0102",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedibientinapopolazioneresidente:ecfa2ef5-4100-49b7-82d2-d5fed3e89e28"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0103",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedibutipopolazioneresidentefasceet:36c4df4c-d94a-4f9e-a365-81f611307560"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0104",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedibutipopolazioneresidentefasceet:f88c09e3-1e24-4776-a0d8-89a8df90deae"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0105",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedicapannolipopolazioneresidente:d9a68c4d-7321-4a35-801c-839cd6ac93db"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0106",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedicapannolipopolazioneresidente:f94234eb-75dd-4317-8fd0-9ee4929ca00d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0107",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedichiannipopolazioneresidente:ee860a62-1ce2-497f-8353-98429d15ad80"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0108",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedichiannipopolazioneresidentefasceet:b47a0401-8cb6-4c6b-9b72-4711c3e4e225"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0109",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:2b55c519-2bcd-4048-a39e-44258388ac12"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0110",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:30c2ad0a-11d0-4d73-9b85-0aae898bfe05"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0111",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:b800b6b3-d550-4d2b-9e72-5d2318c71873"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0112",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:c5221e40-5212-47a6-9fd4-754deedfbf2d"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0113",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:cb48cb64-3e70-4753-9b01-7cf32e895b6a"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0114",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:d90ad7cf-0847-4b81-8333-a587b0ce27a9"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0115",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidente:fecc7aca-4005-405c-bbf2-188aeaa406a4"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0116",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:25d8cb73-b06b-4689-887d-605d961f5c4c"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0117",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:66ffb102-4c1b-4d4a-8b79-015fc8879fc9"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0118",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:92b26144-d117-4c16-a872-1658755868a0"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0119",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:c969b9c2-b484-400e-a2a9-3795aeef8e1f"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0120",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:cbcbb4ba-f404-44e7-9b9d-88f175207580"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0121",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:e2dbdc2c-9eda-4503-8a5c-9706344ab999"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0122",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:comunedipontederapopolazioneresidentefasceet:f17dcb70-c6b6-4c4e-a635-b9ecd93d7669"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0123",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:d4b8a5cc-4d71-4ea0-8c16-99d352178fcd:e3bb9404-2984-404b-a332-3f6bc133925a"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0124",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:de09e6f4-3de0-4c9a-a495-778a9601cd3d:68e69d06-276c-43a1-8109-b21cd7dab3a2"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0125",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:eb3ec418-26d0-449c-afac-ea1591313acf:2b2034ba-d339-4f07-9e41-edae92a7fb0e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0126",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:eb3ec418-26d0-449c-afac-ea1591313acf:4cad58fd-9753-47fa-8158-4672b717eb3b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0127",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:eb3ec418-26d0-449c-afac-ea1591313acf:6a32c19c-1449-4059-bd98-6f55c2801a6e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0128",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:eb3ec418-26d0-449c-afac-ea1591313acf:d7341baa-6023-4b5b-b1c0-a6cec661112e"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0129",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:efb52885-a112-402e-9286-e942227d6385:acd6aec3-a989-483b-b8cd-bfadc51475d9"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0130",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:es-gopeg-wfs-bu:d61bf3f9-5b59-480a-9f1f-465953fe525b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0131",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:0447d5c2-6056-4939-a5c2-7ac762ea35bc"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0132",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:1aa3d4ee-0671-45c6-8156-b7a110d0b9b3"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0133",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:22b97c48-c309-43b2-8f21-b191cc8b545b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0134",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:341f8fd6-8f68-40b1-b3ac-2443389d74e4"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0135",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:40443e13-3802-42ba-a257-5488c407ad14"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0136",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:aa5d38c1-439b-4309-ab5f-3338d9ba82a4"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0137",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:gis-naxos-mikres-kyklades-wms-naxosvec-sce_pol_d_anergias1_oiknmka_energos_plithysmo:cb17b4e8-ca24-45d4-8770-3b1d67d3200b"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0138",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:https-datosabiertos-navarra-es-dataset-poblacion-empadronada:150df027-086c-4121-b0c4-b6954e9d75ce"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0139",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:nbb-regpop:de464d7e-dd18-477d-8871-8afd1824fcf2"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0140",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:0c87bedb-7c23-4e66-b57d-1ebfd1331b20"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0141",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:3de8e79b-8cc0-4c48-9cd1-81b90a25915a"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0142",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:4a0629a6-7dfb-47f2-a00b-8720248980bd"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0143",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:73499123-35f2-450c-a84c-be6a7e6113e1"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0144",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:77e5e21c-ada9-4922-a568-3af18f5077f7"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0145",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:db217a49-a007-4647-bcaa-46ae8b5048a4"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0146",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-astat-officialresidentpopulation~~1:ecc5c921-65ad-4f79-a1d3-c114e6fd2471"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0147",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:260b3acf-d7b3-42ec-8bef-8059eb5acc2b"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0148",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:639777e8-f4c1-45f8-8376-40535cb0db59"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0149",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:6931039a-1417-454e-bbf9-49ccc447f03d"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0150",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:8f52376b-4240-4da4-a56c-b532a246aea9"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0151",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:9bba4e8f-317d-4bf7-ba8f-6e7ed8114944"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0152",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:a8ae2b36-58c7-4287-9970-83fe18b77b37"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0153",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:p_bz-inspire-pd-statisticaldistribution~~1:ed62a10a-9005-4b02-af17-e3af8796136b"
+      },
+      "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidenceQuote": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0"
+    },
+    {
+      "evidenceId": "cand-v1-0154",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:q11664-id:38543b71-be73-41cb-bf39-c994558e3dae"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0155",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:q11683-id:7347a72a-1132-4f52-a032-ed3500419598"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0156",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:q11683-id:c0f36723-6c2b-413e-9297-078a7bd1d742"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0157",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:r_liguri-d-360:22fee9ec-d68b-41be-b2f6-e9d383460dfe"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0158",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:r_liguri-d-360:333eab0b-227c-41c4-8892-dcca07729708"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0159",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:r_liguri-d-360:c422a05b-58d7-41ec-a210-aec708070544"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0160",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "data.europa.eu:status_open_csv_trend_popolazione_scolastica_v2_29474_3:f9968f91-fbcc-4c70-b493-0440ba6f272f"
+      },
+      "evidenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "evidenceQuote": "You are free to: Share \u2014 copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt \u2014 remix, transform, and build upon the material for any purpose, even commercially.",
+      "retrievedAt": "2026-12-29T18:34:17Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0"
+    },
+    {
+      "evidenceId": "cand-v1-0161",
+      "licenceId": "OGL-Canada-2.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:canada:catalog:datasets"
+      },
+      "evidenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:OGL-Canada-2.0"
+    },
+    {
+      "evidenceId": "cand-v1-0162",
+      "licenceId": "OGL-Canada-2.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:canada:catalog:resources"
+      },
+      "evidenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:OGL-Canada-2.0"
+    },
+    {
+      "evidenceId": "cand-v1-0163",
+      "licenceId": "LicenseRef-Eurostat-Reuse-Policy",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:eurostat:demo_gind:population"
+      },
+      "evidenceUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "evidenceQuote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+      "retrievedAt": "2026-12-29T18:34:20Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Eurostat-Reuse-Policy"
+    },
+    {
+      "evidenceId": "cand-v1-0164",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:openalex:works:works"
+      },
+      "evidenceUrl": "https://help.openalex.org/data/how-its-built/",
+      "evidenceQuote": "everything is released under a CC0 public-domain license",
+      "retrievedAt": "2026-12-29T18:34:20Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0:OpenAlex-dataset-policy"
+    },
+    {
+      "evidenceId": "cand-v1-0165",
+      "licenceId": "LicenseRef-Statistics-Canada-Open-Licence",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:statcan:cubes:tables"
+      },
+      "evidenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "evidenceQuote": "Subject to this licence, Statistics Canada grants you a worldwide, royalty-free, non-exclusive licence to: use, reproduce, publish, freely distribute, or sell the Information; use, reproduce, publish, freely distribute, or sell Value-added Products; and, sublicence any or all such rights, under terms consistent with this licence.",
+      "retrievedAt": "2026-12-29T18:34:19Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Statistics-Canada-Open-Licence"
+    },
+    {
+      "evidenceId": "cand-v1-0166",
+      "licenceId": "CC0-1.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:wikidata:triples:triples"
+      },
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "evidenceQuote": "All data in Wikidata has a CC0 license.",
+      "retrievedAt": "2026-12-29T18:34:20Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": false,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC0-1.0:Wikidata-structured-data"
+    },
+    {
+      "evidenceId": "cand-v1-0167",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:worldbank:NY.GDP.PCAP.CD:gdp_per_capita"
+      },
+      "evidenceUrl": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "evidenceQuote": "Unless specifically labeled otherwise, these Datasets are provided to you under a Creative Commons Attribution 4.0 International License (CC BY 4.0), with the additional terms below.",
+      "retrievedAt": "2026-12-29T18:34:20Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0:World-Bank-dataset-terms"
+    },
+    {
+      "evidenceId": "cand-v1-0168",
+      "licenceId": "CC-BY-4.0",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "registry:worldbank:SP.POP.TOTL:population"
+      },
+      "evidenceUrl": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "evidenceQuote": "Unless specifically labeled otherwise, these Datasets are provided to you under a Creative Commons Attribution 4.0 International License (CC BY 4.0), with the additional terms below.",
+      "retrievedAt": "2026-12-29T18:34:20Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:CC-BY-4.0:World-Bank-dataset-terms"
+    },
+    {
+      "evidenceId": "cand-v1-0169",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0170",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:2"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0171",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:3"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0172",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:4"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0173",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:5"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0174",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:6"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    },
+    {
+      "evidenceId": "cand-v1-0175",
+      "licenceId": "LicenseRef-NovaScotia-OGL",
+      "status": "confirmed-open",
+      "scope": {
+        "type": "asset",
+        "assetKey": "socrata:emf8-vmuy:7"
+      },
+      "evidenceUrl": "https://support.novascotia.ca/services/open-data-portal-licence",
+      "evidenceQuote": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.",
+      "retrievedAt": "2026-12-29T18:34:18Z",
+      "permissions": {
+        "commercialUse": true,
+        "redistribution": true,
+        "modification": true,
+        "attribution": true,
+        "shareAlike": false
+      },
+      "reviewer": "automated-review:hermes-licence-candidate-v1",
+      "ruleId": "open-licence-candidate-v1:Nova-Scotia-OGL"
+    }
+  ]
+}
