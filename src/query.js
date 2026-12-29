@@ -14,8 +14,10 @@ import * as statcan from "./adapters/statcan.js";
 import * as federalregister from "./adapters/federalregister.js";
 import * as opener from "./adapters/opener.js";
 import * as verified from "./adapters/verified.js";
+import * as huggingface from "./adapters/huggingface.js";
+import * as kaggle from "./adapters/kaggle.js";
 
-const ADAPTERS = { worldbank, eurostat, openalex, wikidata, datacite, datagov, europa, canadagov, statcan, federalregister, opener, verified };
+const ADAPTERS = { worldbank, eurostat, openalex, wikidata, datacite, datagov, europa, canadagov, statcan, federalregister, opener, verified, huggingface, kaggle };
 const OPS = new Set(["eq", "ne", "in", "gt", "gte", "lt", "lte", "contains", "isNull", "bbox", "range"]);
 
 function toArr(v) {

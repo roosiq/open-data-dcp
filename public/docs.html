@@ -41,6 +41,7 @@
           <a href="#what">What DCP does</a>
           <a href="#quickstart">Quickstart</a>
           <a href="#protocol">Protocol at a glance</a>
+          <a href="#providers">Hugging Face and Kaggle</a>
           <a href="#architecture">Architecture</a>
           <a href="#verification">Verification model</a>
           <a href="#coverage">Coverage and limits</a>
@@ -90,7 +91,8 @@ node server/origin.mjs
           <table class="docs-table">
             <thead><tr><th>Endpoint</th><th>Purpose</th></tr></thead>
             <tbody>
-              <tr><td><code>GET /dcp/datasets</code></td><td>List the 13 registered sources plus verified connector summaries.</td></tr>
+              <tr><td><code>GET /dcp/datasets</code></td><td>List the 15 registered sources plus verified connector summaries, including live Hugging Face and Kaggle catalogs.</td></tr>
+              <tr><td><code>GET /dcp/auth</code></td><td>Provider authentication status and OAuth metadata (no credential values).</td></tr>
               <tr><td><code>GET /dcp/datasets/{id}</code></td><td>DCAT 3 JSON-LD description for a source or verified connector.</td></tr>
               <tr><td><code>POST /dcp/query</code></td><td>Query a view with columns, declared filters, order, limit and cursor; returns rows and a receipt.</td></tr>
               <tr><td><code>POST /dcp/sql</code></td><td>Run a small SQL <code>SELECT</code> statement over a view; translated to the same DCP query.</td></tr>
@@ -104,6 +106,35 @@ node server/origin.mjs
             </tbody>
           </table>
           <p class="muted">Errors are RFC 9457 problem documents. Schema shapes are Frictionless Table Schema for table views; the full spec is at <a href="/spec.md">/spec.md</a>.</p>
+        </section>
+
+        <section class="docs-section" id="providers">
+          <h2>Hugging Face and Kaggle</h2>
+          <p><code>huggingface:catalog</code> and <code>kaggle:catalog</code> are live registered sources with <code>datasets</code> and <code>files</code> views. They query provider metadata at request time; they do not copy rows into a local warehouse. Private repositories are excluded, and each dataset's recorded licence is returned in the <code>licence</code> column for you to check before reuse.</p>
+          <div class="docs-code"><pre><code>POST /dcp/query
+
+# Hugging Face dataset metadata
+{"view":"huggingface:catalog#datasets","filter":{"title":{"contains":"imdb"}},"limit":10}
+
+# Kaggle dataset metadata
+{"view":"kaggle:catalog#datasets","filter":{"title":{"contains":"iris"}},"limit":10}
+
+# Files in a public repository
+{"view":"huggingface:catalog#files","filter":{"dataset":{"eq":"stanfordnlp/imdb"}},"limit":10}
+{"view":"kaggle:catalog#files","filter":{"dataset":{"eq":"uciml/iris"}},"limit":10}</code></pre></div>
+          <h3>Provider authentication</h3>
+          <p>Credentials are server-side environment or Wrangler secrets only. The browser never submits tokens and credential values are never returned by the API. <code>GET /dcp/auth</code> reports whether each provider is configured, the active mechanism, and the provider's OAuth endpoints without values.</p>
+          <table class="docs-table">
+            <thead><tr><th>Provider</th><th>Server secret(s)</th><th>Mechanism</th><th>OAuth</th></tr></thead>
+            <tbody>
+              <tr><td>Hugging Face</td><td><code>HF_TOKEN</code></td><td>Bearer</td><td>Authorization Code + PKCE or Device Code; <code>https://huggingface.co/oauth/authorize</code> and <code>/oauth/token</code></td></tr>
+              <tr><td>Kaggle</td><td><code>KAGGLE_API_TOKEN</code> or <code>KAGGLE_OAUTH_ACCESS_TOKEN</code>; legacy <code>KAGGLE_USERNAME</code> + <code>KAGGLE_KEY</code></td><td>Bearer; Basic for legacy API keys</td><td>Authorization Code + PKCE; <code>https://www.kaggle.com/api/v1/oauth2/authorize</code> and <code>/token</code>; scope <code>datasets.get:*</code></td></tr>
+            </tbody>
+          </table>
+          <div class="docs-callout">
+            <strong>Current authentication boundary</strong>
+            <p>This release provides the server-side credential broker, provider-origin scoping, OAuth metadata, and token injection for catalog requests. Public listings work keylessly; configured credentials cover authenticated access and rate limits. An interactive browser login/session flow is not enabled yet — that requires registered OAuth client credentials and auth-aware shared-cache keys. Because the query cache is shared, do not configure a credential that grants private rows to a multi-tenant deployment; private datasets are filtered from these catalog views.</p>
+          </div>
         </section>
 
         <section class="docs-section" id="architecture">
@@ -129,7 +160,7 @@ node server/origin.mjs
 
         <section class="docs-section" id="coverage">
           <h2>Coverage and limits</h2>
-          <p>Coverage counts are served live so this page does not go stale. You can read the current totals from <a href="/dcp/assets/manifest">/dcp/assets/manifest</a> and the source list from <a href="/dcp/datasets">/dcp/datasets</a>; the live app shows them on its <a href="/">Overview</a>.</p>
+          <p>Coverage counts are served live so this page does not go stale. You can read the current totals from <a href="/dcp/assets/manifest">/dcp/assets/manifest</a> and the source list from <a href="/dcp/datasets">/dcp/datasets</a>; the live app shows them on its <a href="/">Overview</a>. The Hugging Face and Kaggle catalogs are live query sources rather than part of the cached 813-record index; their counts come from the providers at request time.</p>
           <div class="docs-callout">
             <strong>Explicit non-claims</strong>
             <p>The index is a sample of each external portal, not each complete catalogue. Missing from the index is not proof that a dataset does not exist. A metadata-only record is not a connected source. The natural-language Ask planner currently answers from the core semantic mappings; verified connectors are queryable through Explore, <code>/dcp/assets</code>, <code>/dcp/query</code> and <code>/dcp/sql</code>.</p>

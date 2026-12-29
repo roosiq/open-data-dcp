@@ -493,7 +493,9 @@ test("service: hybrid indexed search returns compact fused hits and visible sour
   assert.deepEqual(result.results.map((hit) => hit.rank), result.results.map((_, i) => i + 1));
 
   // Sources include all configured sources with visible coverage gaps.
-  assert.equal(result.sources.length, 5);
+  assert.equal(result.sources.length, 7);
+  assert.ok(result.sources.some((source) => source.source === "huggingface"));
+  assert.ok(result.sources.some((source) => source.source === "kaggle"));
   const openCanada = result.sources.find((source) => source.source === "open.canada.ca");
   assert.equal(openCanada.indexStatus, "partial");
   assert.equal(openCanada.exhaustive, false);

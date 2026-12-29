@@ -189,7 +189,7 @@ test("fixture harvest is deterministic and manifest/shard/lookup checks pass", a
     assert.deepEqual(manifest.sources.map((s) => s.source), ["data.gov", "data.europa.eu", "open.canada.ca", "statcan", "registry"]);
     const registry = manifest.sources.find((s) => s.source === "registry");
     assert.equal(registry.exhaustive, true);
-    assert.equal(registry.records, 13);
+    assert.equal(registry.records, 15);
 
     let shardTotal = 0;
     for (const s of manifest.shards) {

@@ -49,6 +49,22 @@ Publisher rows are never copied into a permanent platform warehouse. The durable
 
 The public demo currently indexes 813 dataset records and 2,120 distributions; the live service reports current active-connector and coverage counts in `/assets/v1/manifest.json` and `/dcp/datasets`.
 
+## Hugging Face and Kaggle
+
+Two live catalog sources extend the registry beyond government portals:
+
+- `huggingface:catalog` — Hugging Face Hub public dataset metadata plus a `files` view for a repository.
+- `kaggle:catalog` — public Kaggle dataset metadata plus a `files` view for a dataset.
+
+Both have `datasets` and `files` views, work for public listings without credentials, exclude private repositories, and return each dataset's recorded licence column for checking before reuse. They are live query sources, not a bulk row copy.
+
+Optional server-side credentials are read from environment/Wrangler secrets only:
+
+- `HF_TOKEN` — Hugging Face bearer token (API token or OAuth-issued token; OAuth metadata at `https://huggingface.co/docs/hub/oauth`).
+- `KAGGLE_API_TOKEN` or `KAGGLE_OAUTH_ACCESS_TOKEN` — Kaggle bearer token (including `KGAT_…` OAuth access tokens); or legacy `KAGGLE_USERNAME` + `KAGGLE_KEY` for Basic auth.
+
+`GET /dcp/auth` reports configuration state, mechanism and provider OAuth metadata without returning credential values. The browser never submits tokens. See `/docs.html#providers` for the current authentication boundary and examples.
+
 ## Repository map
 
 | Path | What lives there |

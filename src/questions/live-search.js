@@ -8,6 +8,7 @@ import { ontology as defaultOntology, getConceptIndex, resolveConcepts } from ".
 import { normalizeRecord, canonicalSource } from "./catalogs.js";
 import { dedupeRecords } from "./identity.js";
 import { fetchJson } from "../adapters/common.js";
+import { providerHeaders } from "../auth/providers.js";
 
 const LIVE_PORTALS = Object.freeze([
   {
@@ -36,6 +37,14 @@ const LIVE_PORTALS = Object.freeze([
 const OFFLINE_SOURCES = Object.freeze([
   { source: "statcan", mode: "offline-full-snapshot", gap: "no-bounded-live-endpoint" },
   { source: "registry", mode: "registry-local", gap: "local-registry-not-live" },
+]);
+
+// Provider catalogs are opt-in for the node search path (providerSearch: true)
+// so callers that only expect the three government portals keep their exact
+// coverage contract. The registry and Explore use the adapters directly.
+const PROVIDER_PORTALS = Object.freeze([
+  { source: "huggingface", paging: "hf-limit", mode: "hf-limit", pageSize: 20, maxPages: 1 },
+  { source: "kaggle", paging: "kaggle-page", mode: "kaggle-page", pageSize: 20, maxPages: 1 },
 ]);
 
 const FILTER_CONCEPT_KEYS = Object.freeze([
@@ -225,15 +234,24 @@ function deriveQuery(conceptIds, filters, byId) {
   return text;
 }
 
-function requestedSources(filters) {
+function requestedSources(filters, portals = LIVE_PORTALS) {
   if (!filters || !Array.isArray(filters.sources) || filters.sources.length === 0) return null;
   const out = new Set();
   for (const value of filters.sources) {
     if (typeof value !== "string") continue;
     const canonical = canonicalSource(value);
-    if (LIVE_PORTALS.some((portal) => portal.source === canonical)) out.add(canonical);
+    if (portals.some((portal) => portal.source === canonical)) out.add(canonical);
   }
   return out;
+}
+
+function liveProviderFor(url) {
+  try {
+    const host = new URL(String(url)).hostname;
+    if (host === "huggingface.co") return "huggingface";
+    if (host === "www.kaggle.com") return "kaggle";
+  } catch { /* ignore malformed */ }
+  return null;
 }
 
 async function fetchLiveJson(url, ctx) {
@@ -243,12 +261,15 @@ async function fetchLiveJson(url, ctx) {
   const remaining = Math.min(ctx.phaseDeadline, ctx.sourceDeadline) - Date.now();
   if (remaining <= 0) throw liveError("timeout", "Upstream metadata request timed out.");
   const timeoutMs = Math.max(1, Math.min(remaining, ctx.sourceMs));
+  const provider = liveProviderFor(url);
+  const auth = provider ? providerHeaders(provider, ctx.env || {}, url) : {};
   return fetchJson(
     url,
     {
       fetchImpl: ctx.fetchImpl,
       signal: ctx.signal,
-      headers: { accept: "application/json" },
+      headers: { accept: "application/json", ...auth },
+      ...(provider ? { redirect: "error" } : {}),
     },
     timeoutMs
   );
@@ -377,10 +398,59 @@ async function fetchOpenCanada(portal, queryText, ctx) {
   return state;
 }
 
+async function fetchHuggingFace(portal, queryText, ctx) {
+  const state = newPageState(portal);
+  try {
+    const url = new URL("https://huggingface.co/api/datasets");
+    url.searchParams.set("limit", String(portal.pageSize));
+    url.searchParams.set("full", "true");
+    if (queryText) url.searchParams.set("search", queryText);
+    const data = await fetchLiveJson(url.toString(), ctx);
+    state.pages++;
+    if (!Array.isArray(data)) {
+      throw liveError("invalid-response", "Upstream metadata response shape was invalid.");
+    }
+    for (const raw of data) {
+      if (raw && typeof raw === "object" && !raw.private) state.raws.push(raw);
+    }
+    state.exhausted = data.length < portal.pageSize;
+  } catch (error) {
+    state.error = safeError(error);
+    state.gap = gapForError(state.error);
+  }
+  return state;
+}
+
+async function fetchKaggle(portal, queryText, ctx) {
+  const state = newPageState(portal);
+  try {
+    const url = new URL("https://www.kaggle.com/api/v1/datasets/list");
+    url.searchParams.set("search", queryText);
+    url.searchParams.set("page", "1");
+    url.searchParams.set("group", "public");
+    url.searchParams.set("sortBy", "hottest");
+    const data = await fetchLiveJson(url.toString(), ctx);
+    state.pages++;
+    if (!Array.isArray(data)) {
+      throw liveError("invalid-response", "Upstream metadata response shape was invalid.");
+    }
+    for (const raw of data) {
+      if (raw && typeof raw === "object" && !raw.isPrivate) state.raws.push(raw);
+    }
+    state.exhausted = data.length < portal.pageSize;
+  } catch (error) {
+    state.error = safeError(error);
+    state.gap = gapForError(state.error);
+  }
+  return state;
+}
+
 function fetchPortal(portal, queryText, ctx) {
   if (portal.source === "data.gov") return fetchDataGov(portal, queryText, ctx);
   if (portal.source === "data.europa.eu") return fetchDataEuropa(portal, queryText, ctx);
   if (portal.source === "open.canada.ca") return fetchOpenCanada(portal, queryText, ctx);
+  if (portal.source === "huggingface") return fetchHuggingFace(portal, queryText, ctx);
+  if (portal.source === "kaggle") return fetchKaggle(portal, queryText, ctx);
   return Promise.resolve(newPageState(portal));
 }
 
@@ -452,17 +522,19 @@ export async function liveSearch(params = {}) {
   const { byId } = getConceptIndex(defaultOntology);
   const conceptIds = collectConceptIds({ ...params, query, filters }, byId);
   const queryText = deriveQuery(conceptIds, filters, byId);
-  const sourceFilter = requestedSources(filters);
+  const portals = params.providerSearch === true ? [...LIVE_PORTALS, ...PROVIDER_PORTALS] : LIVE_PORTALS;
+  const sourceFilter = requestedSources(filters, portals);
 
   const baseCtx = {
     fetchImpl,
     signal,
+    env: params.env || {},
     sourceMs,
     phaseDeadline: Date.now() + phaseMs,
   };
 
   const runs = await Promise.all(
-    LIVE_PORTALS.map(async (portal) => {
+    portals.map(async (portal) => {
       if (!queryText) return skippedRun(portal, "no-safe-query");
       if (sourceFilter && !sourceFilter.has(portal.source)) {
         return skippedRun(portal, "not-requested");

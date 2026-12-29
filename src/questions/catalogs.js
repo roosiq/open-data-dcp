@@ -7,6 +7,8 @@ export const SOURCE_IDS = Object.freeze([
   "open.canada.ca",
   "statcan",
   "registry",
+  "huggingface",
+  "kaggle",
 ]);
 
 const TYPES = ["measure", "dimension", "unit", "geography", "period", "population", "rowMeaning"];
@@ -637,6 +639,8 @@ export function normalizeRecord(source, raw, harvestedAt, options = {}) {
   else if (src === "data.europa.eu") record = normalizeDataEuropa(raw || {}, retrievedAt, schemeInfo, options);
   else if (src === "statcan") record = normalizeStatcan(raw || {}, retrievedAt, schemeInfo, options);
   else if (src === "registry") record = normalizeRegistry(raw || {}, retrievedAt, schemeInfo, options);
+  else if (src === "huggingface") record = normalizeHuggingFace(raw || {}, retrievedAt, schemeInfo, options);
+  else if (src === "kaggle") record = normalizeKaggle(raw || {}, retrievedAt, schemeInfo, options);
   else throw new Error(`Unsupported catalog source: ${source}`);
   const drops = record.__drops || [];
   finalizeRecord(record, retrievedAt, schemeInfo);
@@ -651,6 +655,8 @@ export function canonicalSource(source) {
   if (s === "open.canada.ca" || s === "canada" || s === "opencanada") return "open.canada.ca";
   if (s === "statcan" || s === "statistics canada") return "statcan";
   if (s === "registry" || s === "local") return "registry";
+  if (s === "huggingface" || s === "hugging face" || s === "hf") return "huggingface";
+  if (s === "kaggle") return "kaggle";
   return source;
 }
 
@@ -1065,6 +1071,86 @@ function normalizeRegistry(raw, harvestedAt, schemeInfo, options) {
     provenance: [{ source: "registry", rawSourcePath: `src/registry.js#${id}`, publisherId: id, licenceClaim: { ...licenceClaim }, harvestedAt }],
     distributions,
     rawSourcePath: `src/registry.js#${id}`,
+  };
+}
+
+function hfLicence(raw) {
+  const card = raw && raw.cardData && typeof raw.cardData === "object" ? raw.cardData : {};
+  const direct = firstString(card.license);
+  if (direct) return direct;
+  const tags = Array.isArray(raw?.tags) ? raw.tags : [];
+  const tag = tags.find((t) => typeof t === "string" && t.toLowerCase().startsWith("license:"));
+  return tag ? tag.slice(tag.indexOf(":") + 1) : "";
+}
+
+function normalizeHuggingFace(raw, harvestedAt, schemeInfo, options) {
+  const id = clean(raw.id || raw._id || hashKey(clean(raw.title)));
+  const card = raw.cardData && typeof raw.cardData === "object" ? raw.cardData : {};
+  const title = clean(firstString(card.pretty_name) || firstString(raw.title) || id);
+  const description = clean(firstString(card.description) || firstString(raw.description));
+  const publisher = clean(raw.author || (id.includes("/") ? id.slice(0, id.indexOf("/")) : "Hugging Face"));
+  const tags = uniqStrings(stringArray(raw.tags));
+  const keywords = uniqStrings(tags.flatMap((t) => t.split(":")).filter((t) => t && t.toLowerCase() !== "license"));
+  const licence = hfLicence(raw);
+  const licenceClaim = normalizeLicenceClaim(
+    { rawId: licence, rawLabel: licence, rawLanguage: "en" },
+    licence ? null : "https://huggingface.co/datasets",
+    { checkedAt: harvestedAt, level: "record", source: "huggingface" }
+  );
+  const primaryLang = validLanguage(firstString(card.language) || (typeof raw.language === "string" ? raw.language : "")) || null;
+  return {
+    __drops: [],
+    key: `huggingface:${id}`,
+    source: "huggingface",
+    publisherId: id,
+    language: primaryLang,
+    title,
+    description,
+    localizedMetadata: [],
+    publisher,
+    landing: `https://huggingface.co/datasets/${id}`,
+    keywords,
+    themes: [],
+    modified: raw.lastModified || raw.createdAt || null,
+    licenceClaim,
+    provenance: [{ source: "huggingface", rawSourcePath: `https://huggingface.co/datasets/${id}`, publisherId: id, licenceClaim: { ...licenceClaim }, harvestedAt }],
+    distributions: [],
+    rawSourcePath: `https://huggingface.co/datasets/${id}`,
+  };
+}
+
+function normalizeKaggle(raw, harvestedAt, schemeInfo, options) {
+  const ref = clean(raw.ref || raw.slug || raw.id || hashKey(clean(raw.title)));
+  const title = clean(raw.title || raw.titleNullable || ref);
+  const description = clean(raw.description || raw.subtitle || raw.subtitleNullable || "");
+  const publisher = clean(raw.ownerName || raw.ownerNameNullable || raw.ownerRef || "Kaggle");
+  const licence = clean(raw.licenseName || raw.licenseNameNullable || "");
+  const tagsRaw = Array.isArray(raw.tags) ? raw.tags : [];
+  const keywords = uniqStrings(tagsRaw.map((t) => typeof t === "string" ? t : (t && (t.name || t.label)) || "").filter(Boolean));
+  const licenceClaim = normalizeLicenceClaim(
+    { rawId: licence, rawLabel: licence, rawLanguage: "en" },
+    licence ? null : "https://www.kaggle.com/datasets",
+    { checkedAt: harvestedAt, level: "record", source: "kaggle" }
+  );
+  const landing = clean(raw.url || raw.urlNullable) || `https://www.kaggle.com/datasets/${ref}`;
+  return {
+    __drops: [],
+    key: `kaggle:${ref}`,
+    source: "kaggle",
+    publisherId: ref,
+    language: "en",
+    title,
+    description,
+    localizedMetadata: [],
+    publisher,
+    landing,
+    keywords,
+    themes: [],
+    modified: raw.lastUpdated || null,
+    licenceClaim,
+    provenance: [{ source: "kaggle", rawSourcePath: landing, publisherId: ref, licenceClaim: { ...licenceClaim }, harvestedAt }],
+    distributions: [],
+    rawSourcePath: landing,
   };
 }
 

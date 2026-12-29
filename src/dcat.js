@@ -67,7 +67,7 @@ export function serviceJsonLd(origin) {
     "@context": context(origin),
     "@id": `${origin}/dcp/service`,
     "@type": "dcat:DataService",
-    "dct:title": "Open Data DCP demo service",
+    "dct:title": "Talk to public data — DCP 0.1 service",
     "dct:description":
       "One query endpoint over open datasets: DCAT 3 descriptions, views of rows, receipts with licence and provenance.",
     "dcat:endpointURL": `${origin}/dcp/query`,
@@ -82,7 +82,7 @@ export function catalogJsonLd(origin) {
     "@context": context(origin),
     "@id": `${origin}/dcp/catalog`,
     "@type": "dcat:Catalog",
-    "dct:title": "Open Data DCP demo catalog",
+    "dct:title": "Talk to public data — DCP 0.1 catalog",
     "dct:description": "A DCAT 3 catalog of open datasets exposed as queryable views of rows, with a small DCP profile.",
     "dct:publisher": { "@type": "foaf:Agent", "foaf:name": "open-data-dcp demo" },
     "dct:conformsTo": SPEC_URI,
@@ -97,7 +97,7 @@ export function wellKnownJsonLd(origin) {
     "@context": context(origin),
     "@id": `${origin}/.well-known/dcp`,
     "@type": "dcat:Catalog",
-    "dct:title": "Open Data DCP demo",
+    "dct:title": "Talk to public data — DCP 0.1",
     "dct:description": "DCP 0.1 service. Dataset records use DCAT 3; queries use views of rows.",
     "dct:conformsTo": SPEC_URI,
     "dcat:service": [serviceJsonLd(origin)],
@@ -133,7 +133,7 @@ export function openApi(origin) {
   return {
     openapi: "3.1.0",
     info: {
-      title: "Open Data DCP demo",
+      title: "Talk to public data — DCP 0.1",
       version: "0.1.0",
       description:
         "DCP 0.1: catalog, dataset descriptions (DCAT 3 JSON-LD), search, and POST /dcp/query over views of rows. Errors are RFC 9457 problem+json.",
@@ -165,6 +165,12 @@ export function openApi(origin) {
       "/.well-known/dcp": { get: { summary: "Service discovery (DCAT 3 JSON-LD)", responses: { 200: { description: "OK" } } } },
       "/dcp/catalog": { get: { summary: "DCAT 3 catalog", responses: { 200: { description: "OK" } } } },
       "/dcp/datasets": { get: { summary: "List registered datasets plus verified connector summaries", responses: { 200: { description: "OK" } } } },
+      "/dcp/auth": { get: { summary: "Provider authentication status and OAuth metadata (no credential values)", responses: { 200: { description: "OK" } } } },
+      "/dcp/auth/{provider}": { get: {
+        summary: "Authentication status for one provider (huggingface or kaggle)",
+        parameters: [{ name: "provider", in: "path", required: true, schema: { type: "string" } }],
+        responses: { 200: { description: "OK" }, 404: { $ref: "#/components/responses/Problem" } },
+      } },
       "/dcp/assets/manifest": { get: { summary: "Published verified-asset registry manifest", responses: { 200: { description: "OK" }, 503: { $ref: "#/components/responses/Problem" } } } },
       "/dcp/assets": {
         get: {

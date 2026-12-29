@@ -792,6 +792,8 @@ export function createNodeService(env, ctx, options = {}) {
           filters,
           signal: opts.signal,
           fetchImpl: opts.fetchImpl,
+          providerSearch: true,
+          env,
         });
         liveResult = normalizeLiveResult(raw);
       } catch {

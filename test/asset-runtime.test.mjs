@@ -290,7 +290,7 @@ test("GET /dcp/assets/{encodedKey} returns one profile or a 404 Problem", async 
 // Explore catalog additions (keep the original 13 datasets intact)
 // ---------------------------------------------------------------------------
 
-test("GET /dcp/datasets keeps the original 13 datasets and adds verifiedDatasets summaries", async () => {
+test("GET /dcp/datasets keeps the registered datasets and adds verifiedDatasets summaries", async () => {
   const active1 = makeActiveProfile({
     assetKey: "srcA:ds1:a1",
     datasetKey: "srcA:ds1",
@@ -319,8 +319,8 @@ test("GET /dcp/datasets keeps the original 13 datasets and adds verifiedDatasets
   assert.equal(res.status, 200);
   const body = await res.json();
   assert.equal(body.count, DATASETS.length);
-  assert.equal(body.count, 13);
-  assert.equal(body.datasets.length, 13);
+  assert.equal(body.count, 15);
+  assert.equal(body.datasets.length, 15);
   assert.ok(body.datasets.every((dataset) => !String(dataset.id).startsWith("verified:")));
   assert.equal(body.verifiedCount, 2);
   assert.equal(body.verifiedDatasets.length, 2);
@@ -339,7 +339,7 @@ test("GET /dcp/datasets keeps the original 13 datasets and adds verifiedDatasets
 
   // Without ASSETS the original route still works and reports no verified assets.
   const plain = await (await get("/dcp/datasets", {})).json();
-  assert.equal(plain.count, 13);
+  assert.equal(plain.count, 15);
   assert.equal(plain.verifiedCount, 0);
   assert.deepEqual(plain.verifiedDatasets, []);
 });
@@ -578,8 +578,8 @@ test("existing catalog, search, discovery and query routes are unchanged", async
   const listRes = await get("/dcp/datasets", {});
   assert.equal(listRes.status, 200);
   const list = await listRes.json();
-  assert.equal(list.count, 13);
-  assert.equal(list.datasets.length, 13);
+  assert.equal(list.count, 15);
+  assert.equal(list.datasets.length, 15);
 
   const search = await (await get("/dcp/search?q=population", {})).json();
   assert.ok(search.count >= 2);
@@ -602,5 +602,5 @@ test("existing catalog, search, discovery and query routes are unchanged", async
   assert.equal(excluded.status, 403);
   assert.equal((await excluded.json()).code, "licence-denied");
 
-  assert.equal(DATASETS.length, 13);
+  assert.equal(DATASETS.length, 15);
 });

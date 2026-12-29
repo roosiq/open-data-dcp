@@ -7,6 +7,7 @@ import { parseQueryInput, execute, canonicalToken, searchDatasets } from "./quer
 import { parseSql } from "./sql.js";
 import { checkUrl, openTable, openUrlFromId, buildOpenDataset } from "./open.js";
 import { createAssetRuntime, isVerifiedDatasetId, assetKeyFromVerifiedDatasetId } from "./assets/runtime.js";
+import { authStatus, providerAuthStatus } from "./auth/providers.js";
 
 import { cachedTable } from "./resource-cache.js";
 import { createNodeTools, handleNodeRequest } from "./nodes/tools.js";
@@ -107,10 +108,26 @@ export default {
             description: "One way to ask for open data. Dataset records are DCAT 3 JSON-LD; queries run over views of rows.",
             catalog: `${origin}/dcp/catalog`,
             openapi: `${origin}/dcp/openapi.json`,
-            endpoints: ["/.well-known/dcp", "/dcp/catalog", "/dcp/datasets", "/dcp/datasets/{key}", "/dcp/assets", "/dcp/assets/manifest", "/dcp/assets/{encodedKey}", "/dcp/search?q=", "/dcp/search_nodes", "/dcp/get_node", "/dcp/questions", "/dcp/questions/manifest", "/dcp/questions/replay/{token}", "/dcp/query", "/dcp/sql", "/dcp/open", "/dcp/q/{token}", "/dcp/schemas/{slug}.json"],
+            endpoints: ["/.well-known/dcp", "/dcp/catalog", "/dcp/datasets", "/dcp/datasets/{key}", "/dcp/auth", "/dcp/auth/{provider}", "/dcp/assets", "/dcp/assets/manifest", "/dcp/assets/{encodedKey}", "/dcp/search?q=", "/dcp/search_nodes", "/dcp/get_node", "/dcp/questions", "/dcp/questions/manifest", "/dcp/questions/replay/{token}", "/dcp/query", "/dcp/sql", "/dcp/open", "/dcp/q/{token}", "/dcp/schemas/{slug}.json"],
           },
           { origin }
         );
+      }
+
+      if (path === "/dcp/auth" || path.startsWith("/dcp/auth/")) {
+        if (request.method !== "GET") {
+          throw new Problem(405, "invalid-query", "Use GET", "GET the provider authentication status.");
+        }
+        if (path === "/dcp/auth") {
+          return withSecurity(jsonResponse(authStatus(env), { origin }));
+        }
+        const provider = path.slice("/dcp/auth/".length);
+        const status = providerAuthStatus(provider, env);
+        if (!status) {
+          throw new Problem(404, "provider-not-found", "Unknown auth provider",
+            `No authentication provider named "${provider}".`, { available: ["huggingface", "kaggle"] });
+        }
+        return withSecurity(jsonResponse(status, { origin }));
       }
 
       if (path === "/dcp/datasets") {

@@ -57,10 +57,10 @@ try {
   await desk.waitForFunction(()=>document.querySelector('#stat-records')?.textContent === '813');
   assert.match((await desk.locator('#overview-title').innerText()).replace(/\s+/g, ' '), /talk to public data/i);
   assert.equal(await desk.locator('#stat-distributions').innerText(), '2,120');
-  assert.equal(await desk.locator('#stat-sources').innerText(), '13');
+  assert.equal(await desk.locator('#stat-sources').innerText(), '15');
   assert.equal(await desk.locator('#stat-verified').innerText(), '76');
   await layout(desk);
-  console.log('PASS overview: live coverage 813 / 2,120 / 13 / 76');
+  console.log('PASS overview: live coverage 813 / 2,120 / 15 / 76');
   const ns=await ask(desk,"What were the five most popular girls' names in Nova Scotia in 2024?");
   assert.deepEqual(ns.rows[0],[1,'CHARLOTTE',35]);
   assert.match(await ns.turn.locator('.answer-section table').innerText(),/charlotte/i);
@@ -83,15 +83,22 @@ try {
   assert.equal(sql.status(),200);assert.equal((await sql.json()).rows[0][2],83118501);
   console.log('PASS SQL: Eurostat DE');
   const catalog=await (await desk.request.get(base+'/dcp/datasets')).json();
-  assert.equal(catalog.datasets.length,13);
+  assert.equal(catalog.datasets.length,15);
   assert.equal(catalog.verifiedCount,76);
   assert.equal(catalog.verifiedDatasets.length,76);
   await desk.click('[data-view="explore"]');
-  await desk.waitForFunction(()=>/13 registered sources · 76 verified connectors/.test(document.querySelector('#list-meta')?.textContent||''));
-  assert.equal(await desk.locator('#dataset-list .ds-item').count(),89);
+  await desk.waitForFunction(()=>/15 registered sources · 76 verified connectors/.test(document.querySelector('#list-meta')?.textContent||''));
+  assert.equal(await desk.locator('#dataset-list .ds-item').count(),91);
   assert.equal(await desk.locator('#dataset-list .ds-item .badge', {hasText:'verified'}).count(),76);
   await layout(desk);
-  console.log('PASS explore: 13 registered sources + 76 verified connectors listed');
+  console.log('PASS explore: 15 registered sources + 76 verified connectors listed');
+  for (const [name, source] of [['Hugging Face dataset catalog', 'huggingface'], ['Kaggle dataset catalog', 'kaggle']]) {
+    await desk.locator('#dataset-list .ds-item').filter({ hasText: name }).click();
+    await desk.waitForFunction((expected) => document.querySelector('#ds-title')?.textContent === expected && /rows/.test(document.querySelector('#preview-meta')?.textContent || ''), name, { timeout: 30000 });
+    assert.equal(await desk.locator('#ds-title').innerText(), name);
+    assert.ok(await desk.locator('#preview-result table').count() >= 1, `${source} preview should render rows`);
+  }
+  console.log('PASS providers: Hugging Face and Kaggle live previews render');
   await desk.goto(base+'/docs.html');
   assert.match((await desk.locator('h1').innerText()).trim(), /^talk to public data$/i);
   assert.ok(await desk.locator('.docs-toc a').count() >= 8);
