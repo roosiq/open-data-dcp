@@ -97,6 +97,12 @@ try {
   assert.ok(await desk.locator('.docs-main table').count() >= 2);
   await layout(desk);
   console.log('PASS docs: TOC, reference tables and layout');
+  const docsMobile=await open(390);
+  await docsMobile.goto(base+'/docs.html');
+  await docsMobile.waitForSelector('.docs-main');
+  await layout(docsMobile);
+  await docsMobile.close();
+  console.log('PASS docs mobile: 390px layout');
   const mobile=await open(390);
   const de=await ask(mobile,'What was the population of Germany on 1 January 2023?');
   assert.ok(de.rows[0].includes(83118501));assert.match((await de.turn.locator('table').first().innerText()).replace(/\D/g,''),/83118501/);
